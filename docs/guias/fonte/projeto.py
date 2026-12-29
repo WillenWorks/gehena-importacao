@@ -46,7 +46,7 @@ w('<h2>6. Rodar pela primeira vez</h2><h3 class="passo">Instale e baixe</h3>'+co
 winget install Git.Git Microsoft.DotNet.SDK.10 Docker.DockerDesktop Unity.UnityHub
 git clone https://github.com/WillenWorks/gehena-importacao.git
 cd gehena-importacao
-''')+'<p>Se preferir, use o botão "Code" e "Download ZIP" na página do repositório. O download passa de 500 MB, quase tudo arte. No Unity Hub, instale a versão 6000.6.3f1.</p>')
+''')+'<p>Se preferir, use o botão "Code" e "Download ZIP" na página do repositório. O download tem cerca de 440 MB, quase tudo arte, e ocupa 620 MB depois de aberto. No Unity Hub, instale a versão 6000.6.3f1.</p>')
 w('<h3 class="passo">Ligue o servidor</h3><p>Com o Docker Desktop aberto:</p>'+cod('./gehena.ps1 rodar')+'<p>Espere aparecer "Mundo aberto" e "Contas em https://127.0.0.1:7780". Deixe a janela aberta; Ctrl+C desliga. Se o Windows não deixar rodar o arquivo, use `powershell -ExecutionPolicy Bypass -File gehena.ps1 rodar`.</p>')
 w('<h3 class="passo">Prepare o client e jogue</h3>'+cod('./gehena.ps1 preparar-client      # em outra janela')+'<p>Na Unity, abra a pasta `client`, a cena `Assets/_Game/Jogo` e aperte Play. Crie uma conta com qualquer e-mail: no seu PC ele não é conferido. Para gerar o executável, use o menu Gehena, "Gerar jogo para Windows".</p>')
 w('<h2>7. Jogar</h2>'+tab(['Tecla','O que faz','Tecla','O que faz'],[['Clique','Ir ou atacar','C','Ficha e atributos'],['WASD','Andar','K','Habilidades'],['Tab','Próximo alvo','B','Bolsa'],['1 a 3','Usar habilidade','G','Trocar de arma'],['Botão direito','Girar a câmera','X','Sentar para recuperar'],['Roda','Aproximar. Com Ctrl, vai ao rosto','E','Mostrar expressões'],['Enter','Falar','Esc','Largar o alvo ou abrir o menu']],[15,36,10,39]))
