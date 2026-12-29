@@ -1,0 +1,3858 @@
+{
+ "golpe": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.16,
+   {
+    "bravo": 0.9
+   }
+  ],
+  [
+   0.28,
+   {
+    "bravo": 1
+   }
+  ],
+  [
+   0.35,
+   {
+    "esforco": 1
+   }
+  ],
+  [
+   0.48,
+   {
+    "esforco": 0.9
+   }
+  ],
+  [
+   0.66,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.85,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "golpe_volta": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.18,
+   {
+    "bravo": 1
+   }
+  ],
+  [
+   0.25,
+   {
+    "bravo": 0.8,
+    "esforco": 0.2
+   }
+  ],
+  [
+   0.33,
+   {
+    "grito": 0.75,
+    "bravo": 0.25
+   }
+  ],
+  [
+   0.46,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.64,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.8,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "estocada": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.16,
+   {
+    "desconfiado": 0.6,
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.25,
+   {
+    "bravo": 1
+   }
+  ],
+  [
+   0.32,
+   {
+    "grito": 1
+   }
+  ],
+  [
+   0.46,
+   {
+    "grito": 0.8
+   }
+  ],
+  [
+   0.58,
+   {
+    "esforco": 0.5,
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.75,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "golpe_forte": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.18,
+   {
+    "esforco": 0.7,
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.32,
+   {
+    "esforco": 1
+   }
+  ],
+  [
+   0.39,
+   {
+    "grito": 1
+   }
+  ],
+  [
+   0.58,
+   {
+    "grito": 0.85
+   }
+  ],
+  [
+   0.74,
+   {
+    "esforco": 0.5
+   }
+  ],
+  [
+   0.95,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "conjurar": [
+  [
+   0,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   0.18,
+   {
+    "bravo": 0.55,
+    "grito": 0.22
+   }
+  ],
+  [
+   0.34,
+   {
+    "bravo": 0.65
+   }
+  ],
+  [
+   0.55,
+   {
+    "bravo": 0.5,
+    "grito": 0.3
+   }
+  ],
+  [
+   0.74,
+   {
+    "bravo": 0.6,
+    "grito": 0.05
+   }
+  ],
+  [
+   0.94,
+   {
+    "bravo": 0.55,
+    "grito": 0.24
+   }
+  ],
+  [
+   1.15,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   1.4,
+   {
+    "bravo": 0.6
+   }
+  ]
+ ],
+ "lancar": [
+  [
+   0,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   0.13,
+   {
+    "bravo": 1
+   }
+  ],
+  [
+   0.22,
+   {
+    "grito": 1
+   }
+  ],
+  [
+   0.46,
+   {
+    "grito": 0.85
+   }
+  ],
+  [
+   0.62,
+   {
+    "esforco": 0.4,
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.85,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "conjurar_alto": [
+  [
+   0,
+   {
+    "bravo": 0.4,
+    "grito": 0.2
+   }
+  ],
+  [
+   0.35,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.7,
+   {
+    "bravo": 0.4,
+    "grito": 0.32
+   }
+  ],
+  [
+   1.05,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   1.4,
+   {
+    "bravo": 0.4,
+    "grito": 0.2
+   }
+  ]
+ ],
+ "conjurar_baixo": [
+  [
+   0,
+   {
+    "bravo": 0.8
+   }
+  ],
+  [
+   0.35,
+   {
+    "bravo": 0.6,
+    "esforco": 0.35
+   }
+  ],
+  [
+   0.7,
+   {
+    "bravo": 0.8
+   }
+  ],
+  [
+   1.05,
+   {
+    "bravo": 0.6,
+    "esforco": 0.35
+   }
+  ],
+  [
+   1.4,
+   {
+    "bravo": 0.8
+   }
+  ]
+ ],
+ "lancar_alto": [
+  [
+   0,
+   {
+    "bravo": 0.4,
+    "grito": 0.2
+   }
+  ],
+  [
+   0.17,
+   {
+    "esforco": 0.9
+   }
+  ],
+  [
+   0.27,
+   {
+    "grito": 1
+   }
+  ],
+  [
+   0.5,
+   {
+    "grito": 0.85
+   }
+  ],
+  [
+   0.68,
+   {
+    "esforco": 0.4,
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.95,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "lancar_baixo": [
+  [
+   0,
+   {
+    "bravo": 0.8
+   }
+  ],
+  [
+   0.18,
+   {
+    "esforco": 1
+   }
+  ],
+  [
+   0.29,
+   {
+    "grito": 1
+   }
+  ],
+  [
+   0.52,
+   {
+    "grito": 0.8
+   }
+  ],
+  [
+   0.7,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.95,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "apanhar_baixo": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.05,
+   {
+    "surpreso": 0.5,
+    "dor": 0.5
+   }
+  ],
+  [
+   0.12,
+   {
+    "dor": 1
+   }
+  ],
+  [
+   0.32,
+   {
+    "dor": 0.9
+   }
+  ],
+  [
+   0.58,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "atirar": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.17,
+   {
+    "desconfiado": 0.8
+   }
+  ],
+  [
+   0.3,
+   {
+    "desconfiado": 1
+   }
+  ],
+  [
+   0.36,
+   {
+    "esforco": 0.5,
+    "desconfiado": 0.3
+   }
+  ],
+  [
+   0.6,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.85,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "apanhar": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.05,
+   {
+    "dor": 1
+   }
+  ],
+  [
+   0.24,
+   {
+    "dor": 0.9
+   }
+  ],
+  [
+   0.42,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "apanhar_lado": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.05,
+   {
+    "dor": 1
+   }
+  ],
+  [
+   0.26,
+   {
+    "dor": 0.8
+   }
+  ],
+  [
+   0.46,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "defender": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.14,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.5,
+   {
+    "bravo": 0.7,
+    "esforco": 0.3
+   }
+  ],
+  [
+   1.05,
+   {
+    "bravo": 0.7,
+    "esforco": 0.3
+   }
+  ]
+ ],
+ "aprendiz_guarda": [
+  [
+   0,
+   {
+    "bravo": 0.45
+   }
+  ],
+  [
+   0.4,
+   {
+    "bravo": 0.35,
+    "esforco": 0.12
+   }
+  ],
+  [
+   0.8,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   1.2,
+   {
+    "bravo": 0.45
+   }
+  ]
+ ],
+ "aprendiz_talho": [
+  [
+   0,
+   {
+    "bravo": 0.45
+   }
+  ],
+  [
+   0.18,
+   {
+    "bravo": 0.7,
+    "esforco": 0.3
+   }
+  ],
+  [
+   0.28,
+   {
+    "esforco": 1
+   }
+  ],
+  [
+   0.36,
+   {
+    "grito": 1
+   }
+  ],
+  [
+   0.48,
+   {
+    "grito": 0.8
+   }
+  ],
+  [
+   0.58,
+   {
+    "esforco": 0.5,
+    "surpreso": 0.25
+   }
+  ],
+  [
+   0.78,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   1.1,
+   {
+    "bravo": 0.45
+   }
+  ]
+ ],
+ "aprendiz_pancada": [
+  [
+   0,
+   {
+    "bravo": 0.45
+   }
+  ],
+  [
+   0.14,
+   {
+    "esforco": 0.7
+   }
+  ],
+  [
+   0.3,
+   {
+    "bravo": 0.4,
+    "esforco": 0.6
+   }
+  ],
+  [
+   0.4,
+   {
+    "grito": 1
+   }
+  ],
+  [
+   0.52,
+   {
+    "grito": 0.8
+   }
+  ],
+  [
+   0.64,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.88,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   1.15,
+   {
+    "bravo": 0.45
+   }
+  ]
+ ],
+ "aprendiz_estocada": [
+  [
+   0,
+   {
+    "bravo": 0.45
+   }
+  ],
+  [
+   0.2,
+   {
+    "bravo": 1
+   }
+  ],
+  [
+   0.28,
+   {
+    "bravo": 0.8,
+    "esforco": 0.2
+   }
+  ],
+  [
+   0.34,
+   {
+    "grito": 1
+   }
+  ],
+  [
+   0.48,
+   {
+    "grito": 0.7
+   }
+  ],
+  [
+   0.6,
+   {
+    "esforco": 0.6
+   }
+  ],
+  [
+   0.8,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   1.0,
+   {
+    "bravo": 0.45
+   }
+  ]
+ ],
+ "lamina_guarda": [
+  [
+   0,
+   {
+    "bravo": 0.25
+   }
+  ]
+ ],
+ "faca_guarda": [
+  [
+   0,
+   {
+    "bravo": 0.4
+   }
+  ]
+ ],
+ "machado_guarda": [
+  [
+   0,
+   {
+    "bravo": 0.4
+   }
+  ]
+ ],
+ "montante_guarda": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "montante_andar": [
+  [
+   0,
+   {
+    "bravo": 0.25
+   }
+  ]
+ ],
+ "montante_correr": [
+  [
+   0,
+   {
+    "bravo": 0.4
+   }
+  ]
+ ],
+ "lamina_talho": [
+  [
+   0,
+   {
+    "bravo": 0.25
+   }
+  ],
+  [
+   0.2,
+   {
+    "bravo": 0.8
+   }
+  ],
+  [
+   0.33,
+   {
+    "bravo": 0.4,
+    "esforco": 0.7
+   }
+  ],
+  [
+   0.5,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.85,
+   {
+    "bravo": 0.25
+   }
+  ]
+ ],
+ "lamina_reves": [
+  [
+   0,
+   {
+    "bravo": 0.25
+   }
+  ],
+  [
+   0.2,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   0.33,
+   {
+    "bravo": 0.5,
+    "esforco": 0.6
+   }
+  ],
+  [
+   0.5,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.85,
+   {
+    "bravo": 0.25
+   }
+  ]
+ ],
+ "lamina_fundo": [
+  [
+   0,
+   {
+    "bravo": 0.25
+   }
+  ],
+  [
+   0.18,
+   {
+    "bravo": 0.8
+   }
+  ],
+  [
+   0.32,
+   {
+    "bravo": 0.3,
+    "grito": 0.6
+   }
+  ],
+  [
+   0.5,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.9,
+   {
+    "bravo": 0.25
+   }
+  ]
+ ],
+ "faca_estocada": [
+  [
+   0,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.26,
+   {
+    "bravo": 0.5,
+    "esforco": 0.6
+   }
+  ],
+  [
+   0.45,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.7,
+   {
+    "bravo": 0.4
+   }
+  ]
+ ],
+ "faca_corte": [
+  [
+   0,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.27,
+   {
+    "bravo": 0.5,
+    "esforco": 0.6
+   }
+  ],
+  [
+   0.45,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.72,
+   {
+    "bravo": 0.4
+   }
+  ]
+ ],
+ "faca_abre": [
+  [
+   0,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.18,
+   {
+    "bravo": 0.6,
+    "esforco": 0.4
+   }
+  ],
+  [
+   0.4,
+   {
+    "grito": 0.8
+   }
+  ],
+  [
+   0.6,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   1.0,
+   {
+    "bravo": 0.4
+   }
+  ]
+ ],
+ "machado_fenda": [
+  [
+   0,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.28,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.42,
+   {
+    "grito": 0.9
+   }
+  ],
+  [
+   0.6,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   1.1,
+   {
+    "bravo": 0.4
+   }
+  ]
+ ],
+ "machado_ceifa": [
+  [
+   0,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.28,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.42,
+   {
+    "grito": 0.8
+   }
+  ],
+  [
+   0.62,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   1.1,
+   {
+    "bravo": 0.4
+   }
+  ]
+ ],
+ "machado_gancho": [
+  [
+   0,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.28,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.42,
+   {
+    "grito": 0.8
+   }
+  ],
+  [
+   0.62,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   1.1,
+   {
+    "bravo": 0.4
+   }
+  ]
+ ],
+ "montante_talho": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.32,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.46,
+   {
+    "grito": 1
+   }
+  ],
+  [
+   0.66,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   1.25,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "montante_varre": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.32,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.46,
+   {
+    "grito": 0.9
+   }
+  ],
+  [
+   0.68,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   1.25,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "montante_estocada": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.26,
+   {
+    "bravo": 0.9
+   }
+  ],
+  [
+   0.42,
+   {
+    "grito": 0.8
+   }
+  ],
+  [
+   0.6,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   1.1,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "montante_aparar": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.06,
+   {
+    "esforco": 0.9,
+    "piscando": 0.3
+   }
+  ],
+  [
+   0.24,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   0.52,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "montante_aparar_alto": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.07,
+   {
+    "esforco": 0.9,
+    "piscando": 0.4
+   }
+  ],
+  [
+   0.28,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   0.58,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "cajado_guarda": [
+  [
+   0,
+   {
+    "desconfiado": 0.3
+   }
+  ]
+ ],
+ "cajado_andar": [
+  [
+   0,
+   {
+    "desconfiado": 0.2
+   }
+  ]
+ ],
+ "cajado_correr": [
+  [
+   0,
+   {
+    "bravo": 0.25
+   }
+  ]
+ ],
+ "cajado_conjurar": [
+  [
+   0,
+   {
+    "bravo": 0.3
+   }
+  ]
+ ],
+ "cajado_pancada": [
+  [
+   0,
+   {
+    "desconfiado": 0.3
+   }
+  ],
+  [
+   0.3,
+   {
+    "esforco": 0.6
+   }
+  ],
+  [
+   0.48,
+   {
+    "bravo": 0.5,
+    "grito": 0.5
+   }
+  ],
+  [
+   0.7,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   1.25,
+   {
+    "desconfiado": 0.3
+   }
+  ]
+ ],
+ "cajado_varrida": [
+  [
+   0,
+   {
+    "desconfiado": 0.3
+   }
+  ],
+  [
+   0.28,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   0.46,
+   {
+    "bravo": 0.4,
+    "esforco": 0.6
+   }
+  ],
+  [
+   0.68,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   1.25,
+   {
+    "desconfiado": 0.3
+   }
+  ]
+ ],
+ "cajado_estocada": [
+  [
+   0,
+   {
+    "desconfiado": 0.3
+   }
+  ],
+  [
+   0.28,
+   {
+    "bravo": 0.8
+   }
+  ],
+  [
+   0.46,
+   {
+    "bravo": 0.5,
+    "grito": 0.4
+   }
+  ],
+  [
+   0.66,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   1.2,
+   {
+    "desconfiado": 0.3
+   }
+  ]
+ ],
+ "cajado_cravar": [
+  [
+   0,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.2,
+   {
+    "esforco": 0.5
+   }
+  ],
+  [
+   0.36,
+   {
+    "bravo": 0.5,
+    "grito": 0.7
+   }
+  ],
+  [
+   0.6,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   1.1,
+   {
+    "desconfiado": 0.3
+   }
+  ]
+ ],
+ "cajado_aparar": [
+  [
+   0,
+   {
+    "desconfiado": 0.3
+   }
+  ],
+  [
+   0.06,
+   {
+    "esforco": 0.9,
+    "piscando": 0.4
+   }
+  ],
+  [
+   0.26,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.55,
+   {
+    "desconfiado": 0.3
+   }
+  ]
+ ],
+ "cajado_aparar_alto": [
+  [
+   0,
+   {
+    "desconfiado": 0.3
+   }
+  ],
+  [
+   0.07,
+   {
+    "esforco": 0.9,
+    "piscando": 0.5
+   }
+  ],
+  [
+   0.3,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.6,
+   {
+    "desconfiado": 0.3
+   }
+  ]
+ ],
+ "adaga_guarda": [
+  [
+   0,
+   {
+    "desconfiado": 0.4
+   }
+  ]
+ ],
+ "adaga_andar": [
+  [
+   0,
+   {
+    "desconfiado": 0.3
+   }
+  ]
+ ],
+ "adaga_correr": [
+  [
+   0,
+   {
+    "bravo": 0.25
+   }
+  ]
+ ],
+ "adaga_conjurar": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "adaga_sacar": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.2,
+   {
+    "desconfiado": 0.4
+   }
+  ],
+  [
+   0.56,
+   {
+    "desconfiado": 0.4
+   }
+  ]
+ ],
+ "adaga_guardar": [
+  [
+   0,
+   {
+    "desconfiado": 0.2
+   }
+  ],
+  [
+   0.95,
+   {}
+  ]
+ ],
+ "adaga_descida": [
+  [
+   0,
+   {
+    "desconfiado": 0.4
+   }
+  ],
+  [
+   0.18,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   0.34,
+   {
+    "bravo": 0.5,
+    "grito": 0.4
+   }
+  ],
+  [
+   0.55,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.85,
+   {
+    "desconfiado": 0.4
+   }
+  ]
+ ],
+ "adaga_diagonal": [
+  [
+   0,
+   {
+    "desconfiado": 0.4
+   }
+  ],
+  [
+   0.18,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   0.34,
+   {
+    "bravo": 0.5,
+    "esforco": 0.5
+   }
+  ],
+  [
+   0.55,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.85,
+   {
+    "desconfiado": 0.4
+   }
+  ]
+ ],
+ "adaga_peito": [
+  [
+   0,
+   {
+    "desconfiado": 0.4
+   }
+  ],
+  [
+   0.2,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   0.35,
+   {
+    "bravo": 0.6,
+    "esforco": 0.4
+   }
+  ],
+  [
+   0.55,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.85,
+   {
+    "desconfiado": 0.4
+   }
+  ]
+ ],
+ "adaga_disparar": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.12,
+   {
+    "esforco": 0.4
+   }
+  ],
+  [
+   0.24,
+   {
+    "bravo": 0.5,
+    "grito": 0.6
+   }
+  ],
+  [
+   0.5,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.85,
+   {
+    "desconfiado": 0.4
+   }
+  ]
+ ],
+ "adaga_aparar": [
+  [
+   0,
+   {
+    "desconfiado": 0.4
+   }
+  ],
+  [
+   0.06,
+   {
+    "esforco": 0.9,
+    "piscando": 0.4
+   }
+  ],
+  [
+   0.26,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.55,
+   {
+    "desconfiado": 0.4
+   }
+  ]
+ ],
+ "adaga_aparar_alto": [
+  [
+   0,
+   {
+    "desconfiado": 0.4
+   }
+  ],
+  [
+   0.07,
+   {
+    "esforco": 0.9,
+    "piscando": 0.5
+   }
+  ],
+  [
+   0.3,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.6,
+   {
+    "desconfiado": 0.4
+   }
+  ]
+ ],
+ "varinha_guarda": [
+  [
+   0,
+   {
+    "desconfiado": 0.35
+   }
+  ]
+ ],
+ "varinha_andar": [
+  [
+   0,
+   {
+    "desconfiado": 0.25
+   }
+  ]
+ ],
+ "varinha_correr": [
+  [
+   0,
+   {
+    "bravo": 0.25
+   }
+  ]
+ ],
+ "varinha_conjurar": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "varinha_estalo": [
+  [
+   0,
+   {
+    "desconfiado": 0.35
+   }
+  ],
+  [
+   0.22,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.36,
+   {
+    "bravo": 0.7,
+    "grito": 0.25
+   }
+  ],
+  [
+   0.58,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.95,
+   {
+    "desconfiado": 0.35
+   }
+  ]
+ ],
+ "varinha_risco": [
+  [
+   0,
+   {
+    "desconfiado": 0.35
+   }
+  ],
+  [
+   0.22,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.38,
+   {
+    "bravo": 0.6,
+    "esforco": 0.4
+   }
+  ],
+  [
+   0.6,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.98,
+   {
+    "desconfiado": 0.35
+   }
+  ]
+ ],
+ "varinha_fundo": [
+  [
+   0,
+   {
+    "desconfiado": 0.35
+   }
+  ],
+  [
+   0.26,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   0.42,
+   {
+    "bravo": 0.5,
+    "grito": 0.4
+   }
+  ],
+  [
+   0.64,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   1.05,
+   {
+    "desconfiado": 0.35
+   }
+  ]
+ ],
+ "varinha_disparar": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.17,
+   {
+    "esforco": 0.5
+   }
+  ],
+  [
+   0.3,
+   {
+    "bravo": 0.5,
+    "grito": 0.7
+   }
+  ],
+  [
+   0.56,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   0.95,
+   {
+    "desconfiado": 0.35
+   }
+  ]
+ ],
+ "varinha_aparar": [
+  [
+   0,
+   {
+    "desconfiado": 0.35
+   }
+  ],
+  [
+   0.06,
+   {
+    "esforco": 0.9,
+    "piscando": 0.4
+   }
+  ],
+  [
+   0.26,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.55,
+   {
+    "desconfiado": 0.35
+   }
+  ]
+ ],
+ "varinha_aparar_alto": [
+  [
+   0,
+   {
+    "desconfiado": 0.35
+   }
+  ],
+  [
+   0.07,
+   {
+    "esforco": 0.9,
+    "piscando": 0.5
+   }
+  ],
+  [
+   0.3,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.6,
+   {
+    "desconfiado": 0.35
+   }
+  ]
+ ],
+ "cajado_sacar": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.2,
+   {
+    "desconfiado": 0.5
+   }
+  ],
+  [
+   0.74,
+   {
+    "desconfiado": 0.3
+   }
+  ]
+ ],
+ "cajado_guardar": [
+  [
+   0,
+   {
+    "desconfiado": 0.2
+   }
+  ],
+  [
+   0.95,
+   {}
+  ]
+ ],
+ "montante_sacar": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.2,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.68,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "montante_guardar": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.95,
+   {}
+  ]
+ ],
+ "escudo_guarda": [
+  [
+   0,
+   {
+    "bravo": 0.3
+   }
+  ]
+ ],
+ "escudo_andar": [
+  [
+   0,
+   {
+    "bravo": 0.25
+   }
+  ]
+ ],
+ "escudo_correr": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "escudo_estocada": [
+  [
+   0,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.2,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   0.32,
+   {
+    "bravo": 0.5,
+    "esforco": 0.6
+   }
+  ],
+  [
+   0.5,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.85,
+   {
+    "bravo": 0.3
+   }
+  ]
+ ],
+ "escudo_talho": [
+  [
+   0,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.24,
+   {
+    "bravo": 0.8
+   }
+  ],
+  [
+   0.36,
+   {
+    "bravo": 0.4,
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.55,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   0.95,
+   {
+    "bravo": 0.3
+   }
+  ]
+ ],
+ "escudo_investida": [
+  [
+   0,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.12,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   0.21,
+   {
+    "bravo": 0.3,
+    "grito": 0.7
+   }
+  ],
+  [
+   0.34,
+   {
+    "bravo": 0.8
+   }
+  ],
+  [
+   0.45,
+   {
+    "grito": 0.8
+   }
+  ],
+  [
+   0.62,
+   {
+    "bravo": 0.7
+   }
+  ],
+  [
+   1.1,
+   {
+    "bravo": 0.3
+   }
+  ]
+ ],
+ "escudo_aparar": [
+  [
+   0,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.06,
+   {
+    "esforco": 0.8,
+    "piscando": 0.3
+   }
+  ],
+  [
+   0.22,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   0.48,
+   {
+    "bravo": 0.3
+   }
+  ]
+ ],
+ "escudo_aparar_alto": [
+  [
+   0,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.06,
+   {
+    "esforco": 0.9,
+    "piscando": 0.4
+   }
+  ],
+  [
+   0.26,
+   {
+    "bravo": 0.6
+   }
+  ],
+  [
+   0.55,
+   {
+    "bravo": 0.3
+   }
+  ]
+ ],
+ "cetro_guarda": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "cetro_andar": [
+  [
+   0,
+   {
+    "desconfiado": 0.1
+   }
+  ]
+ ],
+ "cetro_correr": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ]
+ ],
+ "cetro_desce": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.24,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.46,
+   {
+    "bravo": 0.5,
+    "grito": 0.2
+   }
+  ],
+  [
+   0.68,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   1.1,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "cetro_abre": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.24,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.46,
+   {
+    "bravo": 0.5,
+    "grito": 0.2
+   }
+  ],
+  [
+   0.68,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   1.1,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "cetro_ergue": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.24,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.46,
+   {
+    "bravo": 0.5,
+    "grito": 0.2
+   }
+  ],
+  [
+   0.68,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   1.1,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "cetro_conjurar": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ]
+ ],
+ "cetro_disparar": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.17,
+   {
+    "esforco": 0.4
+   }
+  ],
+  [
+   0.3,
+   {
+    "bravo": 0.45,
+    "grito": 0.6
+   }
+  ],
+  [
+   0.55,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   1.0,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "martelo_conjurar": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ]
+ ],
+ "martelo_disparar": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.17,
+   {
+    "esforco": 0.4
+   }
+  ],
+  [
+   0.3,
+   {
+    "bravo": 0.45,
+    "grito": 0.6
+   }
+  ],
+  [
+   0.55,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   1.0,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ]
+ ],
+ "escudo_martelo_conjurar": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ]
+ ],
+ "escudo_martelo_disparar": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.17,
+   {
+    "esforco": 0.4
+   }
+  ],
+  [
+   0.3,
+   {
+    "bravo": 0.45,
+    "grito": 0.6
+   }
+  ],
+  [
+   0.55,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   1.0,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ]
+ ],
+ "martelo_guarda": [
+  [
+   0,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ]
+ ],
+ "martelo_marreta": [
+  [
+   0,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ],
+  [
+   0.25,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.4,
+   {
+    "esforco": 1
+   }
+  ],
+  [
+   0.52,
+   {
+    "grito": 1
+   }
+  ],
+  [
+   0.66,
+   {
+    "grito": 0.5,
+    "surpreso": 0.4
+   }
+  ],
+  [
+   0.88,
+   {
+    "esforco": 0.7
+   }
+  ],
+  [
+   1.25,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ]
+ ],
+ "martelo_roda": [
+  [
+   0,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ],
+  [
+   0.27,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.5,
+   {
+    "grito": 0.9
+   }
+  ],
+  [
+   0.64,
+   {
+    "surpreso": 0.7
+   }
+  ],
+  [
+   0.8,
+   {
+    "surpreso": 0.4,
+    "esforco": 0.3
+   }
+  ],
+  [
+   1.0,
+   {
+    "esforco": 0.5
+   }
+  ],
+  [
+   1.25,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ]
+ ],
+ "martelo_sobe": [
+  [
+   0,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ],
+  [
+   0.28,
+   {
+    "esforco": 0.9
+   }
+  ],
+  [
+   0.48,
+   {
+    "grito": 0.9
+   }
+  ],
+  [
+   0.62,
+   {
+    "surpreso": 0.8
+   }
+  ],
+  [
+   0.82,
+   {
+    "surpreso": 0.5,
+    "esforco": 0.3
+   }
+  ],
+  [
+   1.02,
+   {
+    "esforco": 0.5
+   }
+  ],
+  [
+   1.3,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ]
+ ],
+ "escudo_martelo_guarda": [
+  [
+   0,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ]
+ ],
+ "escudo_martelo_marreta": [
+  [
+   0,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ],
+  [
+   0.25,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.4,
+   {
+    "esforco": 1
+   }
+  ],
+  [
+   0.52,
+   {
+    "grito": 1
+   }
+  ],
+  [
+   0.66,
+   {
+    "grito": 0.5,
+    "surpreso": 0.4
+   }
+  ],
+  [
+   0.88,
+   {
+    "esforco": 0.7
+   }
+  ],
+  [
+   1.25,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ]
+ ],
+ "escudo_martelo_roda": [
+  [
+   0,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ],
+  [
+   0.27,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.5,
+   {
+    "grito": 0.9
+   }
+  ],
+  [
+   0.64,
+   {
+    "surpreso": 0.7
+   }
+  ],
+  [
+   0.8,
+   {
+    "surpreso": 0.4,
+    "esforco": 0.3
+   }
+  ],
+  [
+   1.0,
+   {
+    "esforco": 0.5
+   }
+  ],
+  [
+   1.25,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ]
+ ],
+ "escudo_martelo_sobe": [
+  [
+   0,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ],
+  [
+   0.28,
+   {
+    "esforco": 0.9
+   }
+  ],
+  [
+   0.48,
+   {
+    "grito": 0.9
+   }
+  ],
+  [
+   0.62,
+   {
+    "surpreso": 0.8
+   }
+  ],
+  [
+   0.82,
+   {
+    "surpreso": 0.5,
+    "esforco": 0.3
+   }
+  ],
+  [
+   1.02,
+   {
+    "esforco": 0.5
+   }
+  ],
+  [
+   1.3,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ]
+ ],
+ "martelo_andar": [
+  [
+   0,
+   {
+    "bravo": 0.15,
+    "esforco": 0.1
+   }
+  ]
+ ],
+ "martelo_correr": [
+  [
+   0,
+   {
+    "esforco": 0.35
+   }
+  ]
+ ],
+ "cetro_aparar": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.07,
+   {
+    "esforco": 0.9,
+    "piscando": 0.4
+   }
+  ],
+  [
+   0.28,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.55,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "cetro_aparar_alto": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.08,
+   {
+    "esforco": 0.9,
+    "piscando": 0.6
+   }
+  ],
+  [
+   0.32,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.6,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "martelo_aparar": [
+  [
+   0,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ],
+  [
+   0.07,
+   {
+    "esforco": 0.9,
+    "piscando": 0.4
+   }
+  ],
+  [
+   0.28,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.55,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ]
+ ],
+ "martelo_aparar_alto": [
+  [
+   0,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ],
+  [
+   0.08,
+   {
+    "esforco": 0.9,
+    "piscando": 0.6
+   }
+  ],
+  [
+   0.32,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.6,
+   {
+    "bravo": 0.25,
+    "esforco": 0.15
+   }
+  ]
+ ],
+ "parado_armado": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "correr": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ]
+ ],
+ "bocejar": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.35,
+   {
+    "sono": 0.8
+   }
+  ],
+  [
+   0.75,
+   {
+    "sono": 0.3,
+    "bocejo": 0.6
+   }
+  ],
+  [
+   1.25,
+   {
+    "bocejo": 1
+   }
+  ],
+  [
+   2.0,
+   {
+    "bocejo": 1
+   }
+  ],
+  [
+   2.6,
+   {
+    "sono": 0.7
+   }
+  ],
+  [
+   3.3,
+   {
+    "piscando": 0.5
+   }
+  ],
+  [
+   3.8,
+   {}
+  ]
+ ],
+ "correr_armado": [
+  [
+   0,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "andar_armado": [
+  [
+   0,
+   {
+    "bravo": 0.25
+   }
+  ]
+ ],
+ "escudo_sacar": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.17,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.6,
+   {
+    "bravo": 0.35
+   }
+  ]
+ ],
+ "escudo_guardar": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.5,
+   {
+    "desconfiado": 0.3
+   }
+  ],
+  [
+   0.95,
+   {}
+  ]
+ ],
+ "sacar": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.17,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.56,
+   {
+    "bravo": 0.45
+   }
+  ]
+ ],
+ "guardar": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.5,
+   {
+    "desconfiado": 0.3
+   }
+  ],
+  [
+   0.95,
+   {}
+  ]
+ ],
+ "sacar_costas": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.2,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.6,
+   {
+    "bravo": 0.4
+   }
+  ]
+ ],
+ "guardar_costas": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.95,
+   {}
+  ]
+ ],
+ "sacar_arco": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.2,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.6,
+   {
+    "bravo": 0.4
+   }
+  ]
+ ],
+ "guardar_arco": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.95,
+   {}
+  ]
+ ],
+ "sentar_aprendiz": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.45,
+   {}
+  ],
+  [
+   0.62,
+   {
+    "surpreso": 0.6,
+    "dor": 0.3
+   }
+  ],
+  [
+   0.85,
+   {
+    "alegria": 0.5
+   }
+  ],
+  [
+   1.05,
+   {
+    "alegria": 0.3
+   }
+  ]
+ ],
+ "sentado_aprendiz": [
+  [
+   0,
+   {
+    "alegria": 0.3
+   }
+  ]
+ ],
+ "erguer_aprendiz": [
+  [
+   0,
+   {
+    "alegria": 0.2
+   }
+  ],
+  [
+   0.3,
+   {
+    "esforco": 0.6
+   }
+  ],
+  [
+   0.8,
+   {}
+  ]
+ ],
+ "sentado_mago": [
+  [
+   0,
+   {
+    "piscando": 1
+   }
+  ]
+ ],
+ "sentar_mago": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.9,
+   {}
+  ],
+  [
+   1.25,
+   {
+    "piscando": 1
+   }
+  ]
+ ],
+ "erguer_mago": [
+  [
+   0,
+   {
+    "piscando": 1
+   }
+  ],
+  [
+   0.2,
+   {}
+  ],
+  [
+   1.0,
+   {}
+  ]
+ ],
+ "arco_guarda": [
+  [
+   0,
+   {
+    "desconfiado": 0.2
+   }
+  ]
+ ],
+ "arco_andar": [
+  [
+   0,
+   {
+    "desconfiado": 0.1
+   }
+  ]
+ ],
+ "arco_correr": [
+  [
+   0,
+   {
+    "bravo": 0.15
+   }
+  ]
+ ],
+ "arco_atirar": [
+  [
+   0,
+   {
+    "desconfiado": 0.2
+   }
+  ],
+  [
+   0.22,
+   {
+    "desconfiado": 0.4
+   }
+  ],
+  [
+   0.4,
+   {
+    "desconfiado": 0.55,
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.49,
+   {
+    "desconfiado": 0.55,
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.58,
+   {
+    "bravo": 0.2
+   }
+  ],
+  [
+   0.81,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   1.26,
+   {
+    "desconfiado": 0.2
+   }
+  ]
+ ],
+ "arco_aparar": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.06,
+   {
+    "bravo": 0.5,
+    "piscando": 0.45
+   }
+  ],
+  [
+   0.22,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.55,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "arco_aparar_alto": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.06,
+   {
+    "bravo": 0.5,
+    "piscando": 0.45
+   }
+  ],
+  [
+   0.22,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.6,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "arcada_guarda": [
+  [
+   0,
+   {
+    "desconfiado": 0.15,
+    "bravo": 0.1
+   }
+  ]
+ ],
+ "arcada_andar": [
+  [
+   0,
+   {
+    "desconfiado": 0.1
+   }
+  ]
+ ],
+ "arcada_correr": [
+  [
+   0,
+   {
+    "bravo": 0.2
+   }
+  ]
+ ],
+ "arcada_desce": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.19,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.38,
+   {
+    "bravo": 0.5,
+    "grito": 0.2
+   }
+  ],
+  [
+   0.6,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.95,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "arcada_volta": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.19,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.38,
+   {
+    "bravo": 0.5,
+    "grito": 0.2
+   }
+  ],
+  [
+   0.6,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.95,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "arcada_ponta": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.18,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.36,
+   {
+    "bravo": 0.5,
+    "grito": 0.2
+   }
+  ],
+  [
+   0.58,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.9,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "arcada_aparar": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.06,
+   {
+    "bravo": 0.5,
+    "piscando": 0.45
+   }
+  ],
+  [
+   0.22,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.55,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "arcada_aparar_alto": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.06,
+   {
+    "bravo": 0.5,
+    "piscando": 0.45
+   }
+  ],
+  [
+   0.22,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.6,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "mateira_guarda": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "mateira_andar": [
+  [
+   0,
+   {}
+  ]
+ ],
+ "mateira_correr": [
+  [
+   0,
+   {
+    "bravo": 0.15
+   }
+  ]
+ ],
+ "mateira_talho": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.15,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.3,
+   {
+    "bravo": 0.5,
+    "grito": 0.1
+   }
+  ],
+  [
+   0.52,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.82,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "mateira_lasca": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.15,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.3,
+   {
+    "bravo": 0.5,
+    "grito": 0.1
+   }
+  ],
+  [
+   0.52,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.82,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "mateira_bote": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.16,
+   {
+    "bravo": 0.35
+   }
+  ],
+  [
+   0.32,
+   {
+    "bravo": 0.5,
+    "grito": 0.25
+   }
+  ],
+  [
+   0.54,
+   {
+    "bravo": 0.3
+   }
+  ],
+  [
+   0.9,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "mateira_aparar": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.06,
+   {
+    "bravo": 0.5,
+    "piscando": 0.45
+   }
+  ],
+  [
+   0.22,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.52,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "mateira_aparar_alto": [
+  [
+   0,
+   {
+    "desconfiado": 0.15
+   }
+  ],
+  [
+   0.06,
+   {
+    "bravo": 0.5,
+    "piscando": 0.45
+   }
+  ],
+  [
+   0.22,
+   {
+    "bravo": 0.4
+   }
+  ],
+  [
+   0.56,
+   {
+    "desconfiado": 0.15
+   }
+  ]
+ ],
+ "sentado_clerigo": [
+  [
+   0,
+   {
+    "piscando": 1
+   }
+  ]
+ ],
+ "sentar_clerigo": [
+  [
+   0,
+   {}
+  ],
+  [
+   1.0,
+   {}
+  ],
+  [
+   1.4,
+   {
+    "piscando": 1
+   }
+  ]
+ ],
+ "erguer_clerigo": [
+  [
+   0,
+   {
+    "piscando": 1
+   }
+  ],
+  [
+   0.25,
+   {}
+  ],
+  [
+   1.05,
+   {}
+  ]
+ ],
+ "sentado_espadachim": [
+  [
+   0,
+   {
+    "desconfiado": 0.18
+   }
+  ]
+ ],
+ "sentado_arqueiro": [
+  [
+   0,
+   {
+    "desconfiado": 0.35
+   }
+  ]
+ ],
+ "olhar": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.8,
+   {
+    "desconfiado": 0.5
+   }
+  ],
+  [
+   1.6,
+   {
+    "desconfiado": 0.4
+   }
+  ],
+  [
+   2.0,
+   {}
+  ],
+  [
+   2.6,
+   {
+    "desconfiado": 0.5
+   }
+  ],
+  [
+   3.3,
+   {
+    "desconfiado": 0.3
+   }
+  ],
+  [
+   4.2,
+   {}
+  ]
+ ],
+ "ajeitar": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.7,
+   {
+    "desconfiado": 0.6
+   }
+  ],
+  [
+   1.8,
+   {
+    "desconfiado": 0.7
+   }
+  ],
+  [
+   2.4,
+   {
+    "alegria": 0.0
+   }
+  ],
+  [
+   3.4,
+   {}
+  ]
+ ],
+ "vitoria": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.22,
+   {
+    "bravo": 0.5
+   }
+  ],
+  [
+   0.42,
+   {
+    "alegria": 1
+   }
+  ],
+  [
+   1.5,
+   {
+    "alegria": 1
+   }
+  ],
+  [
+   1.9,
+   {}
+  ]
+ ],
+ "interagir": [
+  [
+   0,
+   {}
+  ],
+  [
+   0.35,
+   {
+    "desconfiado": 0.4
+   }
+  ],
+  [
+   1.0,
+   {
+    "desconfiado": 0.3
+   }
+  ],
+  [
+   1.3,
+   {}
+  ]
+ ],
+ "cair": [
+  [
+   0,
+   {
+    "dor": 0.6
+   }
+  ],
+  [
+   0.1,
+   {
+    "dor": 1
+   }
+  ],
+  [
+   0.55,
+   {
+    "dor": 1
+   }
+  ],
+  [
+   0.8,
+   {
+    "caido": 1
+   }
+  ]
+ ],
+ "levantar": [
+  [
+   0,
+   {
+    "caido": 1
+   }
+  ],
+  [
+   0.3,
+   {
+    "caido": 0.5,
+    "esforco": 0.3
+   }
+  ],
+  [
+   0.5,
+   {
+    "esforco": 0.8
+   }
+  ],
+  [
+   0.8,
+   {
+    "esforco": 0.5
+   }
+  ],
+  [
+   1.1,
+   {}
+  ]
+ ]
+}

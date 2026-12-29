@@ -1,0 +1,43 @@
+# .NET
+artifacts/
+*.user
+.vs/
+.idea/
+
+# Ambiente local: certificados, senhas, banco de teste
+.local/
+.env
+*.pfx
+*.pem
+*.key
+
+# Unity
+client/[Ll]ibrary/
+client/[Tt]emp/
+client/[Oo]bj/
+client/[Bb]uild*/
+client/[Ll]ogs/
+client/[Uu]ser[Ss]ettings/
+client/*.csproj
+client/*.sln
+client/*.slnx
+client/.vscode/
+client/Assets/_Recovery*
+
+# Gerado por gehena.ps1 preparar-client
+client/Packages/com.willenworks.gehena.shared/Runtime*
+client/Assets/StreamingAssets*
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Python
+__pycache__/
+
+# Gerado ao refazer os guias
+docs/guias/fonte/*.html
+docs/guias/fonte/*.pdf
+tools/oficina/relatorio_classes/*/rel.*
+tools/oficina/relatorio_classes/*/edge/

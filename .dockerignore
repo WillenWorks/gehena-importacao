@@ -1,0 +1,10 @@
+*
+!global.json
+!Directory.*.props
+!content
+!db
+!shared
+!server
+server/tests
+**/bin
+**/obj

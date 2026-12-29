@@ -1,0 +1,25 @@
+{
+	admin off
+	# HTTP/3 usaria a porta 443 em UDP, que não é aberta.
+	servers {
+		protocols h1 h2
+	}
+}
+
+{$DOMINIO} {
+	{$CADDY_TLS}
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+	request_body {
+		max_size 16KB
+	}
+	handle /v1/* {
+		reverse_proxy api:7780
+	}
+	handle {
+		respond "Gehena" 200
+	}
+}

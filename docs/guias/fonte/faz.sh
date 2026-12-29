@@ -1,0 +1,2 @@
+# Gera um guia em PDF. Uso: bash faz.sh projeto|armagedon      (precisa do Microsoft Edge)
+cd "$(dirname "$0")" && python $1.py && W=$(cygpath -w "$PWD") && "/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" --headless --disable-gpu --user-data-dir="$(cygpath -w "${TMPDIR:-/tmp}/guia-edge")" --no-pdf-header-footer --print-to-pdf="$W\\$1.pdf" "file:///$(cygpath -m "$PWD")/$1.html" 2>&1 | tail -1

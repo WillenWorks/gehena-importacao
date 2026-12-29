@@ -1,0 +1,7 @@
+id: coelho
+nome: Coelho
+nivel: 1
+familia: fera
+comportamento: passivo
+corpo: 0.3
+fonte: animal comum

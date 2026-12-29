@@ -1,0 +1,2376 @@
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 90 70 0 51 0 0 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 21 18 5 15 5 5 195.5 80.85 1.2733875 25.935 22.575 22.575 42.5 24 1.07142857143 0.967741935484 0.03875
+sugere 9 90 70 0 51 0 0 21 18 5 15 5 5
+ficha espadachim 10 1 espada_2m pesada - 0 23 19 5 15 5 5 253 84 1.323 71.55 43 43 110 40 1.33136094675 0.967741935484 0.03875
+sugere 10 90 70 0 51 0 0 23 19 5 15 5 5
+ficha espadachim 25 18 espada_2m pesada - 1 41 32 5 24 5 5 546.1 131.25 2.0671875 159.885 81.7 81.7 207 61 1.22950819672 0.961538461538 0.04
+sugere 25 90 70 0 51 0 0 41 32 5 24 5 5
+ficha espadachim 39 29 espada_2m pesada - 2 53 41 5 31 5 5 851.36 175.35 2.7617625 260.275 120.185 120.185 300.8 82.8 1.16580310881 0.955414012739 0.04125
+sugere 39 90 70 0 51 0 0 53 41 5 31 5 5
+ficha cavaleiro 40 1 espada_2m pesada - 2 54 42 5 31 5 5 870.4 178.5 2.811375 320.32 143.62 143.62 373.6 103.6 1.15979381443 0.955414012739 0.04125
+sugere 40 90 70 0 51 0 0 54 42 5 31 5 5
+ficha cavaleiro 41 6 espada_2m pesada - 2 54 43 5 32 5 5 902.52 181.65 2.8609875 325.68 144.695 144.695 377.6 103.6 1.14795918367 0.955414012739 0.04125
+sugere 41 90 70 0 51 0 0 54 43 5 32 5 5
+ficha cavaleiro 60 21 espada_2m pesada - 3 68 53 5 39 5 5 1343.2 241.5 3.803625 539.5 212.635 212.635 547.8 147.8 1.07655502392 0.955414012739 0.04125
+sugere 60 90 70 0 51 0 0 68 53 5 39 5 5
+ficha cavaleiro 75 29 espada_2m pesada - 4 77 61 5 44 5 5 1717.6 288.75 4.5478125 691.3 254.775 254.775 644 172 1.03211009174 0.955414012739 0.04125
+sugere 75 90 70 0 51 0 0 77 61 5 44 5 5
+ficha cavaleiro 99 40 espada_2m pesada - 5 90 70 5 51 5 5 2345.6 364.35 5.7385125 980.88 331.1 331.1 824 219 0.978260869565 0.955414012739 0.04125
+sugere 99 90 70 0 51 0 0 90 70 5 51 5 5
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 70 0 0 88 0 55 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 18 5 5 21 5 15 205.7 80.85 1.3946625 25.305 24.675 24.675 54.5 34 1.16129032258 0.967741935484 0.06375
+sugere 9 70 0 0 88 0 55 18 5 5 21 5 15
+ficha espadachim 10 1 martelo_1m pesada pesado 0 20 5 5 22 5 16 268.4 84 1.4616 56.32 47.4 47.4 154 51 1.38483870968 0.967741935484 0.06625
+sugere 10 70 0 0 88 0 55 20 5 5 22 5 16
+ficha espadachim 25 18 martelo_1m pesada pesado 1 32 5 5 39 5 26 610.6 131.25 2.480625 125.16 97.66 97.66 287 82 1.37596153846 0.961538461538 0.0925
+sugere 25 70 0 0 88 0 55 32 5 5 39 5 26
+ficha espadachim 39 29 martelo_1m pesada pesado 2 42 5 5 51 5 33 976.56 175.35 3.4982325 201.105 151.489 151.489 410.8 110.8 1.36719745223 0.955414012739 0.11125
+sugere 39 70 0 0 88 0 55 42 5 5 51 5 33
+ficha templario 40 1 martelo_1m pesada pesado 2 42 5 5 52 5 34 1004.8 178.5 3.58785 244.2 182.364 182.364 505.6 132.6 1.36719745223 0.955414012739 0.11375
+sugere 40 70 0 0 88 0 55 42 5 5 52 5 34
+ficha templario 41 6 martelo_1m pesada pesado 2 42 5 5 53 5 35 1039.86 181.65 3.70566 248.83 186.421 186.421 509.6 134.6 1.36719745223 0.955414012739 0.11875
+sugere 41 70 0 0 88 0 55 42 5 5 53 5 35
+ficha templario 60 21 martelo_1m pesada pesado 3 53 5 5 66 5 42 1628.4 241.5 5.2164 398.94 289.777 289.777 739.8 186.8 1.36719745223 0.955414012739 0.13875
+sugere 60 70 0 0 88 0 55 53 5 5 66 5 42
+ficha templario 75 29 martelo_1m pesada pesado 4 60 5 5 75 5 48 2124.4 288.75 6.5401875 507.645 363.795 363.795 866 218 1.36719745223 0.955414012739 0.15625
+sugere 75 70 0 0 88 0 55 60 5 5 75 5 48
+ficha templario 99 40 martelo_1m pesada pesado 5 70 5 5 88 5 55 3005.3 364.35 8.6897475 710.205 497.42 497.42 1104 273 1.36719745223 0.955414012739 0.17625
+sugere 99 70 0 0 88 0 55 70 5 5 88 5 55
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 80 90 40 25 0 0 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 19 20 12 9 5 5 185.3 80.85 1.2733875 26.25 22.575 22.575 30.5 24 1.05882352941 0.925925925926 0.0475
+sugere 9 80 90 40 25 0 0 19 20 12 9 5 5
+ficha espadachim 10 1 adaga media - 0 20 22 12 9 5 5 239.8 84 1.323 55.02 43 43 68 50 0.915697674419 0.925925925926 0.0475
+sugere 10 80 90 40 25 0 0 20 22 12 9 5 5
+ficha espadachim 25 18 adaga media - 1 35 39 19 13 5 5 498.8 131.25 2.0671875 125.61 81.7 81.7 123.8 81.4 0.828947368421 0.882352941176 0.0575
+sugere 25 80 90 40 25 0 0 35 39 19 13 5 5
+ficha espadachim 39 29 adaga media - 2 45 50 24 17 5 5 763.72 175.35 2.7617625 202.4 120.185 120.185 179.2 114 0.779702970297 0.852272727273 0.065
+sugere 39 80 90 40 25 0 0 45 50 24 17 5 5
+ficha mercenario 40 1 adaga media - 2 46 51 24 16 5 5 774.4 178.5 2.811375 246.33 143.62 143.62 218.8 145.2 0.775862068966 0.852272727273 0.065
+sugere 40 80 90 40 25 0 0 46 51 24 16 5 5
+ficha mercenario 41 6 adaga media - 2 46 52 25 16 5 5 791.34 181.65 2.8609875 250.2 144.695 144.695 218.8 145.2 0.764563106796 0.842696629213 0.0675
+sugere 41 80 90 40 25 0 0 46 52 25 16 5 5
+ficha mercenario 60 21 adaga media - 3 58 65 30 20 5 5 1150 241.5 3.803625 415.125 212.635 212.635 315 211.4 0.706278026906 0.815217391304 0.075
+sugere 60 80 90 40 25 0 0 58 65 30 20 5 5
+ficha mercenario 75 29 adaga media - 4 66 74 34 21 5 5 1423.8 288.75 4.5478125 531.65 254.775 254.775 365.2 247.6 0.673076923077 0.793650793651 0.08125
+sugere 75 80 90 40 25 0 0 66 74 34 21 5 5
+ficha mercenario 99 40 adaga media - 5 78 86 39 25 5 5 1905.8 364.35 5.7385125 756.84 331.1 331.1 467 318 0.63 0.769230769231 0.08875
+sugere 99 80 90 40 25 0 0 78 86 39 25 5 5
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 99 0 34 70 0 0 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 23 5 11 18 5 5 200.6 80.85 1.2733875 26.985 22.575 22.575 48.5 24 1.16129032258 0.931677018634 0.04625
+sugere 9 99 0 34 70 0 0 23 5 11 18 5 5
+ficha espadachim 10 1 machado_2m media - 0 25 5 11 19 5 5 261.8 84 1.323 83.39 43 43 88 50 1.6935483871 0.931677018634 0.04625
+sugere 10 99 0 34 70 0 0 25 5 11 19 5 5
+ficha espadachim 25 18 machado_2m media - 1 44 5 19 32 5 5 580.5 131.25 2.0671875 188.67 81.7 81.7 161.8 81.4 1.68269230769 0.882352941176 0.0575
+sugere 25 99 0 34 70 0 0 44 5 19 32 5 5
+ficha espadachim 39 29 machado_2m media - 2 58 5 22 42 5 5 920.22 175.35 2.7617625 309.59 120.185 120.185 229.2 114 1.67197452229 0.862068965517 0.0625
+sugere 39 99 0 34 70 0 0 58 5 22 42 5 5
+ficha ferreiro 40 1 machado_2m media - 2 59 5 22 43 5 5 947.2 178.5 2.811375 385.56 143.62 143.62 272.8 145.2 1.67197452229 0.862068965517 0.0625
+sugere 40 99 0 34 70 0 0 59 5 22 43 5 5
+ficha ferreiro 41 6 machado_2m media - 2 60 5 23 43 5 5 974.46 181.65 2.8609875 394.625 144.695 144.695 274.8 145.2 1.67197452229 0.857142857143 0.06375
+sugere 41 99 0 34 70 0 0 60 5 23 43 5 5
+ficha ferreiro 60 21 machado_2m media - 3 74 5 27 53 5 5 1472 241.5 3.803625 650.16 212.635 212.635 385 211.4 1.67197452229 0.828729281768 0.07125
+sugere 60 99 0 34 70 0 0 74 5 27 53 5 5
+ficha ferreiro 75 29 machado_2m media - 4 85 5 30 60 5 5 1898.4 288.75 4.5478125 840.06 254.775 254.775 449.2 247.6 1.67197452229 0.815217391304 0.075
+sugere 75 99 0 34 70 0 0 85 5 30 60 5 5
+ficha ferreiro 99 40 machado_2m media - 5 99 5 34 70 5 5 2624.14 364.35 5.7385125 1192.725 331.1 331.1 565 318 1.67197452229 0.789473684211 0.0825
+sugere 99 99 0 34 70 0 0 99 5 34 70 5 5
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 0 0 70 35 99 0 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 5 5 18 11 23 5 188.7 94.71 1.4916825 23.94 26.355 24.465 34.5 42 1.16129032258 0.892857142857 0.055
+sugere 9 0 0 70 35 99 0 5 5 18 11 23 5
+ficha mago 10 1 cajado_2m leve - 0 5 5 20 12 24 5 184.8 99.2 1.5624 75.9 75.9 46.8 59 79 1.54838709677 0.882352941176 0.0575
+sugere 10 0 0 70 35 99 0 5 5 20 12 24 5
+ficha mago 25 18 cajado_2m leve - 1 5 5 32 19 44 5 351 186.25 2.961375 165.68 165.68 99.18 101.2 146.8 1.54838709677 0.815217391304 0.0775
+sugere 25 0 0 70 35 99 0 5 5 32 19 44 5
+ficha mago 39 29 cajado_2m leve - 2 5 5 42 22 58 5 506.145 277.22 4.449381 269.505 269.505 156.52 134.4 208.2 1.54838709677 0.769230769231 0.09375
+sugere 39 0 0 70 35 99 0 5 5 42 22 58 5
+ficha bruxo 40 1 cajado_2m leve - 2 5 5 42 23 59 5 520.8 283.9 4.556595 330.77 330.77 187.708 162.4 250.8 1.54838709677 0.765306122449 0.095
+sugere 40 0 0 70 35 99 0 5 5 42 23 59 5
+ficha bruxo 41 6 cajado_2m leve - 2 5 5 43 23 60 5 531.34 294.1 4.720305 338.325 338.325 191.132 162.4 253.8 1.54838709677 0.757575757576 0.0975
+sugere 41 0 0 70 35 99 0 5 5 43 23 60 5
+ficha bruxo 60 21 cajado_2m leve - 3 5 5 53 27 74 5 761.1 430.1 6.96762 548.17 548.17 299.667 227.6 360 1.54838709677 0.714285714286 0.115
+sugere 60 0 0 70 35 99 0 5 5 53 27 74 5
+ficha bruxo 75 29 cajado_2m leve - 4 5 5 60 32 84 5 968.625 547.25 8.86545 694.26 694.26 373.275 269.8 420.2 1.54838709677 0.688073394495 0.125
+sugere 75 0 0 70 35 99 0 5 5 60 32 84 5
+ficha bruxo 99 40 cajado_2m leve - 5 5 5 70 35 99 5 1271.67 752.99 12.3113865 983.46 983.46 515.9 334.5 533 1.54838709677 0.652173913043 0.1425
+sugere 99 0 0 70 35 99 0 5 5 70 35 99 5
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 0 0 0 40 85 80 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 5 5 5 13 21 20 192.1 93.17 1.67706 22.575 27.51 27.405 38.5 55 1.16129032258 0.967741935484 0.07625
+sugere 9 0 0 0 40 85 80 5 5 5 13 21 20
+ficha mago 10 1 cajado_1m leve leve 0 5 5 5 14 22 21 188.1 97.6 1.77144 68.9 68.9 52.8 78 93 1.39548387097 0.967741935484 0.07875
+sugere 10 0 0 0 40 85 80 5 5 5 14 22 21
+ficha mago 25 18 cajado_1m leve leve 1 5 5 5 20 40 37 353.925 181.25 3.751875 157.44 157.44 121.98 128.2 174.8 1.39548387097 0.955414012739 0.12375
+sugere 25 0 0 0 40 85 80 5 5 5 20 40 37
+ficha mago 39 29 cajado_1m leve leve 2 5 5 5 25 50 48 518.49 263.86 5.93685 258.03 258.03 200.122 175.4 243.2 1.39548387097 0.949367088608 0.155
+sugere 39 0 0 0 40 85 80 5 5 5 25 50 48
+ficha shaman 40 1 cajado_1m leve leve 2 5 5 5 26 51 48 533.4 270.3 6.08175 314.64 314.64 239.812 213.4 285.8 1.39548387097 0.943396226415 0.15625
+sugere 40 0 0 0 40 85 80 5 5 5 26 51 48
+ficha shaman 41 6 cajado_1m leve leve 2 5 5 5 26 52 49 544.195 278.53 6.3922635 322.5 322.5 246.991 213.4 290.8 1.39548387097 0.943396226415 0.16375
+sugere 41 0 0 0 40 85 80 5 5 5 26 52 49
+ficha shaman 60 21 cajado_1m leve leve 3 5 5 5 33 65 61 802.4 407.1 10.197855 532.565 532.565 406.479 306.6 409 1.39548387097 0.943396226415 0.19875
+sugere 60 0 0 0 40 85 80 5 5 5 33 65 61
+ficha shaman 75 29 cajado_1m leve leve 4 5 5 5 36 74 69 1004.5 514.25 13.6533375 681.01 681.01 522.585 354.8 477.2 1.39548387097 0.943396226415 0.22375
+sugere 75 0 0 0 40 85 80 5 5 5 36 74 69
+ficha shaman 99 40 cajado_1m leve leve 5 5 5 5 40 85 80 1336.175 697.47 19.877895 964.32 964.32 740.74 443.5 598 1.39548387097 0.943396226415 0.25625
+sugere 99 0 0 0 40 85 80 5 5 5 40 85 80
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 0 0 70 35 99 0 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 5 5 18 11 23 5 188.7 94.71 1.4916825 23.94 26.355 24.465 34.5 42 1.16129032258 0.892857142857 0.055
+sugere 9 0 0 70 35 99 0 5 5 18 11 23 5
+ficha mago 10 1 cajado_2m leve - 0 5 5 20 12 24 5 184.8 99.2 1.5624 75.9 75.9 46.8 59 79 1.54838709677 0.882352941176 0.0575
+sugere 10 0 0 70 35 99 0 5 5 20 12 24 5
+ficha mago 25 18 cajado_2m leve - 1 5 5 32 19 44 5 351 186.25 2.961375 165.68 165.68 99.18 101.2 146.8 1.54838709677 0.815217391304 0.0775
+sugere 25 0 0 70 35 99 0 5 5 32 19 44 5
+ficha mago 39 29 cajado_2m leve - 2 5 5 42 22 58 5 506.145 277.22 4.449381 269.505 269.505 156.52 134.4 208.2 1.54838709677 0.769230769231 0.09375
+sugere 39 0 0 70 35 99 0 5 5 42 22 58 5
+ficha feiticeiro 40 1 cajado_2m leve - 2 5 5 42 23 59 5 520.8 283.9 4.556595 330.77 330.77 187.708 162.4 250.8 1.54838709677 0.765306122449 0.095
+sugere 40 0 0 70 35 99 0 5 5 42 23 59 5
+ficha feiticeiro 41 6 cajado_2m leve - 2 5 5 43 23 60 5 531.34 294.1 4.720305 338.325 338.325 191.132 162.4 253.8 1.54838709677 0.757575757576 0.0975
+sugere 41 0 0 70 35 99 0 5 5 43 23 60 5
+ficha feiticeiro 60 21 cajado_2m leve - 3 5 5 53 27 74 5 755.2 432.4 6.94002 549.605 549.605 298.678 225.6 360 1.54838709677 0.710900473934 0.11375
+sugere 60 0 0 70 35 99 0 5 5 53 27 74 5
+ficha feiticeiro 75 29 cajado_2m leve - 4 5 5 60 32 84 5 954.275 552.75 8.8716375 699.39 699.39 373.275 265.8 421.2 1.54838709677 0.684931506849 0.12375
+sugere 75 0 0 70 35 99 0 5 5 60 32 84 5
+ficha feiticeiro 99 40 cajado_2m leve - 5 5 5 70 35 99 5 1253.24 759.93 12.1968765 987.9 987.9 512.82 330.5 533 1.54838709677 0.646551724138 0.14
+sugere 99 0 0 70 35 99 0 5 5 70 35 99 5
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 0 0 50 60 95 0 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 5 5 14 17 22 5 198.9 93.94 1.479555 23.52 26.145 24.36 46.5 41 1.16129032258 0.914634146341 0.05
+sugere 9 0 0 50 60 95 0 5 5 14 17 22 5
+ficha mago 10 1 varinha leve leve 0 5 5 15 17 24 5 193.05 99.2 1.5624 55.66 55.66 46.8 84 79 1.19612903226 0.909090909091 0.05125
+sugere 10 0 0 50 60 95 0 5 5 15 17 24 5
+ficha mago 25 18 varinha leve leve 1 5 5 24 29 43 5 380.25 185 2.9415 126.42 126.42 98.8 146.2 145.8 1.19612903226 0.852272727273 0.0675
+sugere 25 0 0 50 60 95 0 5 5 24 29 43 5
+ficha mago 39 29 varinha leve leve 2 5 5 31 37 56 5 567.87 273.88 4.395774 204.795 204.795 155.402 199.4 206.2 1.19612903226 0.815217391304 0.08
+sugere 39 0 0 50 60 95 0 5 5 31 37 56 5
+ficha necromante 40 1 varinha leve leve 2 5 5 31 37 58 5 579.6 282.2 4.52931 249.38 249.38 187.04 235.4 249.8 1.19612903226 0.810810810811 0.08125
+sugere 40 0 0 50 60 95 0 5 5 31 37 58 5
+ficha necromante 41 6 varinha leve leve 2 5 5 32 38 58 5 599.9 288.91 4.680342 252.555 252.555 190.459 239.4 251.8 1.19612903226 0.806451612903 0.085
+sugere 41 0 0 50 60 95 0 5 5 32 38 58 5
+ficha necromante 60 21 varinha leve leve 3 5 5 40 46 73 5 879.1 425.5 6.956925 408.75 408.75 299.667 332.6 359 1.19612903226 0.765306122449 0.1
+sugere 60 0 0 50 60 95 0 5 5 40 46 73 5
+ficha necromante 75 29 varinha leve leve 4 5 5 45 53 82 5 1126.475 539 8.8935 518.085 518.085 374.46 388.8 419.2 1.19612903226 0.746268656716 0.10875
+sugere 75 0 0 50 60 95 0 5 5 45 53 82 5
+ficha necromante 99 40 varinha leve leve 5 5 5 50 60 95 5 1520.475 732.17 12.1906305 723.765 723.765 512.82 483.5 529 1.19612903226 0.721153846154 0.12
+sugere 99 0 0 50 60 95 0 5 5 50 60 95 5
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 0 0 0 60 60 90 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 5 5 5 16 17 21 197.2 90.09 1.6351335 22.575 27.195 27.195 44.5 52 1.16129032258 0.967741935484 0.07875
+sugere 9 0 0 0 60 60 90 5 5 5 16 17 21
+ficha clerigo 10 1 cetro media leve 0 5 5 5 17 17 23 234 93.6 1.72692 64.435 64.435 60.49 99 80 1.39548387097 0.967741935484 0.08375
+sugere 10 0 0 0 60 60 90 5 5 5 17 17 23
+ficha clerigo 25 18 cetro media leve 1 5 5 5 28 28 41 497.8 162.5 3.534375 145.6 145.6 137.92 178.8 146.4 1.39548387097 0.967741935484 0.13875
+sugere 25 0 0 0 60 60 90 5 5 5 28 28 41
+ficha clerigo 39 29 cetro media leve 2 5 5 5 36 37 53 767.2 235.47 5.6159595 240.53 240.53 226.8162 250.2 204 1.39548387097 0.967741935484 0.17375
+sugere 39 0 0 0 60 60 90 5 5 5 36 37 53
+ficha sacerdote 40 1 cetro media leve 2 5 5 5 37 37 54 789.6 239.7 5.788755 294.03 294.03 276.4608 303.8 237.2 1.39548387097 0.967741935484 0.17875
+sugere 40 0 0 0 60 60 90 5 5 5 37 37 54
+ficha sacerdote 41 6 cetro media leve 2 5 5 5 37 38 55 812.24 245.66 6.043236 301.55 301.55 283.642 305.8 241.2 1.39548387097 0.967741935484 0.18625
+sugere 41 0 0 0 60 60 90 5 5 5 37 38 55
+ficha sacerdote 60 21 cetro media leve 3 5 5 5 46 46 68 1216 351.9 9.448515 491.145 491.145 463.1148 434 333.4 1.39548387097 0.961538461538 0.225
+sugere 60 0 0 0 60 60 90 5 5 5 46 46 68
+ficha sacerdote 75 29 cetro media leve 4 5 5 5 52 52 78 1558.2 440 12.606 632.06 632.06 595.374 506.2 388.6 1.39548387097 0.961538461538 0.255
+sugere 75 0 0 0 60 60 90 5 5 5 52 52 78
+ficha sacerdote 99 40 cetro media leve 5 5 5 5 60 60 90 2130.24 589.9 18.139425 890.4 890.4 839.52 638 483 1.39548387097 0.955414012739 0.29125
+sugere 99 0 0 0 60 60 90 5 5 5 60 60 90
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 75 0 0 60 0 75 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 20 5 5 16 5 19 197.2 80.85 1.4431725 25.725 25.515 25.515 44.5 38 1.16129032258 0.967741935484 0.07375
+sugere 9 75 0 0 60 0 75 20 5 5 16 5 19
+ficha clerigo 10 1 martelo_1m media leve 0 21 5 5 18 5 20 236 84 1.512 57.64 49 49 101 65 1.34564516129 0.967741935484 0.07625
+sugere 10 75 0 0 60 0 75 21 5 5 18 5 20
+ficha clerigo 25 18 martelo_1m media leve 1 35 5 5 28 5 34 497.8 133.75 2.768625 129.36 107.54 107.54 178.8 116.4 1.34564516129 0.967741935484 0.12125
+sugere 25 75 0 0 60 0 75 35 5 5 28 5 34
+ficha clerigo 39 29 martelo_1m media leve 2 45 5 5 37 5 45 772.68 182.03 4.1229795 209.715 173.849 173.849 252.2 164 1.34564516129 0.967741935484 0.15375
+sugere 39 75 0 0 60 0 75 45 5 5 37 5 45
+ficha druida 40 1 martelo_1m media leve 2 46 5 5 37 5 46 789.6 185.3 4.252635 255.3 210.42 210.42 303.8 197.2 1.34564516129 0.967741935484 0.15875
+sugere 40 75 0 0 60 0 75 46 5 5 37 5 46
+ficha druida 41 6 martelo_1m media leve 2 47 5 5 38 5 46 817.96 188.57 4.355967 260.75 213.341 213.341 307.8 198.2 1.34564516129 0.967741935484 0.16125
+sugere 41 75 0 0 60 0 75 47 5 5 38 5 46
+ficha druida 60 21 martelo_1m media leve 3 58 5 5 47 5 58 1224 255.3 6.471855 424.01 345.161 345.161 436 281.4 1.34564516129 0.967741935484 0.19875
+sugere 60 75 0 0 60 0 75 58 5 5 47 5 58
+ficha druida 75 29 martelo_1m media leve 4 66 5 5 53 5 65 1568 308 8.1774 541.575 433.71 433.71 508.2 326.6 1.34564516129 0.967741935484 0.21875
+sugere 75 75 0 0 60 0 75 66 5 5 53 5 65
+ficha druida 99 40 martelo_1m media leve 5 75 5 5 60 5 75 2130.24 392.11 11.175135 759.36 605.22 605.22 638 411 1.34564516129 0.967741935484 0.25125
+sugere 99 75 0 0 60 0 75 75 5 5 60 5 75
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 85 75 0 50 0 0 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 21 19 5 14 5 5 193.8 80.85 1.2733875 25.935 22.575 22.575 40.5 24 1.0650887574 0.967741935484 0.03875
+sugere 9 85 75 0 50 0 0 21 19 5 14 5 5
+ficha clerigo 10 1 soqueiras media - 0 22 20 5 16 5 5 232 84 1.323 52.8 43 43 82 50 0.838235294118 0.967741935484 0.03875
+sugere 10 85 75 0 50 0 0 22 20 5 16 5 5
+ficha clerigo 25 18 soqueiras media - 1 39 34 5 24 5 5 482.6 133.75 2.1868125 118.56 85.5 85.5 145.8 87.4 0.774456521739 0.967741935484 0.04875
+sugere 25 85 75 0 50 0 0 39 34 5 24 5 5
+ficha clerigo 39 29 soqueiras media - 2 50 44 5 31 5 5 739.8 182.03 3.0307995 192.64 129.129 129.129 205.2 124 0.734536082474 0.967741935484 0.05375
+sugere 39 85 75 0 50 0 0 50 44 5 31 5 5
+ficha monge 40 1 soqueiras media - 2 51 45 5 31 5 5 756 185.3 3.11304 232.49 155.644 155.644 246.8 156.2 0.730769230769 0.967741935484 0.05625
+sugere 40 85 75 0 50 0 0 51 45 5 31 5 5
+ficha monge 41 6 soqueiras media - 2 51 46 5 32 5 5 777.92 188.57 3.167976 237.6 156.809 156.809 248.8 156.2 0.719696969697 0.967741935484 0.05625
+sugere 41 85 75 0 50 0 0 51 46 5 32 5 5
+ficha monge 60 21 soqueiras media - 3 65 57 5 39 5 5 1160 250.7 4.21176 395.01 230.437 230.437 355 222.4 0.675355450237 0.967741935484 0.05625
+sugere 60 85 75 0 50 0 0 65 57 5 39 5 5
+ficha monge 75 29 soqueiras media - 4 73 65 5 44 5 5 1479.8 299.75 5.0358 505.995 276.105 276.105 415.2 258.6 0.64479638009 0.967741935484 0.05625
+sugere 75 85 75 0 50 0 0 73 65 5 44 5 5
+ficha monge 99 40 soqueiras media - 5 85 75 5 50 5 5 2003.44 378.23 6.354264 722.26 358.82 358.82 523 329 0.611587982833 0.967741935484 0.05625
+sugere 99 85 75 0 50 0 0 85 75 5 50 5 5
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 0 0 0 40 80 85 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 5 5 5 13 20 21 192.1 92.4 1.67706 22.575 27.51 27.51 38.5 55 1.16129032258 0.967741935484 0.07875
+sugere 9 0 0 0 40 80 85 5 5 5 13 20 21
+ficha clerigo 10 1 cetro media leve 0 5 5 5 14 21 22 228 96.8 1.77144 64.925 64.925 60.95 93 83 1.39548387097 0.967741935484 0.08125
+sugere 10 0 0 0 40 80 85 5 5 5 14 21 22
+ficha clerigo 25 18 cetro media leve 1 5 5 5 20 37 40 467.4 173.75 3.753 148.785 148.785 140.937 162.8 154.4 1.39548387097 0.967741935484 0.13625
+sugere 25 0 0 0 40 80 85 5 5 5 20 37 40
+ficha clerigo 39 29 cetro media leve 2 5 5 5 25 48 50 706.92 253.84 5.939856 243.88 243.88 229.9752 228.2 212 1.39548387097 0.967741935484 0.16625
+sugere 39 0 0 0 40 80 85 5 5 5 25 48 50
+ficha oraculo 40 1 cetro media leve 2 5 5 5 26 48 51 728 258.4 6.12408 298.08 298.08 280.2688 281.8 245.2 1.39548387097 0.967741935484 0.17125
+sugere 40 0 0 0 40 80 85 5 5 5 26 48 51
+ficha oraculo 41 6 cetro media leve 2 5 5 5 26 49 52 743.6 266.42 6.39408 304.81 304.81 286.7084 281.8 249.2 1.39548387097 0.961538461538 0.1775
+sugere 41 0 0 0 40 80 85 5 5 5 26 49 52
+ficha oraculo 60 21 cetro media leve 3 5 5 5 33 61 65 1096 388.7 10.26168 503.095 503.095 474.3828 404 346.4 1.39548387097 0.955414012739 0.21875
+sugere 60 0 0 0 40 80 85 5 5 5 33 61 65
+ficha oraculo 75 29 cetro media leve 4 5 5 5 36 69 74 1372 492.25 13.733775 644.93 644.93 607.497 468.2 402.6 1.39548387097 0.949367088608 0.245
+sugere 75 0 0 0 40 80 85 5 5 5 36 69 74
+ficha oraculo 99 40 cetro media leve 5 5 5 5 40 80 85 1825.92 666.24 19.9872 912.66 912.66 860.508 590 500 1.39548387097 0.943396226415 0.28125
+sugere 99 0 0 0 40 80 85 5 5 5 40 80 85
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 0 60 99 45 0 0 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 5 16 23 13 5 5 192.1 80.85 1.2733875 24.465 22.575 22.575 38.5 24 1.0843373494 0.867052023121 0.06125
+sugere 9 0 60 99 45 0 0 5 16 23 13 5 5
+ficha arqueiro 10 1 arco media - 0 5 18 24 14 5 5 210.9 84 1.323 58.52 43 43 78 50 1.16071428571 0.862068965517 0.0625
+sugere 10 0 60 99 45 0 0 5 18 24 14 5 5
+ficha arqueiro 25 18 arco media - 1 5 28 45 22 5 5 421.275 131.25 2.0671875 139.02 81.7 81.7 137.8 81.4 1.0773480663 0.75 0.095
+sugere 25 0 60 99 45 0 0 5 28 45 22 5 5
+ficha arqueiro 39 29 arco media - 2 5 37 58 28 5 5 636.35 175.35 2.7617625 228.78 120.185 120.185 195.2 114 1.015625 0.697674418605 0.11375
+sugere 39 0 60 99 45 0 0 5 37 58 28 5 5
+ficha cacador 40 1 arco media - 2 5 37 60 28 5 5 650 178.5 2.811375 278.24 143.62 143.62 236.8 145.2 1.015625 0.691244239631 0.11625
+sugere 40 0 60 99 45 0 0 5 37 60 28 5 5
+ficha cacador 41 6 arco media - 2 5 38 60 29 5 5 668.755 181.65 2.8609875 284.59 144.695 144.695 238.8 145.2 1.00515463918 0.684931506849 0.11875
+sugere 41 0 60 99 45 0 0 5 38 60 29 5 5
+ficha cacador 60 21 arco media - 3 5 46 75 36 5 5 994 241.5 3.803625 463.25 212.635 212.635 345 211.4 0.960591133005 0.635593220339 0.14
+sugere 60 0 60 99 45 0 0 5 46 75 36 5 5
+ficha cacador 75 29 arco media - 4 5 53 85 40 5 5 1257.875 288.75 4.5478125 596.385 254.775 254.775 403.2 247.6 0.924170616114 0.604838709677 0.155
+sugere 75 0 60 99 45 0 0 5 53 85 40 5 5
+ficha cacador 99 40 arco media - 5 5 60 99 45 5 5 1690.445 364.35 5.7385125 842.415 331.1 331.1 509 318 0.890410958904 0.568181818182 0.175
+sugere 99 0 60 99 45 0 0 5 60 99 45 5 5
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 0 70 99 35 0 0 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 5 18 23 11 5 5 188.7 80.85 1.2733875 24.465 22.575 22.575 34.5 24 1.07142857143 0.867052023121 0.06125
+sugere 9 0 70 99 35 0 0 5 18 23 11 5 5
+ficha arqueiro 10 1 arco media - 0 5 20 24 12 5 5 207.2 84 1.323 58.96 43 43 74 50 1.14705882353 0.862068965517 0.0625
+sugere 10 0 70 99 35 0 0 5 20 24 12 5 5
+ficha arqueiro 25 18 arco media - 1 5 32 44 19 5 5 411 131.25 2.0671875 139.86 81.7 81.7 131.8 81.4 1.05405405405 0.753768844221 0.09375
+sugere 25 0 70 99 35 0 0 5 32 44 19 5 5
+ficha arqueiro 39 29 arco media - 2 5 42 58 22 5 5 606.98 175.35 2.7617625 231.855 120.185 120.185 183.2 114 0.989847715736 0.697674418605 0.11375
+sugere 39 0 70 99 35 0 0 5 42 58 22 5 5
+ficha atirador 40 1 arco media - 2 5 42 59 23 5 5 625 178.5 2.811375 280.46 143.62 143.62 226.8 145.2 0.989847715736 0.694444444444 0.115
+sugere 40 0 70 99 35 0 0 5 42 59 23 5 5
+ficha atirador 41 6 arco media - 2 5 43 60 23 5 5 638.125 181.65 2.8609875 288.315 144.695 144.695 226.8 145.2 0.979899497487 0.684931506849 0.11875
+sugere 41 0 70 99 35 0 0 5 43 60 23 5 5
+ficha atirador 60 21 arco media - 3 5 53 74 27 5 5 923 241.5 3.83985 470.88 214.613 214.613 325 212.4 0.919811320755 0.63829787234 0.14125
+sugere 60 0 70 99 35 0 0 5 53 74 27 5 5
+ficha atirador 75 29 arco media - 4 5 60 84 32 5 5 1179.8 288.75 4.591125 605.52 257.145 257.145 385.2 248.6 0.886363636364 0.607287449393 0.15625
+sugere 75 0 70 99 35 0 0 5 60 84 32 5 5
+ficha atirador 99 40 arco media - 5 5 70 99 35 5 5 1556.105 364.35 5.8478175 866.145 337.26 337.26 485 320 0.836909871245 0.568181818182 0.18
+sugere 99 0 70 99 35 0 0 5 70 99 35 5 5
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 0 0 90 60 0 60 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 5 5 21 16 5 17 197.2 80.85 1.4189175 24.255 25.095 25.095 44.5 36 1.16129032258 0.877192982456 0.08875
+sugere 9 0 0 90 60 0 60 5 5 21 16 5 17
+ficha arqueiro 10 1 arco media - 0 5 5 23 17 5 17 216.45 84 1.4742 55.22 47.8 47.8 84 62 1.25806451613 0.867052023121 0.09125
+sugere 10 0 0 90 60 0 60 5 5 23 17 5 17
+ficha arqueiro 25 18 arco media - 1 5 5 41 28 5 28 441.825 131.25 2.52 126 99.18 99.18 149.8 104.4 1.23417721519 0.765306122449 0.1475
+sugere 25 0 0 90 60 0 60 5 5 41 28 5 28
+ficha arqueiro 39 29 arco media - 2 5 5 53 36 5 37 675.51 175.35 3.6034425 202.95 155.961 155.961 211.2 146 1.21875 0.714285714286 0.1875
+sugere 39 0 0 90 60 0 60 5 5 53 36 5 37
+ficha domador 40 1 arco media - 2 5 5 54 37 5 37 695 178.5 3.668175 245.68 186.372 186.372 254.8 177.2 1.21875 0.710900473934 0.18875
+sugere 40 0 0 90 60 0 60 5 5 54 37 5 37
+ficha domador 41 6 arco media - 2 5 5 55 37 5 38 714.7 181.65 3.7874025 250.32 190.459 190.459 256.8 179.2 1.21875 0.704225352113 0.19625
+sugere 41 0 0 90 60 0 60 5 5 55 37 5 38
+ficha domador 60 21 arco media - 3 5 5 68 46 5 46 1065 246.1 5.46342 401.12 299.667 299.667 365 256.4 1.21875 0.655021834061 0.23875
+sugere 60 0 0 90 60 0 60 5 5 68 46 5 46
+ficha domador 75 29 arco media - 4 5 5 78 52 5 52 1361.975 294.25 6.8413125 511.56 375.645 375.645 427.2 299.6 1.21875 0.622406639004 0.27125
+sugere 75 0 0 90 60 0 60 5 5 78 52 5 52
+ficha domador 99 40 arco media - 5 5 5 90 60 5 60 1858.37 378.23 9.304458 711.9 518.98 518.98 539 381 1.21875 0.588235294118 0.31125
+sugere 99 0 0 90 60 0 60 5 5 90 60 5 60
+ficha aprendiz 1 1 faca leve - 0 5 5 5 5 5 5 94.5 55.65 0.8764875 13.975 13.975 13.975 22.5 24 1.16129032258 0.967741935484 0.03875
+sugere 1 0 35 95 50 50 0 5 5 5 5 5 5
+ficha aprendiz 9 9 faca leve - 0 5 11 21 13 14 5 192.1 87.78 1.382535 24.255 24.465 23.52 38.5 33 1.11801242236 0.877192982456 0.05875
+sugere 9 0 35 95 50 50 0 5 11 21 13 14 5
+ficha arqueiro 10 1 arco media - 0 5 11 23 14 14 5 210.9 91.2 1.4364 56.54 46.6 44.8 78 59 1.21118012422 0.867052023121 0.06125
+sugere 10 0 35 95 50 50 0 5 11 23 14 14 5
+ficha arqueiro 25 18 arco media - 1 5 18 42 24 24 5 428.125 155 2.44125 132.3 96.14 88.92 141.8 100.4 1.14035087719 0.761421319797 0.09125
+sugere 25 0 35 95 50 50 0 5 18 42 24 24 5
+ficha arqueiro 39 29 arco media - 2 5 22 55 30 30 5 646.14 217.1 3.419325 215.865 148.135 134.16 199.2 139 1.10169491525 0.707547169811 0.11
+sugere 39 0 35 95 50 50 0 5 22 55 30 30 5
+ficha armadilheiro 40 1 arco media - 2 5 22 56 30 31 5 660 222.7 3.507525 261.22 178.356 160.988 240.8 171.2 1.10169491525 0.704225352113 0.11125
+sugere 40 0 35 95 50 50 0 5 22 56 30 31 5
+ficha armadilheiro 41 6 arco media - 2 5 22 57 31 31 5 678.965 228.36 3.59667 267.455 181.037 162.866 242.8 172.2 1.10169491525 0.694444444444 0.115
+sugere 41 0 35 95 50 50 0 5 22 57 31 31 5
+ficha armadilheiro 60 21 arco media - 3 5 27 72 38 38 5 1008.2 322 5.0715 436 281.865 247.25 349 246.4 1.0597826087 0.643776824034 0.13625
+sugere 60 0 35 95 50 50 0 5 27 72 38 38 5
+ficha armadilheiro 75 29 arco media - 4 5 31 82 43 43 5 1275.225 401.5 6.323625 559.845 351.945 303.36 407.2 288.6 1.03174603175 0.612244897959 0.15125
+sugere 75 0 35 95 50 50 0 5 31 82 43 43 5
+ficha armadilheiro 99 40 arco media - 5 5 35 95 50 50 5 1746.42 534.38 8.416485 786.48 482.02 406.56 519 367 1.00515463918 0.576923076923 0.17
+sugere 99 0 35 95 50 50 0 5 35 95 50 50 5
+nivel 1 0 15 99 6.6 3.3 13.9 0
+nivel 8 35 50 2060 41.2038671968 74.6704760933 314.521096272 3
+nivel 15 70 85 8326 97.951600309 191.712675637 807.517027684 10
+nivel 22 105 120 20412 170.102634746 340.524184163 1434.32913935 19
+nivel 29 140 155 39505 254.871647051 515.360272043 2170.75993376 33
+nivel 36 175 190 66614 350.6 542.24533193 3002.4 47
+nivel 43 210 225 102634 456.151770472 542.24533193 3516.45275811 64
+nivel 50 245 260 148378 570.685424949 542.24533193 3516.45275811 85
+nivel 57 280 295 204596 693.544900497 542.24533193 3516.45275811 106
+nivel 64 315 330 271986 824.2 542.24533193 3516.45275811 131
+nivel 71 350 365 351207 962.210614233 542.24533193 3516.45275811 159
+nivel 78 385 400 442882 1107.20375612 542.24533193 3516.45275811 187
+nivel 85 420 435 547603 1258.85804619 542.24533193 3516.45275811 220
+nivel 92 455 470 665940 1416.89280046 542.24533193 3516.45275811 255
+nivel 99 490 505 798435 1581.06010038 542.24533193 3516.45275811 290
+diferenca -40 0.05
+diferenca -30 0.15
+diferenca -21 0.15
+diferenca -20 0.4
+diferenca -11 0.4
+diferenca -10 0.8
+diferenca -6 0.8
+diferenca -5 1
+diferenca 0 1
+diferenca 1 1.04
+diferenca 3 1.12
+diferenca 5 1.2
+diferenca 8 1.2
+diferenca 10 1.2
+diferenca 11 0.6
+diferenca 20 0.6
+acerto 99 99 40 99 1
+acerto 5 10 99 12 0.586666666667
+acerto 50 40 20 60 0.82
+acerto 1 1 99 99 0.4
+acerto 99 99 5 50 1
+reducao 0 1 0
+reducao 548 60 0.485815602837
+reducao 1200 99 0.57361376673
+reducao 106 60 0.154518950437
+valor golpe_pesado energia 1 8
+valor golpe_pesado energia 3 10
+valor golpe_pesado energia 5 12
+valor golpe_pesado recarga 1 5
+valor golpe_pesado recarga 3 5
+valor golpe_pesado recarga 5 5
+valor golpe_pesado poder 1 1.9
+valor golpe_pesado poder 3 2.35
+valor golpe_pesado poder 5 2.8
+valor investida energia 1 8
+valor investida energia 3 9
+valor investida energia 5 10
+valor investida recarga 1 12
+valor investida recarga 3 12
+valor investida recarga 5 12
+valor investida poder 1 1.2
+valor investida poder 3 1.4
+valor investida poder 5 1.6
+valor investida atordoa 1 0.5
+valor investida atordoa 3 0.75
+valor investida atordoa 5 1
+valor corte_amplo energia 1 10
+valor corte_amplo energia 3 12
+valor corte_amplo energia 5 14
+valor corte_amplo recarga 1 5
+valor corte_amplo recarga 3 5
+valor corte_amplo recarga 5 5
+valor corte_amplo poder 1 1.2
+valor corte_amplo poder 3 1.5
+valor corte_amplo poder 5 1.8
+valor corte_amplo alvos 1 5
+valor corte_amplo alvos 3 5
+valor corte_amplo alvos 5 5
+valor provocar energia 1 5
+valor provocar energia 3 5
+valor provocar energia 5 5
+valor provocar recarga 1 8
+valor provocar recarga 3 8
+valor provocar recarga 5 8
+valor provocar alvos 1 3
+valor provocar alvos 3 3
+valor provocar alvos 5 3
+valor provocar duracao 1 5
+valor provocar duracao 3 6.5
+valor provocar duracao 5 8
+valor firmeza energia 1 12
+valor firmeza energia 3 12
+valor firmeza energia 5 12
+valor firmeza recarga 1 25
+valor firmeza recarga 3 25
+valor firmeza recarga 5 25
+valor firmeza duracao 1 8
+valor firmeza duracao 3 8
+valor firmeza duracao 5 8
+valor firmeza dano_sofrido 1 -0.15
+valor firmeza dano_sofrido 3 -0.25
+valor firmeza dano_sofrido 5 -0.35
+valor pericia_com_armas energia 1 0
+valor pericia_com_armas energia 3 0
+valor pericia_com_armas energia 5 0
+valor pericia_com_armas reforca_dano 1 0.03
+valor pericia_com_armas reforca_dano 3 0.09
+valor pericia_com_armas reforca_dano 5 0.15
+valor folego_de_batalha energia 1 0
+valor folego_de_batalha energia 3 0
+valor folego_de_batalha energia 5 0
+valor folego_de_batalha vida_por_morte 1 0.03
+valor folego_de_batalha vida_por_morte 3 0.05
+valor folego_de_batalha vida_por_morte 5 0.07
+valor chama energia 1 12
+valor chama energia 3 14.5
+valor chama energia 5 17
+valor chama recarga 1 1
+valor chama recarga 3 1
+valor chama recarga 5 1
+valor chama conjuracao 1 1.8
+valor chama conjuracao 3 1.8
+valor chama conjuracao 5 1.8
+valor chama poder 1 2
+valor chama poder 3 2.5
+valor chama poder 5 3
+valor jato_de_agua energia 1 8
+valor jato_de_agua energia 3 10
+valor jato_de_agua energia 5 12
+valor jato_de_agua recarga 1 1
+valor jato_de_agua recarga 3 1
+valor jato_de_agua recarga 5 1
+valor jato_de_agua conjuracao 1 1.4
+valor jato_de_agua conjuracao 3 1.4
+valor jato_de_agua conjuracao 5 1.4
+valor jato_de_agua poder 1 1.5
+valor jato_de_agua poder 3 1.8
+valor jato_de_agua poder 5 2.1
+valor jato_de_agua lentidao 1 0.2
+valor jato_de_agua lentidao 3 0.3
+valor jato_de_agua lentidao 5 0.4
+valor jato_de_agua lentidao_dura 1 4
+valor jato_de_agua lentidao_dura 3 4
+valor jato_de_agua lentidao_dura 5 4
+valor estaca_de_pedra energia 1 12
+valor estaca_de_pedra energia 3 14
+valor estaca_de_pedra energia 5 16
+valor estaca_de_pedra recarga 1 7
+valor estaca_de_pedra recarga 3 7
+valor estaca_de_pedra recarga 5 7
+valor estaca_de_pedra conjuracao 1 1.5
+valor estaca_de_pedra conjuracao 3 1.5
+valor estaca_de_pedra conjuracao 5 1.5
+valor estaca_de_pedra poder 1 1.7
+valor estaca_de_pedra poder 3 2.05
+valor estaca_de_pedra poder 5 2.4
+valor estaca_de_pedra atordoa 1 0.6
+valor estaca_de_pedra atordoa 3 0.9
+valor estaca_de_pedra atordoa 5 1.2
+valor sopro energia 1 11
+valor sopro energia 3 13
+valor sopro energia 5 15
+valor sopro recarga 1 3
+valor sopro recarga 3 3
+valor sopro recarga 5 3
+valor sopro conjuracao 1 1.1
+valor sopro conjuracao 3 1.1
+valor sopro conjuracao 5 1.1
+valor sopro poder 1 1.2
+valor sopro poder 3 1.5
+valor sopro poder 5 1.8
+valor sopro alvos 1 4
+valor sopro alvos 3 4
+valor sopro alvos 5 4
+valor muro_de_terra energia 1 14
+valor muro_de_terra energia 3 16
+valor muro_de_terra energia 5 18
+valor muro_de_terra recarga 1 20
+valor muro_de_terra recarga 3 20
+valor muro_de_terra recarga 5 20
+valor muro_de_terra absorve 1 0.8
+valor muro_de_terra absorve 3 1.4
+valor muro_de_terra absorve 5 2
+valor muro_de_terra duracao 1 10
+valor muro_de_terra duracao 3 10
+valor muro_de_terra duracao 5 10
+valor estudo_dos_elementos energia 1 0
+valor estudo_dos_elementos energia 3 0
+valor estudo_dos_elementos energia 5 0
+valor estudo_dos_elementos reforca_dano 1 0.02
+valor estudo_dos_elementos reforca_dano 3 0.06
+valor estudo_dos_elementos reforca_dano 5 0.1
+valor mente_calma energia 1 0
+valor mente_calma energia 3 0
+valor mente_calma energia 5 0
+valor mente_calma energia_por_segundo 1 0.1
+valor mente_calma energia_por_segundo 3 0.3
+valor mente_calma energia_por_segundo 5 0.5
+valor cura energia 1 12
+valor cura energia 3 15
+valor cura energia 5 18
+valor cura recarga 1 3
+valor cura recarga 3 3
+valor cura recarga 5 3
+valor cura conjuracao 1 1
+valor cura conjuracao 3 1
+valor cura conjuracao 5 1
+valor cura cura 1 1.6
+valor cura cura 3 2.2
+valor cura cura 5 2.8
+valor luz_ferina energia 1 9
+valor luz_ferina energia 3 11
+valor luz_ferina energia 5 13
+valor luz_ferina recarga 1 1.5
+valor luz_ferina recarga 3 1.5
+valor luz_ferina recarga 5 1.5
+valor luz_ferina conjuracao 1 1.3
+valor luz_ferina conjuracao 3 1.3
+valor luz_ferina conjuracao 5 1.3
+valor luz_ferina poder 1 1.6
+valor luz_ferina poder 3 2
+valor luz_ferina poder 5 2.4
+valor bencao energia 1 20
+valor bencao energia 3 20
+valor bencao energia 5 20
+valor bencao recarga 1 2
+valor bencao recarga 3 2
+valor bencao recarga 5 2
+valor bencao duracao 1 300
+valor bencao duracao 3 300
+valor bencao duracao 5 300
+valor bencao reforca_dano 1 0.04
+valor bencao reforca_dano 3 0.07
+valor bencao reforca_dano 5 0.1
+valor passo_ligeiro energia 1 16
+valor passo_ligeiro energia 3 16
+valor passo_ligeiro energia 5 16
+valor passo_ligeiro recarga 1 2
+valor passo_ligeiro recarga 3 2
+valor passo_ligeiro recarga 5 2
+valor passo_ligeiro duracao 1 180
+valor passo_ligeiro duracao 3 180
+valor passo_ligeiro duracao 5 180
+valor passo_ligeiro velocidade 1 0.03
+valor passo_ligeiro velocidade 3 0.055
+valor passo_ligeiro velocidade 5 0.08
+valor escudo_de_fe energia 1 14
+valor escudo_de_fe energia 3 17
+valor escudo_de_fe energia 5 20
+valor escudo_de_fe recarga 1 12
+valor escudo_de_fe recarga 3 12
+valor escudo_de_fe recarga 5 12
+valor escudo_de_fe absorve 1 1.2
+valor escudo_de_fe absorve 3 1.8
+valor escudo_de_fe absorve 5 2.4
+valor escudo_de_fe duracao 1 12
+valor escudo_de_fe duracao 3 12
+valor escudo_de_fe duracao 5 12
+valor pericia_com_martelo energia 1 0
+valor pericia_com_martelo energia 3 0
+valor pericia_com_martelo energia 5 0
+valor pericia_com_martelo reforca_dano 1 0.03
+valor pericia_com_martelo reforca_dano 3 0.09
+valor pericia_com_martelo reforca_dano 5 0.15
+valor devocao energia 1 0
+valor devocao energia 3 0
+valor devocao energia 5 0
+valor devocao reforca_cura 1 0.04
+valor devocao reforca_cura 3 0.12
+valor devocao reforca_cura 5 0.2
+valor devocao energia_por_segundo 1 0.05
+valor devocao energia_por_segundo 3 0.15
+valor devocao energia_por_segundo 5 0.25
+valor tiro_focado energia 1 7
+valor tiro_focado energia 3 8.5
+valor tiro_focado energia 5 10
+valor tiro_focado recarga 1 5
+valor tiro_focado recarga 3 5
+valor tiro_focado recarga 5 5
+valor tiro_focado poder 1 1.7
+valor tiro_focado poder 3 2
+valor tiro_focado poder 5 2.3
+valor tiro_duplo energia 1 6
+valor tiro_duplo energia 3 7.5
+valor tiro_duplo energia 5 9
+valor tiro_duplo recarga 1 4
+valor tiro_duplo recarga 3 4
+valor tiro_duplo recarga 5 4
+valor tiro_duplo poder 1 1.4
+valor tiro_duplo poder 3 1.6
+valor tiro_duplo poder 5 1.8
+valor chuva_de_flechas energia 1 14
+valor chuva_de_flechas energia 3 16
+valor chuva_de_flechas energia 5 18
+valor chuva_de_flechas recarga 1 9
+valor chuva_de_flechas recarga 3 9
+valor chuva_de_flechas recarga 5 9
+valor chuva_de_flechas poder 1 1
+valor chuva_de_flechas poder 3 1.3
+valor chuva_de_flechas poder 5 1.6
+valor chuva_de_flechas alvos 1 6
+valor chuva_de_flechas alvos 3 6
+valor chuva_de_flechas alvos 5 6
+valor concentracao energia 1 12
+valor concentracao energia 3 12
+valor concentracao energia 5 12
+valor concentracao recarga 1 30
+valor concentracao recarga 3 30
+valor concentracao recarga 5 30
+valor concentracao duracao 1 30
+valor concentracao duracao 3 30
+valor concentracao duracao 5 30
+valor concentracao reforca_dano 1 0.04
+valor concentracao reforca_dano 3 0.08
+valor concentracao reforca_dano 5 0.12
+valor recuo energia 1 8
+valor recuo energia 3 8
+valor recuo energia 5 8
+valor recuo recarga 1 12
+valor recuo recarga 3 10
+valor recuo recarga 5 8
+valor olho_treinado energia 1 0
+valor olho_treinado energia 3 0
+valor olho_treinado energia 5 0
+valor olho_treinado critico 1 0.01
+valor olho_treinado critico 3 0.03
+valor olho_treinado critico 5 0.05
+valor olho_treinado reforca_dano 1 0.02
+valor olho_treinado reforca_dano 3 0.05
+valor olho_treinado reforca_dano 5 0.08
+valor impeto energia 1 0
+valor impeto energia 3 0
+valor impeto energia 5 0
+valor impeto dano_por_impeto 1 0.01
+valor impeto dano_por_impeto 3 0.02
+valor impeto dano_por_impeto 5 0.03
+valor ordem_de_ataque energia 1 16
+valor ordem_de_ataque energia 3 16
+valor ordem_de_ataque energia 5 16
+valor ordem_de_ataque recarga 1 40
+valor ordem_de_ataque recarga 3 40
+valor ordem_de_ataque recarga 5 40
+valor ordem_de_ataque duracao 1 15
+valor ordem_de_ataque duracao 3 15
+valor ordem_de_ataque duracao 5 15
+valor ordem_de_ataque reforca_dano 1 0.05
+valor ordem_de_ataque reforca_dano 3 0.1
+valor ordem_de_ataque reforca_dano 5 0.15
+valor mestre_de_armas energia 1 0
+valor mestre_de_armas energia 3 0
+valor mestre_de_armas energia 5 0
+valor mestre_de_armas reforca_dano 1 0.01
+valor mestre_de_armas reforca_dano 3 0.03
+valor mestre_de_armas reforca_dano 5 0.05
+valor contragolpe energia 1 8
+valor contragolpe energia 3 9.5
+valor contragolpe energia 5 11
+valor contragolpe recarga 1 8
+valor contragolpe recarga 3 8
+valor contragolpe recarga 5 8
+valor contragolpe poder 1 1.9
+valor contragolpe poder 3 2.35
+valor contragolpe poder 5 2.8
+valor meia_lua energia 1 12
+valor meia_lua energia 3 14
+valor meia_lua energia 5 16
+valor meia_lua recarga 1 6
+valor meia_lua recarga 3 6
+valor meia_lua recarga 5 6
+valor meia_lua poder 1 1.4
+valor meia_lua poder 3 1.8
+valor meia_lua poder 5 2.2
+valor meia_lua alvos 1 6
+valor meia_lua alvos 3 6
+valor meia_lua alvos 5 6
+valor cadencia energia 1 14
+valor cadencia energia 3 14
+valor cadencia energia 5 14
+valor cadencia recarga 1 30
+valor cadencia recarga 3 30
+valor cadencia recarga 5 30
+valor cadencia duracao 1 30
+valor cadencia duracao 3 30
+valor cadencia duracao 5 30
+valor cadencia velocidade 1 0.1
+valor cadencia velocidade 3 0.2
+valor cadencia velocidade 5 0.3
+valor redemoinho energia 1 14
+valor redemoinho energia 3 16
+valor redemoinho energia 5 18
+valor redemoinho recarga 1 8
+valor redemoinho recarga 3 8
+valor redemoinho recarga 5 8
+valor redemoinho poder 1 1.5
+valor redemoinho poder 3 1.9
+valor redemoinho poder 5 2.3
+valor redemoinho alvos 1 8
+valor redemoinho alvos 3 8
+valor redemoinho alvos 5 8
+valor golpe_final energia 1 14
+valor golpe_final energia 3 17
+valor golpe_final energia 5 20
+valor golpe_final recarga 1 11
+valor golpe_final recarga 3 11
+valor golpe_final recarga 5 11
+valor golpe_final poder 1 2.6
+valor golpe_final poder 3 3.2
+valor golpe_final poder 5 3.8
+valor golpe_final ganho_alvo_ferido 1 0.5
+valor golpe_final ganho_alvo_ferido 3 0.5
+valor golpe_final ganho_alvo_ferido 5 0.5
+valor muralha_de_lancas energia 1 12
+valor muralha_de_lancas energia 3 14
+valor muralha_de_lancas energia 5 16
+valor muralha_de_lancas recarga 1 9
+valor muralha_de_lancas recarga 3 9
+valor muralha_de_lancas recarga 5 9
+valor muralha_de_lancas poder 1 1.3
+valor muralha_de_lancas poder 3 1.6
+valor muralha_de_lancas poder 5 1.9
+valor muralha_de_lancas alvos 1 5
+valor muralha_de_lancas alvos 3 5
+valor muralha_de_lancas alvos 5 5
+valor fileira energia 1 12
+valor fileira energia 3 14
+valor fileira energia 5 16
+valor fileira recarga 1 7
+valor fileira recarga 3 7
+valor fileira recarga 5 7
+valor fileira poder 1 1.4
+valor fileira poder 3 1.75
+valor fileira poder 5 2.1
+valor fileira alvos 1 4
+valor fileira alvos 3 4
+valor fileira alvos 5 4
+valor justa energia 1 14
+valor justa energia 3 16
+valor justa energia 5 18
+valor justa recarga 1 9
+valor justa recarga 3 9
+valor justa recarga 5 9
+valor justa poder 1 2.5
+valor justa poder 3 3.15
+valor justa poder 5 3.8
+valor atropelar energia 1 14
+valor atropelar energia 3 16
+valor atropelar energia 5 18
+valor atropelar recarga 1 10
+valor atropelar recarga 3 10
+valor atropelar recarga 5 10
+valor atropelar poder 1 1.3
+valor atropelar poder 3 1.65
+valor atropelar poder 5 2
+valor atropelar alvos 1 6
+valor atropelar alvos 3 6
+valor atropelar alvos 5 6
+valor luz_da_lampada energia 1 12
+valor luz_da_lampada energia 3 12
+valor luz_da_lampada energia 5 12
+valor luz_da_lampada recarga 1 10
+valor luz_da_lampada recarga 3 10
+valor luz_da_lampada recarga 5 10
+valor luz_da_lampada alvos 1 8
+valor luz_da_lampada alvos 3 8
+valor luz_da_lampada alvos 5 8
+valor luz_da_lampada duracao 1 6
+valor luz_da_lampada duracao 3 8
+valor luz_da_lampada duracao 5 10
+valor vigilia energia 1 20
+valor vigilia energia 3 20
+valor vigilia energia 5 20
+valor vigilia recarga 1 30
+valor vigilia recarga 3 30
+valor vigilia recarga 5 30
+valor vigilia duracao 1 10
+valor vigilia duracao 3 10
+valor vigilia duracao 5 10
+valor vigilia dano_sofrido 1 -0.05
+valor vigilia dano_sofrido 3 -0.1
+valor vigilia dano_sofrido 5 -0.15
+valor mao_que_levanta energia 1 14
+valor mao_que_levanta energia 3 16
+valor mao_que_levanta energia 5 18
+valor mao_que_levanta recarga 1 10
+valor mao_que_levanta recarga 3 10
+valor mao_que_levanta recarga 5 10
+valor mao_que_levanta cura 1 1
+valor mao_que_levanta cura 3 1.4
+valor mao_que_levanta cura 5 1.8
+valor arma_consagrada energia 1 14
+valor arma_consagrada energia 3 14
+valor arma_consagrada energia 5 14
+valor arma_consagrada recarga 1 30
+valor arma_consagrada recarga 3 30
+valor arma_consagrada recarga 5 30
+valor arma_consagrada duracao 1 30
+valor arma_consagrada duracao 3 30
+valor arma_consagrada duracao 5 30
+valor arma_consagrada reforca_dano 1 0.04
+valor arma_consagrada reforca_dano 3 0.08
+valor arma_consagrada reforca_dano 5 0.12
+valor postura_de_escudo energia 1 0
+valor postura_de_escudo energia 3 0
+valor postura_de_escudo energia 5 0
+valor postura_de_escudo dano_sofrido 1 -0.08
+valor postura_de_escudo dano_sofrido 3 -0.19
+valor postura_de_escudo dano_sofrido 5 -0.3
+valor pancada_de_escudo energia 1 8
+valor pancada_de_escudo energia 3 9
+valor pancada_de_escudo energia 5 10
+valor pancada_de_escudo recarga 1 8
+valor pancada_de_escudo recarga 3 8
+valor pancada_de_escudo recarga 5 8
+valor pancada_de_escudo poder 1 1
+valor pancada_de_escudo poder 3 1.25
+valor pancada_de_escudo poder 5 1.5
+valor pancada_de_escudo atordoa 1 1
+valor pancada_de_escudo atordoa 3 1.5
+valor pancada_de_escudo atordoa 5 2
+valor lancar_escudo energia 1 12
+valor lancar_escudo energia 3 13.5
+valor lancar_escudo energia 5 15
+valor lancar_escudo recarga 1 8
+valor lancar_escudo recarga 3 8
+valor lancar_escudo recarga 5 8
+valor lancar_escudo poder 1 1.3
+valor lancar_escudo poder 3 1.65
+valor lancar_escudo poder 5 2
+valor lancar_escudo alvos 1 3
+valor lancar_escudo alvos 3 3
+valor lancar_escudo alvos 5 3
+valor quebra_elmo energia 1 12
+valor quebra_elmo energia 3 13.5
+valor quebra_elmo energia 5 15
+valor quebra_elmo recarga 1 9
+valor quebra_elmo recarga 3 9
+valor quebra_elmo recarga 5 9
+valor quebra_elmo poder 1 1.6
+valor quebra_elmo poder 3 2
+valor quebra_elmo poder 5 2.4
+valor quebra_elmo exposto 1 0.05
+valor quebra_elmo exposto 3 0.1
+valor quebra_elmo exposto 5 0.15
+valor quebra_elmo exposto_dura 1 8
+valor quebra_elmo exposto_dura 3 8
+valor quebra_elmo exposto_dura 5 8
+valor martelo_da_promessa energia 1 14
+valor martelo_da_promessa energia 3 16
+valor martelo_da_promessa energia 5 18
+valor martelo_da_promessa recarga 1 10
+valor martelo_da_promessa recarga 3 10
+valor martelo_da_promessa recarga 5 10
+valor martelo_da_promessa poder 1 2.4
+valor martelo_da_promessa poder 3 3
+valor martelo_da_promessa poder 5 3.6
+valor roda_de_ferro energia 1 12
+valor roda_de_ferro energia 3 14
+valor roda_de_ferro energia 5 16
+valor roda_de_ferro recarga 1 6
+valor roda_de_ferro recarga 3 6
+valor roda_de_ferro recarga 5 6
+valor roda_de_ferro poder 1 1.3
+valor roda_de_ferro poder 3 1.65
+valor roda_de_ferro poder 5 2
+valor roda_de_ferro alvos 1 8
+valor roda_de_ferro alvos 3 8
+valor roda_de_ferro alvos 5 8
+valor contrato energia 1 0
+valor contrato energia 3 0
+valor contrato energia 5 0
+valor contrato velocidade_por_acerto_seguido 1 0.01
+valor contrato velocidade_por_acerto_seguido 3 0.0175
+valor contrato velocidade_por_acerto_seguido 5 0.025
+valor duas_armas energia 1 0
+valor duas_armas energia 3 0
+valor duas_armas energia 5 0
+valor duas_armas segunda_arma 1 0.15
+valor duas_armas segunda_arma 3 0.275
+valor duas_armas segunda_arma 5 0.4
+valor sangue_frio energia 1 14
+valor sangue_frio energia 3 14
+valor sangue_frio energia 5 14
+valor sangue_frio recarga 1 40
+valor sangue_frio recarga 3 40
+valor sangue_frio recarga 5 40
+valor sangue_frio duracao 1 20
+valor sangue_frio duracao 3 20
+valor sangue_frio duracao 5 20
+valor sangue_frio reforca_dano 1 0.05
+valor sangue_frio reforca_dano 3 0.1
+valor sangue_frio reforca_dano 5 0.15
+valor lamina_envenenada energia 1 10
+valor lamina_envenenada energia 3 11.5
+valor lamina_envenenada energia 5 13
+valor lamina_envenenada recarga 1 8
+valor lamina_envenenada recarga 3 8
+valor lamina_envenenada recarga 5 8
+valor lamina_envenenada poder 1 1
+valor lamina_envenenada poder 3 1.2
+valor lamina_envenenada poder 5 1.4
+valor lamina_envenenada corrosao 1 0.12
+valor lamina_envenenada corrosao 3 0.18
+valor lamina_envenenada corrosao 5 0.24
+valor lamina_envenenada corrosao_dura 1 8
+valor lamina_envenenada corrosao_dura 3 8
+valor lamina_envenenada corrosao_dura 5 8
+valor faca_de_arremesso energia 1 8
+valor faca_de_arremesso energia 3 9
+valor faca_de_arremesso energia 5 10
+valor faca_de_arremesso recarga 1 6
+valor faca_de_arremesso recarga 3 6
+valor faca_de_arremesso recarga 5 6
+valor faca_de_arremesso poder 1 1.3
+valor faca_de_arremesso poder 3 1.6
+valor faca_de_arremesso poder 5 1.9
+valor poeira_nos_olhos energia 1 8
+valor poeira_nos_olhos energia 3 8
+valor poeira_nos_olhos energia 5 8
+valor poeira_nos_olhos recarga 1 14
+valor poeira_nos_olhos recarga 3 14
+valor poeira_nos_olhos recarga 5 14
+valor poeira_nos_olhos poder 1 0.5
+valor poeira_nos_olhos poder 3 0.65
+valor poeira_nos_olhos poder 5 0.8
+valor poeira_nos_olhos enfraquece 1 0.1
+valor poeira_nos_olhos enfraquece 3 0.175
+valor poeira_nos_olhos enfraquece 5 0.25
+valor poeira_nos_olhos enfraquece_dura 1 6
+valor poeira_nos_olhos enfraquece_dura 3 6
+valor poeira_nos_olhos enfraquece_dura 5 6
+valor passo_de_lado energia 1 10
+valor passo_de_lado energia 3 10
+valor passo_de_lado energia 5 10
+valor passo_de_lado recarga 1 20
+valor passo_de_lado recarga 3 20
+valor passo_de_lado recarga 5 20
+valor passo_de_lado duracao 1 6
+valor passo_de_lado duracao 3 6
+valor passo_de_lado duracao 5 6
+valor passo_de_lado esquiva 1 0.1
+valor passo_de_lado esquiva 3 0.2
+valor passo_de_lado esquiva 5 0.3
+valor cem_cortes energia 1 13
+valor cem_cortes energia 3 15
+valor cem_cortes energia 5 17
+valor cem_cortes recarga 1 9
+valor cem_cortes recarga 3 9
+valor cem_cortes recarga 5 9
+valor cem_cortes poder 1 2.8
+valor cem_cortes poder 3 3.5
+valor cem_cortes poder 5 4.2
+valor cruzada energia 1 11
+valor cruzada energia 3 12.5
+valor cruzada energia 5 14
+valor cruzada recarga 1 7
+valor cruzada recarga 3 7
+valor cruzada recarga 5 7
+valor cruzada poder 1 1.3
+valor cruzada poder 3 1.65
+valor cruzada poder 5 2
+valor cruzada alvos 1 3
+valor cruzada alvos 3 3
+valor cruzada alvos 5 3
+valor ponto_cego energia 1 12
+valor ponto_cego energia 3 14
+valor ponto_cego energia 5 16
+valor ponto_cego recarga 1 10
+valor ponto_cego recarga 3 10
+valor ponto_cego recarga 5 10
+valor ponto_cego poder 1 2.2
+valor ponto_cego poder 3 2.8
+valor ponto_cego poder 5 3.4
+valor punhado_de_facas energia 1 12
+valor punhado_de_facas energia 3 14
+valor punhado_de_facas energia 5 16
+valor punhado_de_facas recarga 1 9
+valor punhado_de_facas recarga 3 9
+valor punhado_de_facas recarga 5 9
+valor punhado_de_facas poder 1 1.2
+valor punhado_de_facas poder 3 1.5
+valor punhado_de_facas poder 5 1.8
+valor punhado_de_facas alvos 1 4
+valor punhado_de_facas alvos 3 4
+valor punhado_de_facas alvos 5 4
+valor tempera energia 1 0
+valor tempera energia 3 0
+valor tempera energia 5 0
+valor tempera reforca_dano 1 0.03
+valor tempera reforca_dano 3 0.055
+valor tempera reforca_dano 5 0.08
+valor bigorna_de_campo energia 1 20
+valor bigorna_de_campo energia 3 20
+valor bigorna_de_campo energia 5 20
+valor bigorna_de_campo recarga 1 60
+valor bigorna_de_campo recarga 3 60
+valor bigorna_de_campo recarga 5 60
+valor bigorna_de_campo conjuracao 1 1.5
+valor bigorna_de_campo conjuracao 3 1.5
+valor bigorna_de_campo conjuracao 5 1.5
+valor bigorna_de_campo duracao 1 60
+valor bigorna_de_campo duracao 3 60
+valor bigorna_de_campo duracao 5 60
+valor bigorna_de_campo reforca_dano 1 0.03
+valor bigorna_de_campo reforca_dano 3 0.055
+valor bigorna_de_campo reforca_dano 5 0.08
+valor amassar_armadura energia 1 12
+valor amassar_armadura energia 3 13.5
+valor amassar_armadura energia 5 15
+valor amassar_armadura recarga 1 9
+valor amassar_armadura recarga 3 9
+valor amassar_armadura recarga 5 9
+valor amassar_armadura poder 1 1.4
+valor amassar_armadura poder 3 1.75
+valor amassar_armadura poder 5 2.1
+valor amassar_armadura exposto 1 0.05
+valor amassar_armadura exposto 3 0.1
+valor amassar_armadura exposto 5 0.15
+valor amassar_armadura exposto_dura 1 8
+valor amassar_armadura exposto_dura 3 8
+valor amassar_armadura exposto_dura 5 8
+valor couraca_remendada energia 1 14
+valor couraca_remendada energia 3 16
+valor couraca_remendada energia 5 18
+valor couraca_remendada recarga 1 16
+valor couraca_remendada recarga 3 16
+valor couraca_remendada recarga 5 16
+valor couraca_remendada absorve 1 1
+valor couraca_remendada absorve 3 1.5
+valor couraca_remendada absorve 5 2
+valor couraca_remendada duracao 1 12
+valor couraca_remendada duracao 3 12
+valor couraca_remendada duracao 5 12
+valor brasa_viva energia 1 12
+valor brasa_viva energia 3 13.5
+valor brasa_viva energia 5 15
+valor brasa_viva recarga 1 10
+valor brasa_viva recarga 3 10
+valor brasa_viva recarga 5 10
+valor brasa_viva poder 1 0.6
+valor brasa_viva poder 3 0.75
+valor brasa_viva poder 5 0.9
+valor brasa_viva alvos 1 4
+valor brasa_viva alvos 3 4
+valor brasa_viva alvos 5 4
+valor brasa_viva corrosao 1 0.08
+valor brasa_viva corrosao 3 0.12
+valor brasa_viva corrosao 5 0.16
+valor brasa_viva corrosao_dura 1 6
+valor brasa_viva corrosao_dura 3 6
+valor brasa_viva corrosao_dura 5 6
+valor rachar energia 1 14
+valor rachar energia 3 16.5
+valor rachar energia 5 19
+valor rachar recarga 1 10
+valor rachar recarga 3 10
+valor rachar recarga 5 10
+valor rachar poder 1 2.4
+valor rachar poder 3 3
+valor rachar poder 5 3.6
+valor derrubada energia 1 13
+valor derrubada energia 3 15
+valor derrubada energia 5 17
+valor derrubada recarga 1 7
+valor derrubada recarga 3 7
+valor derrubada recarga 5 7
+valor derrubada poder 1 1.3
+valor derrubada poder 3 1.6
+valor derrubada poder 5 1.9
+valor derrubada alvos 1 5
+valor derrubada alvos 3 5
+valor derrubada alvos 5 5
+valor malhar energia 1 13
+valor malhar energia 3 15
+valor malhar energia 5 17
+valor malhar recarga 1 8
+valor malhar recarga 3 8
+valor malhar recarga 5 8
+valor malhar poder 1 2.3
+valor malhar poder 3 2.85
+valor malhar poder 5 3.4
+valor malhar lentidao 1 0.15
+valor malhar lentidao 3 0.25
+valor malhar lentidao 5 0.35
+valor malhar lentidao_dura 1 5
+valor malhar lentidao_dura 3 5
+valor malhar lentidao_dura 5 5
+valor tremor energia 1 14
+valor tremor energia 3 16
+valor tremor energia 5 18
+valor tremor recarga 1 8
+valor tremor recarga 3 8
+valor tremor recarga 5 8
+valor tremor poder 1 1.2
+valor tremor poder 3 1.55
+valor tremor poder 5 1.9
+valor tremor alvos 1 8
+valor tremor alvos 3 8
+valor tremor alvos 5 8
+valor tremor lentidao 1 0.2
+valor tremor lentidao 3 0.3
+valor tremor lentidao 5 0.4
+valor tremor lentidao_dura 1 5
+valor tremor lentidao_dura 3 5
+valor tremor lentidao_dura 5 5
+valor carga energia 1 0
+valor carga energia 3 0
+valor carga energia 5 0
+valor carga dano_por_carga 1 0.05
+valor carga dano_por_carga 3 0.07
+valor carga dano_por_carga 5 0.09
+valor diluvio energia 1 12
+valor diluvio energia 3 13
+valor diluvio energia 5 14
+valor diluvio recarga 1 12
+valor diluvio recarga 3 12
+valor diluvio recarga 5 12
+valor diluvio conjuracao 1 0.8
+valor diluvio conjuracao 3 0.8
+valor diluvio conjuracao 5 0.8
+valor diluvio poder 1 0.6
+valor diluvio poder 3 0.8
+valor diluvio poder 5 1
+valor diluvio alvos 1 8
+valor diluvio alvos 3 8
+valor diluvio alvos 5 8
+valor diluvio exposto 1 0.05
+valor diluvio exposto 3 0.1
+valor diluvio exposto 5 0.15
+valor diluvio exposto_dura 1 10
+valor diluvio exposto_dura 3 10
+valor diluvio exposto_dura 5 10
+valor tempestade energia 1 24
+valor tempestade energia 3 28
+valor tempestade energia 5 32
+valor tempestade recarga 1 9
+valor tempestade recarga 3 9
+valor tempestade recarga 5 9
+valor tempestade conjuracao 1 3
+valor tempestade conjuracao 3 3
+valor tempestade conjuracao 5 3
+valor tempestade poder 1 1.7
+valor tempestade poder 3 2.15
+valor tempestade poder 5 2.6
+valor tempestade alvos 1 8
+valor tempestade alvos 3 8
+valor tempestade alvos 5 8
+valor nevasca energia 1 26
+valor nevasca energia 3 30
+valor nevasca energia 5 34
+valor nevasca recarga 1 14
+valor nevasca recarga 3 14
+valor nevasca recarga 5 14
+valor nevasca conjuracao 1 3.2
+valor nevasca conjuracao 3 3.2
+valor nevasca conjuracao 5 3.2
+valor nevasca poder 1 1.5
+valor nevasca poder 3 1.9
+valor nevasca poder 5 2.3
+valor nevasca alvos 1 8
+valor nevasca alvos 3 8
+valor nevasca alvos 5 8
+valor nevasca lentidao 1 0.3
+valor nevasca lentidao 3 0.4
+valor nevasca lentidao 5 0.5
+valor nevasca lentidao_dura 1 6
+valor nevasca lentidao_dura 3 6
+valor nevasca lentidao_dura 5 6
+valor chao_em_brasas energia 1 18
+valor chao_em_brasas energia 3 21
+valor chao_em_brasas energia 5 24
+valor chao_em_brasas recarga 1 12
+valor chao_em_brasas recarga 3 12
+valor chao_em_brasas recarga 5 12
+valor chao_em_brasas conjuracao 1 1.8
+valor chao_em_brasas conjuracao 3 1.8
+valor chao_em_brasas conjuracao 5 1.8
+valor chao_em_brasas poder 1 0.35
+valor chao_em_brasas poder 3 0.45
+valor chao_em_brasas poder 5 0.55
+valor chao_em_brasas alvos 1 8
+valor chao_em_brasas alvos 3 8
+valor chao_em_brasas alvos 5 8
+valor chao_em_brasas duracao 1 6
+valor chao_em_brasas duracao 3 6
+valor chao_em_brasas duracao 5 6
+valor anel_de_gelo energia 1 14
+valor anel_de_gelo energia 3 16
+valor anel_de_gelo energia 5 18
+valor anel_de_gelo recarga 1 20
+valor anel_de_gelo recarga 3 20
+valor anel_de_gelo recarga 5 20
+valor anel_de_gelo conjuracao 1 0.3
+valor anel_de_gelo conjuracao 3 0.3
+valor anel_de_gelo conjuracao 5 0.3
+valor anel_de_gelo poder 1 0.8
+valor anel_de_gelo poder 3 1
+valor anel_de_gelo poder 5 1.2
+valor anel_de_gelo alvos 1 8
+valor anel_de_gelo alvos 3 8
+valor anel_de_gelo alvos 5 8
+valor anel_de_gelo prende 1 1.5
+valor anel_de_gelo prende 3 2.25
+valor anel_de_gelo prende 5 3
+valor queda_do_ceu energia 1 40
+valor queda_do_ceu energia 3 46
+valor queda_do_ceu energia 5 52
+valor queda_do_ceu recarga 1 35
+valor queda_do_ceu recarga 3 35
+valor queda_do_ceu recarga 5 35
+valor queda_do_ceu conjuracao 1 4.5
+valor queda_do_ceu conjuracao 3 4.5
+valor queda_do_ceu conjuracao 5 4.5
+valor queda_do_ceu poder 1 3.2
+valor queda_do_ceu poder 3 4
+valor queda_do_ceu poder 5 4.8
+valor queda_do_ceu alvos 1 8
+valor queda_do_ceu alvos 3 8
+valor queda_do_ceu alvos 5 8
+valor queda_do_ceu atordoa 1 1
+valor queda_do_ceu atordoa 3 1.5
+valor queda_do_ceu atordoa 5 2
+valor espirito_do_lobo energia 1 18
+valor espirito_do_lobo energia 3 18
+valor espirito_do_lobo energia 5 18
+valor espirito_do_lobo recarga 1 30
+valor espirito_do_lobo recarga 3 30
+valor espirito_do_lobo recarga 5 30
+valor espirito_do_lobo duracao 1 30
+valor espirito_do_lobo duracao 3 30
+valor espirito_do_lobo duracao 5 30
+valor espirito_do_lobo reforca_dano 1 0.05
+valor espirito_do_lobo reforca_dano 3 0.085
+valor espirito_do_lobo reforca_dano 5 0.12
+valor espirito_do_urso energia 1 18
+valor espirito_do_urso energia 3 18
+valor espirito_do_urso energia 5 18
+valor espirito_do_urso recarga 1 30
+valor espirito_do_urso recarga 3 30
+valor espirito_do_urso recarga 5 30
+valor espirito_do_urso duracao 1 30
+valor espirito_do_urso duracao 3 30
+valor espirito_do_urso duracao 5 30
+valor espirito_do_urso dano_sofrido 1 -0.04
+valor espirito_do_urso dano_sofrido 3 -0.08
+valor espirito_do_urso dano_sofrido 5 -0.12
+valor espirito_do_falcao energia 1 18
+valor espirito_do_falcao energia 3 18
+valor espirito_do_falcao energia 5 18
+valor espirito_do_falcao recarga 1 30
+valor espirito_do_falcao recarga 3 30
+valor espirito_do_falcao recarga 5 30
+valor espirito_do_falcao duracao 1 30
+valor espirito_do_falcao duracao 3 30
+valor espirito_do_falcao duracao 5 30
+valor espirito_do_falcao velocidade 1 0.04
+valor espirito_do_falcao velocidade 3 0.07
+valor espirito_do_falcao velocidade 5 0.1
+valor espirito_do_rio energia 1 24
+valor espirito_do_rio energia 3 28
+valor espirito_do_rio energia 5 32
+valor espirito_do_rio recarga 1 16
+valor espirito_do_rio recarga 3 16
+valor espirito_do_rio recarga 5 16
+valor espirito_do_rio conjuracao 1 1.5
+valor espirito_do_rio conjuracao 3 1.5
+valor espirito_do_rio conjuracao 5 1.5
+valor espirito_do_rio cura 1 0.3
+valor espirito_do_rio cura 3 0.425
+valor espirito_do_rio cura 5 0.55
+valor espirito_do_rio duracao 1 10
+valor espirito_do_rio duracao 3 10
+valor espirito_do_rio duracao 5 10
+valor toque_fantasma energia 1 12
+valor toque_fantasma energia 3 14
+valor toque_fantasma energia 5 16
+valor toque_fantasma recarga 1 1
+valor toque_fantasma recarga 3 1
+valor toque_fantasma recarga 5 1
+valor toque_fantasma conjuracao 1 1.5
+valor toque_fantasma conjuracao 3 1.5
+valor toque_fantasma conjuracao 5 1.5
+valor toque_fantasma poder 1 1.8
+valor toque_fantasma poder 3 2.25
+valor toque_fantasma poder 5 2.7
+valor voz_dos_antigos energia 1 18
+valor voz_dos_antigos energia 3 21
+valor voz_dos_antigos energia 5 24
+valor voz_dos_antigos recarga 1 9
+valor voz_dos_antigos recarga 3 9
+valor voz_dos_antigos recarga 5 9
+valor voz_dos_antigos conjuracao 1 1.8
+valor voz_dos_antigos conjuracao 3 1.8
+valor voz_dos_antigos conjuracao 5 1.8
+valor voz_dos_antigos poder 1 1.3
+valor voz_dos_antigos poder 3 1.65
+valor voz_dos_antigos poder 5 2
+valor voz_dos_antigos alvos 1 6
+valor voz_dos_antigos alvos 3 6
+valor voz_dos_antigos alvos 5 6
+valor corte_da_alma energia 1 11
+valor corte_da_alma energia 3 13
+valor corte_da_alma energia 5 15
+valor corte_da_alma recarga 1 6
+valor corte_da_alma recarga 3 6
+valor corte_da_alma recarga 5 6
+valor corte_da_alma poder 1 2
+valor corte_da_alma poder 3 2.55
+valor corte_da_alma poder 5 3.1
+valor afinidade energia 1 0
+valor afinidade energia 3 0
+valor afinidade energia 5 0
+valor afinidade dano_por_acerto_seguido 1 0.006
+valor afinidade dano_por_acerto_seguido 3 0.01
+valor afinidade dano_por_acerto_seguido 5 0.014
+valor labareda energia 1 14
+valor labareda energia 3 16
+valor labareda energia 5 18
+valor labareda recarga 1 6
+valor labareda recarga 3 6
+valor labareda recarga 5 6
+valor labareda conjuracao 1 1.4
+valor labareda conjuracao 3 1.4
+valor labareda conjuracao 5 1.4
+valor labareda poder 1 1.6
+valor labareda poder 3 1.95
+valor labareda poder 5 2.3
+valor labareda corrosao 1 0.1
+valor labareda corrosao 3 0.14
+valor labareda corrosao 5 0.18
+valor labareda corrosao_dura 1 6
+valor labareda corrosao_dura 3 6
+valor labareda corrosao_dura 5 6
+valor espinho_de_pedra energia 1 12
+valor espinho_de_pedra energia 3 13.5
+valor espinho_de_pedra energia 5 15
+valor espinho_de_pedra recarga 1 10
+valor espinho_de_pedra recarga 3 10
+valor espinho_de_pedra recarga 5 10
+valor espinho_de_pedra conjuracao 1 1
+valor espinho_de_pedra conjuracao 3 1
+valor espinho_de_pedra conjuracao 5 1
+valor espinho_de_pedra poder 1 1.2
+valor espinho_de_pedra poder 3 1.5
+valor espinho_de_pedra poder 5 1.8
+valor espinho_de_pedra exposto 1 0.05
+valor espinho_de_pedra exposto 3 0.1
+valor espinho_de_pedra exposto 5 0.15
+valor espinho_de_pedra exposto_dura 1 10
+valor espinho_de_pedra exposto_dura 3 10
+valor espinho_de_pedra exposto_dura 5 10
+valor lamina_de_ar energia 1 12
+valor lamina_de_ar energia 3 13.5
+valor lamina_de_ar energia 5 15
+valor lamina_de_ar recarga 1 6
+valor lamina_de_ar recarga 3 6
+valor lamina_de_ar recarga 5 6
+valor lamina_de_ar poder 1 1.6
+valor lamina_de_ar poder 3 2
+valor lamina_de_ar poder 5 2.4
+valor afogar energia 1 12
+valor afogar energia 3 13.5
+valor afogar energia 5 15
+valor afogar recarga 1 8
+valor afogar recarga 3 8
+valor afogar recarga 5 8
+valor afogar conjuracao 1 1.2
+valor afogar conjuracao 3 1.2
+valor afogar conjuracao 5 1.2
+valor afogar poder 1 1.6
+valor afogar poder 3 1.95
+valor afogar poder 5 2.3
+valor afogar lentidao 1 0.25
+valor afogar lentidao 3 0.35
+valor afogar lentidao 5 0.45
+valor afogar lentidao_dura 1 5
+valor afogar lentidao_dura 3 5
+valor afogar lentidao_dura 5 5
+valor confluencia energia 1 26
+valor confluencia energia 3 30
+valor confluencia energia 5 34
+valor confluencia recarga 1 12
+valor confluencia recarga 3 12
+valor confluencia recarga 5 12
+valor confluencia conjuracao 1 2.6
+valor confluencia conjuracao 3 2.6
+valor confluencia conjuracao 5 2.6
+valor confluencia poder 1 3.6
+valor confluencia poder 3 4.5
+valor confluencia poder 5 5.4
+valor foco_absoluto energia 1 20
+valor foco_absoluto energia 3 20
+valor foco_absoluto energia 5 20
+valor foco_absoluto recarga 1 45
+valor foco_absoluto recarga 3 45
+valor foco_absoluto recarga 5 45
+valor foco_absoluto duracao 1 15
+valor foco_absoluto duracao 3 15
+valor foco_absoluto duracao 5 15
+valor foco_absoluto reforca_dano 1 0.06
+valor foco_absoluto reforca_dano 3 0.105
+valor foco_absoluto reforca_dano 5 0.15
+valor vela_dos_mortos energia 1 0
+valor vela_dos_mortos energia 3 0
+valor vela_dos_mortos energia 5 0
+valor vela_dos_mortos dano_por_mal 1 0.01
+valor vela_dos_mortos dano_por_mal 3 0.02
+valor vela_dos_mortos dano_por_mal 5 0.03
+valor praga energia 1 14
+valor praga energia 3 16
+valor praga energia 5 18
+valor praga recarga 1 8
+valor praga recarga 3 8
+valor praga recarga 5 8
+valor praga conjuracao 1 1
+valor praga conjuracao 3 1
+valor praga conjuracao 5 1
+valor praga poder 1 0.5
+valor praga poder 3 0.65
+valor praga poder 5 0.8
+valor praga alvos 1 4
+valor praga alvos 3 4
+valor praga alvos 5 4
+valor praga corrosao 1 0.12
+valor praga corrosao 3 0.16
+valor praga corrosao 5 0.2
+valor praga corrosao_dura 1 10
+valor praga corrosao_dura 3 10
+valor praga corrosao_dura 5 10
+valor definhar energia 1 12
+valor definhar energia 3 13
+valor definhar energia 5 14
+valor definhar recarga 1 10
+valor definhar recarga 3 10
+valor definhar recarga 5 10
+valor definhar conjuracao 1 0.8
+valor definhar conjuracao 3 0.8
+valor definhar conjuracao 5 0.8
+valor definhar poder 1 0.6
+valor definhar poder 3 0.75
+valor definhar poder 5 0.9
+valor definhar alvos 1 3
+valor definhar alvos 3 3
+valor definhar alvos 5 3
+valor definhar enfraquece 1 0.06
+valor definhar enfraquece 3 0.12
+valor definhar enfraquece 5 0.18
+valor definhar enfraquece_dura 1 10
+valor definhar enfraquece_dura 3 10
+valor definhar enfraquece_dura 5 10
+valor maldicao energia 1 12
+valor maldicao energia 3 13
+valor maldicao energia 5 14
+valor maldicao recarga 1 12
+valor maldicao recarga 3 12
+valor maldicao recarga 5 12
+valor maldicao conjuracao 1 0.8
+valor maldicao conjuracao 3 0.8
+valor maldicao conjuracao 5 0.8
+valor maldicao poder 1 0.6
+valor maldicao poder 3 0.8
+valor maldicao poder 5 1
+valor maldicao alvos 1 3
+valor maldicao alvos 3 3
+valor maldicao alvos 5 3
+valor maldicao exposto 1 0.05
+valor maldicao exposto 3 0.1
+valor maldicao exposto 5 0.15
+valor maldicao exposto_dura 1 10
+valor maldicao exposto_dura 3 10
+valor maldicao exposto_dura 5 10
+valor mao_da_cova energia 1 14
+valor mao_da_cova energia 3 16
+valor mao_da_cova energia 5 18
+valor mao_da_cova recarga 1 18
+valor mao_da_cova recarga 3 18
+valor mao_da_cova recarga 5 18
+valor mao_da_cova conjuracao 1 1.2
+valor mao_da_cova conjuracao 3 1.2
+valor mao_da_cova conjuracao 5 1.2
+valor mao_da_cova poder 1 0.8
+valor mao_da_cova poder 3 1
+valor mao_da_cova poder 5 1.2
+valor mao_da_cova alvos 1 4
+valor mao_da_cova alvos 3 4
+valor mao_da_cova alvos 5 4
+valor mao_da_cova prende 1 1.5
+valor mao_da_cova prende 3 2.25
+valor mao_da_cova prende 5 3
+valor chamar_espirito energia 1 18
+valor chamar_espirito energia 3 21
+valor chamar_espirito energia 5 24
+valor chamar_espirito recarga 1 14
+valor chamar_espirito recarga 3 14
+valor chamar_espirito recarga 5 14
+valor chamar_espirito conjuracao 1 1.2
+valor chamar_espirito conjuracao 3 1.2
+valor chamar_espirito conjuracao 5 1.2
+valor chamar_espirito poder 1 0.25
+valor chamar_espirito poder 3 0.35
+valor chamar_espirito poder 5 0.45
+valor chamar_espirito alvos 1 1
+valor chamar_espirito alvos 3 1
+valor chamar_espirito alvos 5 1
+valor chamar_espirito duracao 1 12
+valor chamar_espirito duracao 3 12
+valor chamar_espirito duracao 5 12
+valor chamar_espirito intervalo 1 1
+valor chamar_espirito intervalo 3 1
+valor chamar_espirito intervalo 5 1
+valor fogo_fatuo energia 1 14
+valor fogo_fatuo energia 3 16
+valor fogo_fatuo energia 5 18
+valor fogo_fatuo recarga 1 1.5
+valor fogo_fatuo recarga 3 1.5
+valor fogo_fatuo recarga 5 1.5
+valor fogo_fatuo conjuracao 1 1.6
+valor fogo_fatuo conjuracao 3 1.6
+valor fogo_fatuo conjuracao 5 1.6
+valor fogo_fatuo poder 1 2.4
+valor fogo_fatuo poder 3 3
+valor fogo_fatuo poder 5 3.6
+valor colheita energia 1 16
+valor colheita energia 3 19
+valor colheita energia 5 22
+valor colheita recarga 1 12
+valor colheita recarga 3 12
+valor colheita recarga 5 12
+valor colheita conjuracao 1 1.4
+valor colheita conjuracao 3 1.4
+valor colheita conjuracao 5 1.4
+valor colheita poder 1 1.8
+valor colheita poder 3 2.25
+valor colheita poder 5 2.7
+valor colheita devolve_vida 1 0.15
+valor colheita devolve_vida 3 0.25
+valor colheita devolve_vida 5 0.35
+valor pacto_sombrio energia 1 8
+valor pacto_sombrio energia 3 8
+valor pacto_sombrio energia 5 8
+valor pacto_sombrio recarga 1 40
+valor pacto_sombrio recarga 3 40
+valor pacto_sombrio recarga 5 40
+valor pacto_sombrio duracao 1 20
+valor pacto_sombrio duracao 3 20
+valor pacto_sombrio duracao 5 20
+valor pacto_sombrio reforca_dano 1 0.06
+valor pacto_sombrio reforca_dano 3 0.105
+valor pacto_sombrio reforca_dano 5 0.15
+valor uncao energia 1 0
+valor uncao energia 3 0
+valor uncao energia 5 0
+valor uncao cura_que_passa 1 0.1
+valor uncao cura_que_passa 3 0.2
+valor uncao cura_que_passa 5 0.3
+valor cura_em_grupo energia 1 24
+valor cura_em_grupo energia 3 28
+valor cura_em_grupo energia 5 32
+valor cura_em_grupo recarga 1 10
+valor cura_em_grupo recarga 3 10
+valor cura_em_grupo recarga 5 10
+valor cura_em_grupo conjuracao 1 1.8
+valor cura_em_grupo conjuracao 3 1.8
+valor cura_em_grupo conjuracao 5 1.8
+valor cura_em_grupo cura 1 1.2
+valor cura_em_grupo cura 3 1.55
+valor cura_em_grupo cura 5 1.9
+valor socorro energia 1 20
+valor socorro energia 3 24
+valor socorro energia 5 28
+valor socorro recarga 1 18
+valor socorro recarga 3 18
+valor socorro recarga 5 18
+valor socorro cura 1 2.4
+valor socorro cura 3 3.1
+valor socorro cura 5 3.8
+valor santuario energia 1 28
+valor santuario energia 3 32
+valor santuario energia 5 36
+valor santuario recarga 1 20
+valor santuario recarga 3 20
+valor santuario recarga 5 20
+valor santuario conjuracao 1 1.8
+valor santuario conjuracao 3 1.8
+valor santuario conjuracao 5 1.8
+valor santuario cura 1 0.35
+valor santuario cura 3 0.475
+valor santuario cura 5 0.6
+valor santuario duracao 1 8
+valor santuario duracao 3 8
+valor santuario duracao 5 8
+valor ressuscitar energia 1 40
+valor ressuscitar energia 3 40
+valor ressuscitar energia 5 40
+valor ressuscitar recarga 1 60
+valor ressuscitar recarga 3 45
+valor ressuscitar recarga 5 30
+valor ressuscitar conjuracao 1 4
+valor ressuscitar conjuracao 3 3
+valor ressuscitar conjuracao 5 2
+valor ressuscitar parte_da_vida 1 0.2
+valor ressuscitar parte_da_vida 3 0.4
+valor ressuscitar parte_da_vida 5 0.6
+valor cantico energia 1 24
+valor cantico energia 3 24
+valor cantico energia 5 24
+valor cantico recarga 1 60
+valor cantico recarga 3 60
+valor cantico recarga 5 60
+valor cantico duracao 1 30
+valor cantico duracao 3 30
+valor cantico duracao 5 30
+valor cantico energia_por_segundo 1 0.2
+valor cantico energia_por_segundo 3 0.4
+valor cantico energia_por_segundo 5 0.6
+valor intercessao energia 1 30
+valor intercessao energia 3 30
+valor intercessao energia 5 30
+valor intercessao recarga 1 90
+valor intercessao recarga 3 75
+valor intercessao recarga 5 60
+valor intercessao duracao 1 4
+valor intercessao duracao 3 6
+valor intercessao duracao 5 8
+valor exorcismo energia 1 18
+valor exorcismo energia 3 21
+valor exorcismo energia 5 24
+valor exorcismo recarga 1 9
+valor exorcismo recarga 3 9
+valor exorcismo recarga 5 9
+valor exorcismo conjuracao 1 1.2
+valor exorcismo conjuracao 3 1.2
+valor exorcismo conjuracao 5 1.2
+valor exorcismo poder 1 1.5
+valor exorcismo poder 3 1.85
+valor exorcismo poder 5 2.2
+valor exorcismo alvos 1 6
+valor exorcismo alvos 3 6
+valor exorcismo alvos 5 6
+valor martelo_de_luz energia 1 12
+valor martelo_de_luz energia 3 14
+valor martelo_de_luz energia 5 16
+valor martelo_de_luz recarga 1 6
+valor martelo_de_luz recarga 3 6
+valor martelo_de_luz recarga 5 6
+valor martelo_de_luz poder 1 2
+valor martelo_de_luz poder 3 2.5
+valor martelo_de_luz poder 5 3
+valor semente energia 1 0
+valor semente energia 3 0
+valor semente energia 5 0
+valor semente reforca_cura 1 0.03
+valor semente reforca_cura 3 0.09
+valor semente reforca_cura 5 0.15
+valor bosque energia 1 26
+valor bosque energia 3 30
+valor bosque energia 5 34
+valor bosque recarga 1 20
+valor bosque recarga 3 20
+valor bosque recarga 5 20
+valor bosque conjuracao 1 1.8
+valor bosque conjuracao 3 1.8
+valor bosque conjuracao 5 1.8
+valor bosque cura 1 0.3
+valor bosque cura 3 0.4
+valor bosque cura 5 0.5
+valor bosque duracao 1 10
+valor bosque duracao 3 10
+valor bosque duracao 5 10
+valor pele_de_casca energia 1 18
+valor pele_de_casca energia 3 18
+valor pele_de_casca energia 5 18
+valor pele_de_casca recarga 1 30
+valor pele_de_casca recarga 3 30
+valor pele_de_casca recarga 5 30
+valor pele_de_casca duracao 1 15
+valor pele_de_casca duracao 3 15
+valor pele_de_casca duracao 5 15
+valor pele_de_casca dano_sofrido 1 -0.04
+valor pele_de_casca dano_sofrido 3 -0.07
+valor pele_de_casca dano_sofrido 5 -0.1
+valor raizes energia 1 14
+valor raizes energia 3 16
+valor raizes energia 5 18
+valor raizes recarga 1 16
+valor raizes recarga 3 16
+valor raizes recarga 5 16
+valor raizes conjuracao 1 0.8
+valor raizes conjuracao 3 0.8
+valor raizes conjuracao 5 0.8
+valor raizes poder 1 0.6
+valor raizes poder 3 0.75
+valor raizes poder 5 0.9
+valor raizes alvos 1 5
+valor raizes alvos 3 5
+valor raizes alvos 5 5
+valor raizes prende 1 1.5
+valor raizes prende 3 2.25
+valor raizes prende 5 3
+valor enxame energia 1 16
+valor enxame energia 3 18
+valor enxame energia 5 20
+valor enxame recarga 1 10
+valor enxame recarga 3 10
+valor enxame recarga 5 10
+valor enxame conjuracao 1 1
+valor enxame conjuracao 3 1
+valor enxame conjuracao 5 1
+valor enxame poder 1 0.5
+valor enxame poder 3 0.65
+valor enxame poder 5 0.8
+valor enxame alvos 1 5
+valor enxame alvos 3 5
+valor enxame alvos 5 5
+valor enxame corrosao 1 0.1
+valor enxame corrosao 3 0.14
+valor enxame corrosao 5 0.18
+valor enxame corrosao_dura 1 8
+valor enxame corrosao_dura 3 8
+valor enxame corrosao_dura 5 8
+valor passo_do_cervo energia 1 16
+valor passo_do_cervo energia 3 16
+valor passo_do_cervo energia 5 16
+valor passo_do_cervo recarga 1 40
+valor passo_do_cervo recarga 3 40
+valor passo_do_cervo recarga 5 40
+valor passo_do_cervo duracao 1 20
+valor passo_do_cervo duracao 3 20
+valor passo_do_cervo duracao 5 20
+valor passo_do_cervo velocidade 1 0.04
+valor passo_do_cervo velocidade 3 0.07
+valor passo_do_cervo velocidade 5 0.1
+valor tronco energia 1 13
+valor tronco energia 3 15
+valor tronco energia 5 17
+valor tronco recarga 1 8
+valor tronco recarga 3 8
+valor tronco recarga 5 8
+valor tronco poder 1 2.6
+valor tronco poder 3 3.25
+valor tronco poder 5 3.9
+valor tronco atordoa 1 0.5
+valor tronco atordoa 3 0.75
+valor tronco atordoa 5 1
+valor abalar_a_terra energia 1 14
+valor abalar_a_terra energia 3 16
+valor abalar_a_terra energia 5 18
+valor abalar_a_terra recarga 1 8
+valor abalar_a_terra recarga 3 8
+valor abalar_a_terra recarga 5 8
+valor abalar_a_terra poder 1 1.4
+valor abalar_a_terra poder 3 1.75
+valor abalar_a_terra poder 5 2.1
+valor abalar_a_terra alvos 1 6
+valor abalar_a_terra alvos 3 6
+valor abalar_a_terra alvos 5 6
+valor abalar_a_terra lentidao 1 0.2
+valor abalar_a_terra lentidao 3 0.3
+valor abalar_a_terra lentidao 5 0.4
+valor abalar_a_terra lentidao_dura 1 5
+valor abalar_a_terra lentidao_dura 3 5
+valor abalar_a_terra lentidao_dura 5 5
+valor resolucao energia 1 0
+valor resolucao energia 3 0
+valor resolucao energia 5 0
+valor resolucao dano_por_acerto_seguido 1 0.01
+valor resolucao dano_por_acerto_seguido 3 0.016
+valor resolucao dano_por_acerto_seguido 5 0.022
+valor punho_aceso energia 1 14
+valor punho_aceso energia 3 14
+valor punho_aceso energia 5 14
+valor punho_aceso recarga 1 35
+valor punho_aceso recarga 3 35
+valor punho_aceso recarga 5 35
+valor punho_aceso duracao 1 20
+valor punho_aceso duracao 3 20
+valor punho_aceso duracao 5 20
+valor punho_aceso reforca_dano 1 0.06
+valor punho_aceso reforca_dano 3 0.11
+valor punho_aceso reforca_dano 5 0.16
+valor corpo_de_rocha energia 1 12
+valor corpo_de_rocha energia 3 12
+valor corpo_de_rocha energia 5 12
+valor corpo_de_rocha recarga 1 25
+valor corpo_de_rocha recarga 3 25
+valor corpo_de_rocha recarga 5 25
+valor corpo_de_rocha duracao 1 8
+valor corpo_de_rocha duracao 3 8
+valor corpo_de_rocha duracao 5 8
+valor corpo_de_rocha dano_sofrido 1 -0.15
+valor corpo_de_rocha dano_sofrido 3 -0.25
+valor corpo_de_rocha dano_sofrido 5 -0.35
+valor palma_aberta energia 1 14
+valor palma_aberta energia 3 16
+valor palma_aberta energia 5 18
+valor palma_aberta recarga 1 20
+valor palma_aberta recarga 3 20
+valor palma_aberta recarga 5 20
+valor palma_aberta parte_da_vida 1 0.12
+valor palma_aberta parte_da_vida 3 0.185
+valor palma_aberta parte_da_vida 5 0.25
+valor mil_passos energia 1 9
+valor mil_passos energia 3 10
+valor mil_passos energia 5 11
+valor mil_passos recarga 1 10
+valor mil_passos recarga 3 10
+valor mil_passos recarga 5 10
+valor mil_passos poder 1 1.2
+valor mil_passos poder 3 1.45
+valor mil_passos poder 5 1.7
+valor toque_do_silencio energia 1 9
+valor toque_do_silencio energia 3 10
+valor toque_do_silencio energia 5 11
+valor toque_do_silencio recarga 1 12
+valor toque_do_silencio recarga 3 12
+valor toque_do_silencio recarga 5 12
+valor toque_do_silencio poder 1 1
+valor toque_do_silencio poder 3 1.25
+valor toque_do_silencio poder 5 1.5
+valor toque_do_silencio atordoa 1 0.5
+valor toque_do_silencio atordoa 3 0.75
+valor toque_do_silencio atordoa 5 1
+valor folego_curto energia 1 14
+valor folego_curto energia 3 14
+valor folego_curto energia 5 14
+valor folego_curto recarga 1 35
+valor folego_curto recarga 3 35
+valor folego_curto recarga 5 35
+valor folego_curto duracao 1 20
+valor folego_curto duracao 3 20
+valor folego_curto duracao 5 20
+valor folego_curto velocidade 1 0.08
+valor folego_curto velocidade 3 0.15
+valor folego_curto velocidade 5 0.22
+valor sequencia_de_tres energia 1 12
+valor sequencia_de_tres energia 3 14
+valor sequencia_de_tres energia 5 16
+valor sequencia_de_tres recarga 1 6
+valor sequencia_de_tres recarga 3 6
+valor sequencia_de_tres recarga 5 6
+valor sequencia_de_tres poder 1 2.6
+valor sequencia_de_tres poder 3 3.25
+valor sequencia_de_tres poder 5 3.9
+valor varrida energia 1 12
+valor varrida energia 3 13.5
+valor varrida energia 5 15
+valor varrida recarga 1 7
+valor varrida recarga 3 7
+valor varrida recarga 5 7
+valor varrida poder 1 1.3
+valor varrida poder 3 1.65
+valor varrida poder 5 2
+valor varrida alvos 1 6
+valor varrida alvos 3 6
+valor varrida alvos 5 6
+valor sino energia 1 13
+valor sino energia 3 14.5
+valor sino energia 5 16
+valor sino recarga 1 9
+valor sino recarga 3 9
+valor sino recarga 5 9
+valor sino poder 1 1.3
+valor sino poder 3 1.65
+valor sino poder 5 2
+valor sino alvos 1 5
+valor sino alvos 3 5
+valor sino alvos 5 5
+valor sino atordoa 1 0.5
+valor sino atordoa 3 0.75
+valor sino atordoa 5 1
+valor queda_do_martelo energia 1 14
+valor queda_do_martelo energia 3 16
+valor queda_do_martelo energia 5 18
+valor queda_do_martelo recarga 1 10
+valor queda_do_martelo recarga 3 10
+valor queda_do_martelo recarga 5 10
+valor queda_do_martelo poder 1 2.5
+valor queda_do_martelo poder 3 3.1
+valor queda_do_martelo poder 5 3.7
+valor pressagio energia 1 0
+valor pressagio energia 3 0
+valor pressagio energia 5 0
+valor pressagio marca_dano 1 0.02
+valor pressagio marca_dano 3 0.035
+valor pressagio marca_dano 5 0.05
+valor mau_pressagio energia 1 16
+valor mau_pressagio energia 3 18
+valor mau_pressagio energia 5 20
+valor mau_pressagio recarga 1 12
+valor mau_pressagio recarga 3 12
+valor mau_pressagio recarga 5 12
+valor mau_pressagio conjuracao 1 1
+valor mau_pressagio conjuracao 3 1
+valor mau_pressagio conjuracao 5 1
+valor mau_pressagio poder 1 0.4
+valor mau_pressagio poder 3 0.5
+valor mau_pressagio poder 5 0.6
+valor mau_pressagio alvos 1 5
+valor mau_pressagio alvos 3 5
+valor mau_pressagio alvos 5 5
+valor mau_pressagio enfraquece 1 0.08
+valor mau_pressagio enfraquece 3 0.15
+valor mau_pressagio enfraquece 5 0.22
+valor mau_pressagio enfraquece_dura 1 12
+valor mau_pressagio enfraquece_dura 3 12
+valor mau_pressagio enfraquece_dura 5 12
+valor veu_rasgado energia 1 12
+valor veu_rasgado energia 3 13
+valor veu_rasgado energia 5 14
+valor veu_rasgado recarga 1 12
+valor veu_rasgado recarga 3 12
+valor veu_rasgado recarga 5 12
+valor veu_rasgado conjuracao 1 0.8
+valor veu_rasgado conjuracao 3 0.8
+valor veu_rasgado conjuracao 5 0.8
+valor veu_rasgado poder 1 0.6
+valor veu_rasgado poder 3 0.8
+valor veu_rasgado poder 5 1
+valor veu_rasgado alvos 1 3
+valor veu_rasgado alvos 3 3
+valor veu_rasgado alvos 5 3
+valor veu_rasgado exposto 1 0.05
+valor veu_rasgado exposto 3 0.1
+valor veu_rasgado exposto 5 0.15
+valor veu_rasgado exposto_dura 1 10
+valor veu_rasgado exposto_dura 3 10
+valor veu_rasgado exposto_dura 5 10
+valor fardo energia 1 14
+valor fardo energia 3 15.5
+valor fardo energia 5 17
+valor fardo recarga 1 12
+valor fardo recarga 3 12
+valor fardo recarga 5 12
+valor fardo conjuracao 1 0.8
+valor fardo conjuracao 3 0.8
+valor fardo conjuracao 5 0.8
+valor fardo poder 1 0.6
+valor fardo poder 3 0.75
+valor fardo poder 5 0.9
+valor fardo alvos 1 6
+valor fardo alvos 3 6
+valor fardo alvos 5 6
+valor fardo lentidao 1 0.25
+valor fardo lentidao 3 0.375
+valor fardo lentidao 5 0.5
+valor fardo lentidao_dura 1 8
+valor fardo lentidao_dura 3 8
+valor fardo lentidao_dura 5 8
+valor sussurro energia 1 12
+valor sussurro energia 3 14
+valor sussurro energia 5 16
+valor sussurro recarga 1 2
+valor sussurro recarga 3 2
+valor sussurro recarga 5 2
+valor sussurro conjuracao 1 1.5
+valor sussurro conjuracao 3 1.5
+valor sussurro conjuracao 5 1.5
+valor sussurro poder 1 1.7
+valor sussurro poder 3 2.1
+valor sussurro poder 5 2.5
+valor sentenca energia 1 18
+valor sentenca energia 3 21
+valor sentenca energia 5 24
+valor sentenca recarga 1 12
+valor sentenca recarga 3 12
+valor sentenca recarga 5 12
+valor sentenca conjuracao 1 1.8
+valor sentenca conjuracao 3 1.8
+valor sentenca conjuracao 5 1.8
+valor sentenca poder 1 2.6
+valor sentenca poder 3 3.25
+valor sentenca poder 5 3.9
+valor sentenca ganho_alvo_ferido 1 0.5
+valor sentenca ganho_alvo_ferido 3 0.5
+valor sentenca ganho_alvo_ferido 5 0.5
+valor luz_revelada energia 1 18
+valor luz_revelada energia 3 21
+valor luz_revelada energia 5 24
+valor luz_revelada recarga 1 9
+valor luz_revelada recarga 3 9
+valor luz_revelada recarga 5 9
+valor luz_revelada conjuracao 1 1.4
+valor luz_revelada conjuracao 3 1.4
+valor luz_revelada conjuracao 5 1.4
+valor luz_revelada poder 1 1.2
+valor luz_revelada poder 3 1.5
+valor luz_revelada poder 5 1.8
+valor luz_revelada alvos 1 6
+valor luz_revelada alvos 3 6
+valor luz_revelada alvos 5 6
+valor essencia energia 1 0
+valor essencia energia 3 0
+valor essencia energia 5 0
+valor essencia dano_com_essencia 1 0.05
+valor essencia dano_com_essencia 3 0.1
+valor essencia dano_com_essencia 5 0.15
+valor trofeus energia 1 0
+valor trofeus energia 3 0
+valor trofeus energia 5 0
+valor trofeus reforca_dano 1 0.01
+valor trofeus reforca_dano 3 0.03
+valor trofeus reforca_dano 5 0.05
+valor flecha_farpada energia 1 11
+valor flecha_farpada energia 3 12.5
+valor flecha_farpada energia 5 14
+valor flecha_farpada recarga 1 8
+valor flecha_farpada recarga 3 8
+valor flecha_farpada recarga 5 8
+valor flecha_farpada poder 1 1.4
+valor flecha_farpada poder 3 1.75
+valor flecha_farpada poder 5 2.1
+valor flecha_farpada corrosao 1 0.12
+valor flecha_farpada corrosao 3 0.17
+valor flecha_farpada corrosao 5 0.22
+valor flecha_farpada corrosao_dura 1 8
+valor flecha_farpada corrosao_dura 3 8
+valor flecha_farpada corrosao_dura 5 8
+valor ponta_preparada energia 1 14
+valor ponta_preparada energia 3 14
+valor ponta_preparada energia 5 14
+valor ponta_preparada recarga 1 30
+valor ponta_preparada recarga 3 30
+valor ponta_preparada recarga 5 30
+valor ponta_preparada duracao 1 30
+valor ponta_preparada duracao 3 30
+valor ponta_preparada duracao 5 30
+valor ponta_preparada reforca_dano 1 0.05
+valor ponta_preparada reforca_dano 3 0.1
+valor ponta_preparada reforca_dano 5 0.15
+valor laco_no_chao energia 1 10
+valor laco_no_chao energia 3 11
+valor laco_no_chao energia 5 12
+valor laco_no_chao recarga 1 12
+valor laco_no_chao recarga 3 10.5
+valor laco_no_chao recarga 5 9
+valor laco_no_chao poder 1 0.6
+valor laco_no_chao poder 3 0.7
+valor laco_no_chao poder 5 0.8
+valor laco_no_chao prende 1 2
+valor laco_no_chao prende 3 3
+valor laco_no_chao prende 5 4
+valor tiro_de_abate energia 1 18
+valor tiro_de_abate energia 3 21.5
+valor tiro_de_abate energia 5 25
+valor tiro_de_abate recarga 1 15
+valor tiro_de_abate recarga 3 15
+valor tiro_de_abate recarga 5 15
+valor tiro_de_abate conjuracao 1 1.3
+valor tiro_de_abate conjuracao 3 1.3
+valor tiro_de_abate conjuracao 5 1.3
+valor tiro_de_abate poder 1 2.8
+valor tiro_de_abate poder 3 3.5
+valor tiro_de_abate poder 5 4.2
+valor tiro_de_abate ganho_alvo_ferido 1 0.5
+valor tiro_de_abate ganho_alvo_ferido 3 0.5
+valor tiro_de_abate ganho_alvo_ferido 5 0.5
+valor tiro_perfurante energia 1 13
+valor tiro_perfurante energia 3 15.5
+valor tiro_perfurante energia 5 18
+valor tiro_perfurante recarga 1 8
+valor tiro_perfurante recarga 3 8
+valor tiro_perfurante recarga 5 8
+valor tiro_perfurante poder 1 1.4
+valor tiro_perfurante poder 3 1.75
+valor tiro_perfurante poder 5 2.1
+valor tiro_perfurante alvos 1 4
+valor tiro_perfurante alvos 3 4
+valor tiro_perfurante alvos 5 4
+valor esfolar energia 1 10
+valor esfolar energia 3 11.5
+valor esfolar energia 5 13
+valor esfolar recarga 1 8
+valor esfolar recarga 3 8
+valor esfolar recarga 5 8
+valor esfolar poder 1 2
+valor esfolar poder 3 2.5
+valor esfolar poder 5 3
+valor mira_cravada energia 1 0
+valor mira_cravada energia 3 0
+valor mira_cravada energia 5 0
+valor mira_cravada dano_por_acerto_seguido 1 0.008
+valor mira_cravada dano_por_acerto_seguido 3 0.013
+valor mira_cravada dano_por_acerto_seguido 5 0.018
+valor rajada energia 1 18
+valor rajada energia 3 21
+valor rajada energia 5 24
+valor rajada recarga 1 12
+valor rajada recarga 3 12
+valor rajada recarga 5 12
+valor rajada conjuracao 1 1.8
+valor rajada conjuracao 3 1.8
+valor rajada conjuracao 5 1.8
+valor rajada poder 1 3
+valor rajada poder 3 3.75
+valor rajada poder 5 4.5
+valor mao_leve energia 1 14
+valor mao_leve energia 3 14
+valor mao_leve energia 5 14
+valor mao_leve recarga 1 35
+valor mao_leve recarga 3 35
+valor mao_leve recarga 5 35
+valor mao_leve duracao 1 20
+valor mao_leve duracao 3 20
+valor mao_leve duracao 5 20
+valor mao_leve velocidade 1 0.08
+valor mao_leve velocidade 3 0.15
+valor mao_leve velocidade 5 0.22
+valor respirar_fundo energia 1 14
+valor respirar_fundo energia 3 14
+valor respirar_fundo energia 5 14
+valor respirar_fundo recarga 1 30
+valor respirar_fundo recarga 3 30
+valor respirar_fundo recarga 5 30
+valor respirar_fundo duracao 1 30
+valor respirar_fundo duracao 3 30
+valor respirar_fundo duracao 5 30
+valor respirar_fundo reforca_dano 1 0.05
+valor respirar_fundo reforca_dano 3 0.1
+valor respirar_fundo reforca_dano 5 0.15
+valor tiro_de_misericordia energia 1 20
+valor tiro_de_misericordia energia 3 24
+valor tiro_de_misericordia energia 5 28
+valor tiro_de_misericordia recarga 1 18
+valor tiro_de_misericordia recarga 3 18
+valor tiro_de_misericordia recarga 5 18
+valor tiro_de_misericordia conjuracao 1 1.5
+valor tiro_de_misericordia conjuracao 3 1.5
+valor tiro_de_misericordia conjuracao 5 1.5
+valor tiro_de_misericordia poder 1 3
+valor tiro_de_misericordia poder 3 3.8
+valor tiro_de_misericordia poder 5 4.6
+valor tiro_de_misericordia ganho_alvo_ferido 1 0.5
+valor tiro_de_misericordia ganho_alvo_ferido 3 0.5
+valor tiro_de_misericordia ganho_alvo_ferido 5 0.5
+valor tiro_certeiro energia 1 12
+valor tiro_certeiro energia 3 14
+valor tiro_certeiro energia 5 16
+valor tiro_certeiro recarga 1 8
+valor tiro_certeiro recarga 3 8
+valor tiro_certeiro recarga 5 8
+valor tiro_certeiro poder 1 1.8
+valor tiro_certeiro poder 3 2.25
+valor tiro_certeiro poder 5 2.7
+valor tiro_certeiro atordoa 1 0.3
+valor tiro_certeiro atordoa 3 0.45
+valor tiro_certeiro atordoa 5 0.6
+valor flecha_longa energia 1 13
+valor flecha_longa energia 3 15.5
+valor flecha_longa energia 5 18
+valor flecha_longa recarga 1 8
+valor flecha_longa recarga 3 8
+valor flecha_longa recarga 5 8
+valor flecha_longa poder 1 1.7
+valor flecha_longa poder 3 2.1
+valor flecha_longa poder 5 2.5
+valor flecha_longa alvos 1 4
+valor flecha_longa alvos 3 4
+valor flecha_longa alvos 5 4
+valor vinculo energia 1 0
+valor vinculo energia 3 0
+valor vinculo energia 5 0
+valor vinculo poder 1 0.45
+valor vinculo poder 3 0.65
+valor vinculo poder 5 0.85
+valor vinculo intervalo 1 1.5
+valor vinculo intervalo 3 1.5
+valor vinculo intervalo 5 1.5
+valor atacar energia 1 12
+valor atacar energia 3 14
+valor atacar energia 5 16
+valor atacar recarga 1 7
+valor atacar recarga 3 7
+valor atacar recarga 5 7
+valor atacar poder 1 2
+valor atacar poder 3 2.5
+valor atacar poder 5 3
+valor guarda energia 1 12
+valor guarda energia 3 12
+valor guarda energia 5 12
+valor guarda recarga 1 18
+valor guarda recarga 3 18
+valor guarda recarga 5 18
+valor guarda alvos 1 4
+valor guarda alvos 3 4
+valor guarda alvos 5 4
+valor guarda duracao 1 5
+valor guarda duracao 3 7
+valor guarda duracao 5 9
+valor acalmar energia 1 16
+valor acalmar energia 3 18
+valor acalmar energia 5 20
+valor acalmar recarga 1 20
+valor acalmar recarga 3 20
+valor acalmar recarga 5 20
+valor acalmar alvos 1 3
+valor acalmar alvos 3 3
+valor acalmar alvos 5 3
+valor acalmar duracao 1 3
+valor acalmar duracao 3 4.5
+valor acalmar duracao 5 6
+valor virar energia 1 20
+valor virar energia 3 23
+valor virar energia 5 26
+valor virar recarga 1 24
+valor virar recarga 3 24
+valor virar recarga 5 24
+valor virar conjuracao 1 1
+valor virar conjuracao 3 1
+valor virar conjuracao 5 1
+valor virar duracao 1 5
+valor virar duracao 3 7.5
+valor virar duracao 5 10
+valor alvoroco energia 1 18
+valor alvoroco energia 3 21
+valor alvoroco energia 5 24
+valor alvoroco recarga 1 10
+valor alvoroco recarga 3 10
+valor alvoroco recarga 5 10
+valor alvoroco conjuracao 1 1
+valor alvoroco conjuracao 3 1
+valor alvoroco conjuracao 5 1
+valor alvoroco poder 1 1.2
+valor alvoroco poder 3 1.55
+valor alvoroco poder 5 1.9
+valor alvoroco alvos 1 6
+valor alvoroco alvos 3 6
+valor alvoroco alvos 5 6
+valor flecha_de_sinal energia 1 10
+valor flecha_de_sinal energia 3 11.5
+valor flecha_de_sinal energia 5 13
+valor flecha_de_sinal recarga 1 8
+valor flecha_de_sinal recarga 3 8
+valor flecha_de_sinal recarga 5 8
+valor flecha_de_sinal poder 1 1.6
+valor flecha_de_sinal poder 3 2
+valor flecha_de_sinal poder 5 2.4
+valor flecha_de_sinal exposto 1 0.03
+valor flecha_de_sinal exposto 3 0.055
+valor flecha_de_sinal exposto 5 0.08
+valor flecha_de_sinal exposto_dura 1 8
+valor flecha_de_sinal exposto_dura 3 8
+valor flecha_de_sinal exposto_dura 5 8
+valor terreno energia 1 0
+valor terreno energia 3 0
+valor terreno energia 5 0
+valor terreno reforca_dano 1 0.03
+valor terreno reforca_dano 3 0.075
+valor terreno reforca_dano 5 0.12
+valor mina energia 1 16
+valor mina energia 3 18
+valor mina energia 5 20
+valor mina recarga 1 9
+valor mina recarga 3 9
+valor mina recarga 5 9
+valor mina poder 1 1.8
+valor mina poder 3 2.3
+valor mina poder 5 2.8
+valor mina alvos 1 6
+valor mina alvos 3 6
+valor mina alvos 5 6
+valor estrepes energia 1 14
+valor estrepes energia 3 15.5
+valor estrepes energia 5 17
+valor estrepes recarga 1 12
+valor estrepes recarga 3 12
+valor estrepes recarga 5 12
+valor estrepes poder 1 0.5
+valor estrepes poder 3 0.65
+valor estrepes poder 5 0.8
+valor estrepes alvos 1 6
+valor estrepes alvos 3 6
+valor estrepes alvos 5 6
+valor estrepes corrosao 1 0.08
+valor estrepes corrosao 3 0.115
+valor estrepes corrosao 5 0.15
+valor estrepes corrosao_dura 1 8
+valor estrepes corrosao_dura 3 8
+valor estrepes corrosao_dura 5 8
+valor estrepes lentidao 1 0.2
+valor estrepes lentidao 3 0.3
+valor estrepes lentidao 5 0.4
+valor estrepes lentidao_dura 1 8
+valor estrepes lentidao_dura 3 8
+valor estrepes lentidao_dura 5 8
+valor rede energia 1 14
+valor rede energia 3 15
+valor rede energia 5 16
+valor rede recarga 1 20
+valor rede recarga 3 20
+valor rede recarga 5 20
+valor rede poder 1 0.4
+valor rede poder 3 0.5
+valor rede poder 5 0.6
+valor rede alvos 1 6
+valor rede alvos 3 6
+valor rede alvos 5 6
+valor rede prende 1 2
+valor rede prende 3 2.5
+valor rede prende 5 3
+valor poco energia 1 16
+valor poco energia 3 18.5
+valor poco energia 5 21
+valor poco recarga 1 14
+valor poco recarga 3 14
+valor poco recarga 5 14
+valor poco poder 1 2.6
+valor poco poder 3 3.3
+valor poco poder 5 4
+valor poco prende 1 1
+valor poco prende 3 1.5
+valor poco prende 5 2
+valor fumaca energia 1 12
+valor fumaca energia 3 13.5
+valor fumaca energia 5 15
+valor fumaca recarga 1 16
+valor fumaca recarga 3 16
+valor fumaca recarga 5 16
+valor fumaca poder 1 0.3
+valor fumaca poder 3 0.4
+valor fumaca poder 5 0.5
+valor fumaca alvos 1 5
+valor fumaca alvos 3 5
+valor fumaca alvos 5 5
+valor fumaca enfraquece 1 0.08
+valor fumaca enfraquece 3 0.14
+valor fumaca enfraquece 5 0.2
+valor fumaca enfraquece_dura 1 8
+valor fumaca enfraquece_dura 3 8
+valor fumaca enfraquece_dura 5 8
+valor campo_minado energia 1 28
+valor campo_minado energia 3 32
+valor campo_minado energia 5 36
+valor campo_minado recarga 1 30
+valor campo_minado recarga 3 30
+valor campo_minado recarga 5 30
+valor campo_minado poder 1 2.4
+valor campo_minado poder 3 3
+valor campo_minado poder 5 3.6
+valor campo_minado alvos 1 8
+valor campo_minado alvos 3 8
+valor campo_minado alvos 5 8
+valor tiro_nos_tendoes energia 1 11
+valor tiro_nos_tendoes energia 3 12.5
+valor tiro_nos_tendoes energia 5 14
+valor tiro_nos_tendoes recarga 1 8
+valor tiro_nos_tendoes recarga 3 8
+valor tiro_nos_tendoes recarga 5 8
+valor tiro_nos_tendoes poder 1 1.5
+valor tiro_nos_tendoes poder 3 1.85
+valor tiro_nos_tendoes poder 5 2.2
+valor tiro_nos_tendoes corrosao 1 0.08
+valor tiro_nos_tendoes corrosao 3 0.115
+valor tiro_nos_tendoes corrosao 5 0.15
+valor tiro_nos_tendoes corrosao_dura 1 6
+valor tiro_nos_tendoes corrosao_dura 3 6
+valor tiro_nos_tendoes corrosao_dura 5 6
+valor tiro_nos_tendoes lentidao 1 0.2
+valor tiro_nos_tendoes lentidao 3 0.3
+valor tiro_nos_tendoes lentidao 5 0.4
+valor tiro_nos_tendoes lentidao_dura 1 5
+valor tiro_nos_tendoes lentidao_dura 3 5
+valor tiro_nos_tendoes lentidao_dura 5 5

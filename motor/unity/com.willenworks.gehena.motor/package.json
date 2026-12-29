@@ -1,0 +1,8 @@
+{
+  "name": "com.willenworks.gehena.motor",
+  "version": "0.1.0",
+  "displayName": "Gehena Motor",
+  "description": "Regras de RPG do Gehena em C# puro: atributos, fórmulas, armas, 21 classes e 192 habilidades. Não depende da Unity.",
+  "unity": "2021.3",
+  "author": { "name": "WillenWorks" }
+}

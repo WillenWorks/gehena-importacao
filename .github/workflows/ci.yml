@@ -1,0 +1,48 @@
+name: Conferência
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  servidor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:18
+        env: { POSTGRES_PASSWORD: somente-teste }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 3s --health-retries 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with: { global-json-file: global.json }
+      - run: dotnet restore Gehena.slnx --locked-mode
+      - run: dotnet build Gehena.slnx -c Release --no-restore
+      - run: dotnet run --project server/Gehena.World -c Release --no-build -- validar
+      - run: dotnet test --solution Gehena.slnx -c Release --no-build
+        env:
+          GEHENA_TEST_DB: Host=127.0.0.1;Port=5432;Username=postgres;Password=somente-teste;Database=postgres
+  instalacao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: sh -n infra/producao/operar.sh && sh -n infra/producao/copiar.sh
+      - run: docker build -f infra/Dockerfile -t gehena:ci .
+      - run: docker run --rm --network none gehena:ci mundo/Gehena.World.dll validar
+      # Instala de verdade, com certificado interno, confere uma cópia e desinstala.
+      - run: |
+          cp -r infra/producao /tmp/gehena && cd /tmp/gehena
+          sudo ./operar.sh preparar localhost 127.0.0.1:7777
+          sudo ./operar.sh atualizar ci
+          curl -skf --retry 10 --retry-all-errors https://localhost/v1/status
+          sudo ./operar.sh convidar 1
+          sudo ./operar.sh conferir-copia
+          sudo ./operar.sh remover

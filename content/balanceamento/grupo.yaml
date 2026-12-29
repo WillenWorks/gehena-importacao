@@ -1,0 +1,9 @@
+# Regras do grupo. A experiência de cada monstro vai em partes iguais para quem está perto e de pé, nos dois níveis.
+maximo: 8
+# Diferença máxima entre o maior e o menor nível de personagem. Fora disso, cada um ganha pelo próprio dano.
+faixa_de_nivel: 10
+# Experiência a mais do monstro conforme quantas pessoas estão perto: 1, 2, 3... Cada pessoa soma mais que a anterior.
+# Com 8, o monstro rende 282%, dividido por 8.
+bonus: [0, 0.20, 0.42, 0.66, 0.92, 1.20, 1.50, 1.82]
+# Metros até o monstro que caiu.
+distancia: 30

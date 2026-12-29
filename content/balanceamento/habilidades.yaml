@@ -1,0 +1,147 @@
+# Habilidades. [a, b] vai do nível 1 ao nível 5; o Aprendiz fica sempre no nível 1.
+# tipo: golpe (usa a arma), magia (não erra, tem conjuração), cura, reforco.
+# alvo: inimigo, aliado (inclui a própria pessoa) ou proprio.
+# flechas: quantas gasta; a habilidade só sai com o arco.
+# alcance 0: o mesmo da arma. valor: 1.5 é 150% do golpe; na cura, 1 é a cura inteira da fórmula.
+# da_vida: a cura é uma parte da vida máxima de quem usa.
+- id: golpe_forte
+  nome: Golpe Forte
+  classe: aprendiz
+  tipo: golpe
+  alvo: inimigo
+  custo: 7
+  recarga: 4
+  valor: [1.5, 1.5]
+- id: primeiros_socorros
+  nome: Primeiros Socorros
+  classe: aprendiz
+  tipo: cura
+  alvo: proprio
+  custo: 10
+  recarga: 10
+  valor: [0.12, 0.12]
+  da_vida: true
+
+- id: golpe_violento
+  nome: Golpe Violento
+  classe: espadachim
+  tipo: golpe
+  alvo: inimigo
+  custo: 10
+  recarga: 5
+  valor: [1.6, 2.2]
+- id: estocada
+  nome: Estocada
+  classe: espadachim
+  tipo: golpe
+  alvo: inimigo
+  alcance: 3.5
+  custo: 8
+  recarga: 4
+  valor: [1.2, 1.6]
+- id: resistir
+  nome: Resistir
+  classe: espadachim
+  tipo: reforco
+  alvo: proprio
+  custo: 14
+  recarga: 20
+  duracao: 10
+  efeitos: { dano_sofrido: [-0.15, -0.35] }
+
+- id: fogo
+  nome: Fogo
+  classe: mago
+  tipo: magia
+  alvo: inimigo
+  alcance: 9
+  elemento: fogo
+  custo: 10
+  recarga: 1
+  conjuracao: 1.7
+  valor: [1.85, 2.2]
+- id: agua
+  nome: Água
+  classe: mago
+  tipo: magia
+  alvo: inimigo
+  alcance: 9
+  elemento: agua
+  custo: 6
+  recarga: 1
+  conjuracao: 1.3
+  valor: [1.5, 1.8]
+- id: raio
+  nome: Raio
+  classe: mago
+  tipo: magia
+  alvo: inimigo
+  alcance: 9
+  elemento: raio
+  custo: 9
+  recarga: 1
+  conjuracao: 0.8
+  valor: [1.25, 1.45]
+
+- id: cura
+  nome: Cura
+  classe: clerigo
+  tipo: cura
+  alvo: aliado
+  alcance: 9
+  custo: 16
+  recarga: 6
+  conjuracao: 1
+  valor: [0.8, 1.2]
+- id: passo_ligeiro
+  nome: Passo Ligeiro
+  classe: clerigo
+  tipo: reforco
+  alvo: aliado
+  alcance: 9
+  custo: 15
+  recarga: 2
+  conjuracao: 0.5
+  duracao: 180
+  efeitos: { velocidade: [0.05, 0.11] }
+- id: bencao
+  nome: Bênção
+  classe: clerigo
+  tipo: reforco
+  alvo: aliado
+  alcance: 9
+  custo: 20
+  recarga: 2
+  conjuracao: 0.5
+  duracao: 180
+  efeitos: { dano: [0.06, 0.14], precisao: [0.04, 0.08] }
+
+- id: flecha_forte
+  nome: Flecha Forte
+  classe: arqueiro
+  tipo: golpe
+  alvo: inimigo
+  alcance: 10
+  flechas: 1
+  custo: 10
+  recarga: 5
+  valor: [1.4, 2.2]
+- id: tiro_duplo
+  nome: Tiro Duplo
+  classe: arqueiro
+  tipo: golpe
+  alvo: inimigo
+  golpes: 2
+  flechas: 2
+  custo: 13
+  recarga: 8
+  valor: [1.0, 1.2]
+- id: mira
+  nome: Mira
+  classe: arqueiro
+  tipo: reforco
+  alvo: proprio
+  custo: 12
+  recarga: 2
+  duracao: 120
+  efeitos: { precisao: [0.06, 0.14] }

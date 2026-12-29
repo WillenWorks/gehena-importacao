@@ -1,0 +1,135 @@
+# Servidor completo. Não use direto: "operar.sh" cuida de senhas, cópias e da ordem das coisas.
+name: gehena
+
+x-seguro: &seguro
+  restart: unless-stopped
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  logging: { driver: json-file, options: { max-size: 10m, max-file: "5" } }
+
+services:
+  banco:
+    <<: *seguro
+    image: postgres:18
+    # Só o que a imagem usa para acertar o dono da pasta e deixar de ser administrador.
+    cap_add: [CHOWN, DAC_OVERRIDE, FOWNER, SETGID, SETUID]
+    command: [postgres, -c, shared_buffers=256MB, -c, max_connections=60, -c, log_min_duration_statement=500]
+    environment:
+      POSTGRES_PASSWORD: ${BANCO_SENHA:?}
+      POSTGRES_DB: gehena
+    volumes: ["dados:/var/lib/postgresql"]
+    tmpfs: [/tmp, /var/run/postgresql]
+    shm_size: 128m
+    networks: [dados]
+    healthcheck:
+      # Pela rede, e não pelo arquivo local: durante a criação do banco só o arquivo responde.
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "gehena"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+    stop_grace_period: 1m
+    mem_limit: 1g
+
+  # Tarefas de quem administra: migrar o banco e criar convites. Só existe enquanto trabalha.
+  tarefa:
+    <<: *seguro
+    image: gehena:${VERSAO:?}
+    profiles: [tarefa]
+    restart: "no"
+    environment:
+      GEHENA_DB: Host=banco;Username=postgres;Password=${BANCO_SENHA:?};Database=gehena;GSS Encryption Mode=Disable
+      GEHENA_API_SENHA: ${API_SENHA:?}
+      GEHENA_MUNDO_SENHA: ${MUNDO_SENHA:?}
+    networks: [dados]
+    mem_limit: 256m
+
+  api:
+    <<: *seguro
+    image: gehena:${VERSAO:?}
+    command: [api/Gehena.Api.dll, rodar]
+    environment:
+      GEHENA_DB: Host=banco;Username=gehena_api_login;Password=${API_SENHA:?};Database=gehena;Maximum Pool Size=15;GSS Encryption Mode=Disable
+      GEHENA_PROXY: 172.30.77.0/28,127.0.0.1/32
+      GEHENA_MUNDO: ${MUNDO_ENDERECO:?}
+      GEHENA_IMPRESSAO: /publico/mundo.sha256
+      GEHENA_CONVITE: ${CONVITE:-sim}
+    volumes: ["publico:/publico:ro"]
+    networks: [dados, borda]
+    healthcheck: &saude
+      test: ["CMD", "dotnet", "api/Gehena.Api.dll", "saude"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+      start_interval: 2s
+    # Conferir senha é pesado de propósito. O teto impede que uma enxurrada de logins trave o mundo.
+    cpus: 0.75
+    mem_limit: 384m
+
+  mundo:
+    <<: *seguro
+    image: gehena:${VERSAO:?}
+    command: [mundo/Gehena.World.dll, rodar]
+    environment:
+      GEHENA_DB: Host=banco;Username=gehena_world_login;Password=${MUNDO_SENHA:?};Database=gehena;Maximum Pool Size=15;GSS Encryption Mode=Disable
+      GEHENA_CERT_PASTA: /chave
+      GEHENA_IMPRESSAO: /publico/mundo.sha256
+    volumes: ["chave:/chave", "publico:/publico"]
+    # Só IPv4: por IPv6 o Docker esconderia o endereço de quem se conecta, e o limite por endereço falharia.
+    ports: ["0.0.0.0:7777:7777"]
+    networks: [dados, rua]
+    healthcheck:
+      <<: *saude
+      test: ["CMD", "dotnet", "mundo/Gehena.World.dll", "saude"]
+    # Tempo para salvar todos antes de sair.
+    stop_grace_period: 40s
+    # Na disputa por processador, o mundo tem preferência.
+    cpu_shares: 4096
+    mem_limit: 512m
+
+  # HTTPS da API, com certificado gratuito e automático.
+  caddy:
+    <<: *seguro
+    image: caddy:2
+    profiles: [caddy]
+    cap_add: [NET_BIND_SERVICE]
+    environment:
+      DOMINIO: ${DOMINIO:?}
+      CADDY_TLS: ${CADDY_TLS:-}
+    volumes: ["./Caddyfile:/etc/caddy/Caddyfile:ro", "caddy:/data", "caddy-config:/config"]
+    ports: ["0.0.0.0:80:80", "0.0.0.0:443:443"]
+    networks: [borda, rua]
+    mem_limit: 128m
+
+  # Uma cópia do banco por dia, em ./copias.
+  copia:
+    <<: *seguro
+    image: postgres:18
+    entrypoint: [sh, /copiar.sh]
+    environment:
+      PGHOST: banco
+      PGUSER: postgres
+      PGPASSWORD: ${BANCO_SENHA:?}
+      COPIAS_GUARDADAS: ${COPIAS_GUARDADAS:-14}
+    volumes: ["./copiar.sh:/copiar.sh:ro", "./copias:/copias"]
+    networks: [dados]
+    healthcheck:
+      test: ["CMD-SHELL", "test -n \"$$(find /copias -name 'gehena-*.dump' -mmin -1600)\""]
+      interval: 5m
+      start_period: 2m
+      start_interval: 5s
+    mem_limit: 256m
+
+networks:
+  # Sem saída para a internet: o banco não alcança nem é alcançado por fora.
+  dados: { internal: true }
+  borda: { internal: true, ipam: { config: [{ subnet: 172.30.77.0/28 }] } }
+  rua: { ipam: { config: [{ subnet: 172.30.78.0/28, gateway: 172.30.78.1 }] } }
+
+volumes:
+  dados:
+  chave:
+  publico:
+  caddy:
+  caddy-config:

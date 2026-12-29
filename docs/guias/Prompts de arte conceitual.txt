@@ -1,0 +1,263 @@
+﻿PROMPTS PARA DESENHOS CONCEITUAIS
+29 de dezembro de 2026 · quatro classes base e as dezesseis do guia do Will
+
+COMO USAR
+1. Gere a imagem-mestra e escolha uma. Ela vira a "imagem 2" de todos os pedidos.
+2. Para cada classe, anexe a imagem do corpo atual (imagem 1: arte/vroid/aventureiros/aparencia.png) e a imagem-mestra (imagem 2) e cole o texto da classe.
+3. Aprovada a ficha, faça na mesma conversa a folha de armas e a pose das habilidades, sempre anexando a ficha.
+4. Corrija uma coisa por vez, com o texto de correção.
+5. Só depois de aprovar o desenho num corpo, peça o segundo corpo.
+6. No fim de cada leva, faça o teste de silhueta.
+Troque o que estiver entre [COLCHETES].
+
+======================================================================
+1. Imagem-mestra (fazer primeiro)
+======================================================================
+Cena de jogo isométrico, câmera a 45 graus. Praça de uma cidade antiga de pedra clara, com escadarias e lâmpadas de óleo acesas, ao entardecer. Cinco personagens adultos lutam juntos contra criaturas de cinza: uma pessoa com escudo à frente, uma com espada longa, uma com cajado, uma com cetro e uma com arco. Chão menos saturado que os personagens. Imagem sem texto e sem interface. Proporção 16:9.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+======================================================================
+2. Espadachim
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Espadachim, homem de porte firme. Cor dominante vinho escuro #8E2434 com couro marrom; silhueta de ombros marcados e cintura justa. Roupa: gibão acolchoado cor de vinho até o meio da coxa, ombreira de couro só no ombro esquerdo, cinto largo com bainha vazia, calça grossa, botas de cano médio, faixas de linho nos antebraços. Objeto que identifica a classe: uma fivela de bronze em forma de lâmpada apagada.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+3. Mago
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Mago, mulher de postura calma. Cor dominante azul-lápis #2F4C7A com interior cor de sal; silhueta em triângulo, estreita em cima e aberta embaixo. Roupa: túnica azul em camadas até o tornozelo, aberta nas laterais para andar, mangas largas presas no pulso, faixa de pano escuro na cintura com rolos de pergaminho. Objeto que identifica a classe: uma pedra clara e fosca presa num cordão ao peito.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+4. Clérigo
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Clérigo, homem de expressão serena. Cor dominante pergaminho #CDB88A com cinza-sal; silhueta em coluna, reta e larga. Roupa: túnica reta de lã clara até a canela, sobreveste cinza sem mangas, estola lisa sem nenhum desenho, cinto de corda com frascos de óleo, sandálias fechadas. Objeto que identifica a classe: uma pequena lâmpada de óleo acesa no cinto, único ponto dourado.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+5. Arqueiro
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Arqueiro, mulher de postura leve. Cor dominante verde-musgo #53704D com couro claro; silhueta assimétrica, um ombro coberto e o outro livre. Roupa: colete de couro claro sobre camisa verde-musgo, manto curto preso só no ombro esquerdo, braçadeira no braço do arco, aljava atrás do quadril, calça justa e botas macias. Objeto que identifica a classe: uma pena escura presa na aljava.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+6. Cavaleiro
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Cavaleiro, mulher de porte altivo, cabelo preso. Vinho #8E2434 com aço escuro; silhueta que avança, com pontas voltadas para trás. Roupa: peitoral de aço escurecido sobre gibão vinho, saia de tiras de couro para montar, ombreiras lisas em camadas, grevas altas, esporas. Objeto que identifica a classe: uma fita vinho comprida amarrada no braço direito.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+7. Templário
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Templário, homem de postura firme e imóvel. Vinho apagado com ferro e dourado mínimo; silhueta quadrada, a mais larga de todas. Roupa: cota de malha até a coxa, sobreveste vinho sem emblema, manoplas grossas, gorjal alto, cinto pesado. Objeto que identifica a classe: uma lâmpada de ferro presa ao peito, com chama pequena, único ponto dourado.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+8. Mercenário
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Mercenário, homem de barba curta e olhar desconfiado. Cinza-pedra com couro preto e um toque de vinho; silhueta fina e desigual, com um lenço comprido. Roupa: jaqueta curta de couro gasto sem ombreiras, camisa cinza, calça justa com tiras nas coxas para guardar facas, luvas sem dedos, botas leves. Objeto que identifica a classe: um lenço vinho desbotado no pescoço, rasgado na ponta.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+9. Ferreiro
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Ferreiro, mulher de postura sólida, cabelo preso num lenço. Cinza de ferro com couro queimado e vinho; silhueta pesada nas mãos e nos ombros. Roupa: avental de couro grosso com marcas de queimado sobre camisa vinho de mangas dobradas, luvas longas, cinto de ferramentas, botas com biqueira. Objeto que identifica a classe: três gravetos de metal em brasa presos num estojo ao cinto.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+10. Bruxo
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Bruxo, homem de cabelo comprido solto. Azul quase preto com brasa alaranjada apagada; silhueta alta e pontuda. Roupa: túnica longa azul-noite de barra chamuscada, gola alta e rígida, mangas compridas abertas, cinto com pequenos sacos de sal e cinza. Objeto que identifica a classe: um anel de metal escuro que flutua atrás dos ombros.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+11. Shaman
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Shaman, mulher de cabelo longo e solto. Azul acinzentado com ocre; silhueta larga nos ombros, com penas e tiras soltas. Roupa: manto curto de penas escuras sobre túnica de linho azul-cinza, faixas de couro com nós na cintura, saia reta aberta dos lados com calça por baixo, botas macias. Objeto que identifica a classe: quatro plaquinhas de osso liso penduradas no cinto, cada uma tingida de uma cor.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+12. Feiticeiro
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Feiticeiro, homem de cabelo curto e penteado. Azul-lápis com prata fosca; silhueta justa e precisa, de linhas retas. Roupa: casaco azul ajustado até o joelho sobre colete escuro, luva comprida só na mão que conjura, calça reta, botas altas. Objeto que identifica a classe: quatro pedras pequenas, vermelha, azul, marrom e cinza-clara, presas no dorso da luva.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+13. Necromante
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Necromante, mulher de pele pálida e cabelo preto curto. Preto-azulado com verde de vela apagado; silhueta caída, como pano molhado. Roupa: capa pesada de barra esfarrapada, túnica escura fechada até a garganta, mangas longas, corrente fina em volta da cintura, botas gastas. Objeto que identifica a classe: uma vela curta de chama esverdeada presa no ombro esquerdo, a única luz do desenho.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+14. Sacerdote
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Sacerdote, mulher de rosto acolhedor. Pergaminho com azeite claro e sal; silhueta em coluna com mangas largas. Roupa: túnica clara em duas camadas com barra cor de azeite, manto curto fechado no peito, faixa larga na cintura, cabelo coberto por um véu leve preso atrás. Objeto que identifica a classe: um frasco de óleo dourado pendurado no pescoço.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+15. Druida
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Druida, mulher de pele escura e cabelo cacheado. Pergaminho com verde de raiz e terra; silhueta irregular, com galhos e fibras. Roupa: sobreveste clara de lã sobre túnica de fibras trançadas, xale de raízes finas nos ombros, saia em camadas de tecido e casca com calça por baixo, sandálias de corda. Objeto que identifica a classe: uma semente clara presa por um cordão na palma da mão esquerda.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+16. Monge
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Monge, mulher de cabelo muito curto. Cor de sal com açafrão apagado; silhueta leve, braços descobertos. Roupa: faixas de linho cruzadas no peito sobre camisa sem mangas, calça larga amarrada na canela, pés com faixas, corda grossa na cintura. Objeto que identifica a classe: um par de soqueiras de ferro fosco pendurado no cinto.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+17. Oráculo
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Oráculo, homem de cabelo comprido preso num nó baixo. Cinza-sal com roxo muito escuro; silhueta alta, com capuz pontudo. Roupa: manto cinza-sal de capuz alto sobre túnica roxo-escura até a canela, faixa larga lisa na cintura, mangas que cobrem as mãos até os dedos. Objeto que identifica a classe: um disco de metal polido, sem nenhum desenho, pendurado na altura do peito.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+18. Caçador
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Caçador, homem de olhar atento. Verde-musgo com pele e couro escuro; silhueta larga nos ombros por causa da pele. Roupa: colete de couro escuro, gola de pele curta, calça reforçada nos joelhos, cinto com laços, estacas e uma faca na bainha, aljava nas costas. Objeto que identifica a classe: três frascos de vidro fosco no cinto, cada um com um brilho fraco de cor diferente.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+19. Atirador
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Atirador, mulher de cabelo preso num rabo alto. Verde-musgo claro com couro cor de mel; silhueta longa e reta. Roupa: colete justo e comprido de gola alta, ombro do arco livre, manga reforçada no outro braço, cinto estreito com duas aljavas pequenas, calça justa, botas altas. Objeto que identifica a classe: um anel de osso no polegar, preso ao pulso por um cordão, para puxar a corda.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+20. Domador
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Domador, homem de ombros largos e sorriso discreto. Verde-oliva com ferrugem; silhueta pesada embaixo, com avental de couro. Roupa: camisa grossa de mangas dobradas, avental curto de couro arranhado por garras, luva comprida e grossa só no braço esquerdo, bolsa de ração no quadril, botas de cano alto. Objeto que identifica a classe: uma coleira de couro vazia pendurada no cinto.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+21. Armadilheiro
+======================================================================
+Use a imagem 1 como referência de corpo, rosto e proporção e a imagem 2 como referência de estilo e cor.
+
+ESTILO (igual em todos os pedidos): personagem 3D de anime com pintura lisa e fosca, sombra em dois tons com borda nítida, contorno fino marrom-vinho, cores queimadas. Adulto jovem, cabeça um pouco maior que o normal (corpo de cinco cabeças de altura), ombros mais largos que a cintura. Clima solene e sombrio de iluminura medieval, mundo antigo do deserto e das montanhas. Paleta geral: tinta preta #1E1A1C, pergaminho #CDB88A, vinho #8E2434, azul #2F4C7A, sal #B9C6CC; ouro velho #D9A441 só no detalhe mais importante. Tecidos e couros gastos, com costura visível. Desenho próprio, roupa prática que cobre o corpo e permite lutar.
+
+PERSONAGEM: Armadilheiro, mulher de postura alerta. Verde acinzentado com terra; silhueta baixa e fina, com capuz. Roupa: capuz curto que só cobre a cabeça, casaco leve cor de poeira com muitos bolsos, joelheiras de couro, botas de sola macia, corda enrolada na diagonal do peito. Objeto que identifica a classe: um carretel de arame preso no quadril.
+
+FORMATO: ficha do mesmo personagem em três vistas alinhadas, frente, perfil e costas, na mesma altura. Braços abertos em A, mãos vazias, pernas separadas, roupa junto ao corpo. Fundo cinza liso, luz uniforme, chão sem sombra, imagem sem nenhum texto. Proporção 16:9.
+
+======================================================================
+22. Folha de armas (anexe a ficha pronta da classe)
+======================================================================
+Use a imagem anexada como referência de estilo, material e cor. Folha de equipamento com as armas de um [CLASSE]: [LISTE AS ARMAS]. Cada arma aparece sozinha em duas vistas, frente e perfil, na mesma escala, com uma silhueta humana cinza ao lado para mostrar o tamanho. Forma simples, reconhecível de longe, metal gasto e fosco. Fundo cinza liso, luz uniforme, imagem sem texto. Proporção 3:2.
+
+======================================================================
+23. Pose de habilidade (anexe a ficha pronta da classe)
+======================================================================
+Use a imagem anexada: é o mesmo personagem, com o mesmo rosto, cabelo, roupa e cores. Mostre três momentos da habilidade [NOME], da esquerda para a direita: preparação, contato e volta. Câmera a 45 graus, de cima, como num jogo isométrico. Movimento: [DESCREVA O GESTO, POR EXEMPLO: gira o corpo inteiro com a espada na altura da cintura]. Efeito de luz simples, na cor [COR], que não esconde o corpo. Fundo cinza liso, imagem sem texto. Proporção 16:9.
+
+======================================================================
+24. Teste de silhueta (anexe todas as fichas prontas)
+======================================================================
+Coloque lado a lado os personagens das imagens anexadas, todos de frente, na mesma escala, como silhuetas pretas chapadas sobre fundo branco. Embaixo de cada silhueta, repita o mesmo personagem em cores, com a altura de um polegar. Imagem sem texto. Proporção 21:9.
+
+======================================================================
+25. Correção (sempre uma por vez)
+======================================================================
+Mude só [O QUE MUDAR] na imagem anexada. Mantenha exatamente iguais o rosto, o cabelo, a pose, as três vistas, a luz, o fundo e todas as outras peças de roupa.
+
+======================================================================
+26. Segundo corpo (depois de aprovar o primeiro)
+======================================================================
+Use a imagem 1 como o traje e a imagem 2 como o corpo. Vista a pessoa da imagem 2 com exatamente o mesmo traje da imagem 1: mesmas peças, cores, costuras e objeto de identificação, ajustados ao corpo dela sem mudar o desenho. Mesmas três vistas, mesmo fundo e mesma luz.

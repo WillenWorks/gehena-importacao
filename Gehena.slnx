@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/shared/">
+    <Project Path="shared/Gehena.Rules/Gehena.Rules.csproj" />
+    <Project Path="shared/Gehena.Protocol/Gehena.Protocol.csproj" />
+  </Folder>
+  <Folder Name="/server/">
+    <Project Path="server/Gehena.Content/Gehena.Content.csproj" />
+    <Project Path="server/Gehena.Hosting/Gehena.Hosting.csproj" />
+    <Project Path="server/Gehena.Api/Gehena.Api.csproj" />
+    <Project Path="server/Gehena.Persistence/Gehena.Persistence.csproj" />
+    <Project Path="server/Gehena.World/Gehena.World.csproj" />
+    <Project Path="server/tests/Gehena.Tests/Gehena.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/Gehena.Bots/Gehena.Bots.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,273 @@
+"""Constroi o corpo base do Gehena no Blender. Medidas: 1000 = altura total, tiradas da folha aprovada.
+Uso: blender --background --python corpo.py -- <Knight.glb do KayKit> <pasta de saida>"""
+import bpy, bmesh, math, os, sys
+from mathutils import Vector, Matrix
+HERE = os.path.dirname(os.path.abspath(__file__))
+GLB, OUT = sys.argv[sys.argv.index("--") + 1:][:2]
+K = 1.75 / 1000                      # altura no jogo: 1,75 m
+os.makedirs(OUT, exist_ok=True)
+
+# ------------------------------------------------------------ ferramentas
+def spline(keys, n):
+    """Passa por todas as medidas, com curva suave entre elas."""
+    out = []
+    for i in range(n):
+        f = i / (n - 1) * (len(keys) - 1); k = min(int(f), len(keys) - 2); t = f - k
+        p = [keys[max(k - 1, 0)], keys[k], keys[k + 1], keys[min(k + 2, len(keys) - 1)]]
+        out.append([0.5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t * t + (3 * b - a - 3 * c + d) * t ** 3) for a, b, c, d in zip(*p)])
+    return out
+def sup(v, n): return math.copysign(abs(v) ** (2 / n), v)
+
+class Part:
+    """Malha feita de aneis. Cada anel: centro, eixos A e B, expoente (2 = redondo, 4 = quase quadrado) e pesos dos ossos."""
+    def __init__(self, name, uv, mat="Corpo"):
+        self.name, self.uv, self.mat = name, uv, mat
+        self.v, self.f, self.w, self.c = [], [], [], []      # c = centro do anel de cada ponto
+    def loft(self, rings, seg, cap=(True, True), uv=None, vspan=(0, 1), flip=False):
+        ux, uy, uw, uh = uv or self.uv
+        base = len(self.v); n = len(rings)
+        for c, a, b, e, w in rings:
+            for i in range(seg):
+                t = 2 * math.pi * i / seg
+                self.v.append(Vector(c) + Vector(a) * sup(math.sin(t), e) - Vector(b) * sup(math.cos(t), e)); self.w.append(w); self.c.append(Vector(c))
+        def at(r, i): return base + r * seg + i % seg
+        def tex(r, i):
+            s = vspan[0] + (vspan[1] - vspan[0]) * r / (n - 1)
+            return ((ux + 0.4 + (uw - 0.8) * i / seg) / 256, 1 - (uy + 0.4 + (uh - 0.8) * s) / 256)
+        for r in range(n - 1):
+            for i in range(seg):
+                self.f.append(([at(r, i), at(r, i + 1), at(r + 1, i + 1), at(r + 1, i)], [tex(r, i), tex(r, i + 1), tex(r + 1, i + 1), tex(r + 1, i)]))
+        for end, r in ((0, 0), (1, n - 1)):
+            if not cap[end]: continue
+            c, _, _, _, w = rings[r]; self.v.append(Vector(c)); self.w.append(w); self.c.append(Vector(c)); m = len(self.v) - 1
+            for i in range(seg):
+                q = [at(r, i), at(r, i + 1), m]; t = [tex(r, i), tex(r, i + 1), tex(r, i + 0.5)]
+                self.f.append((q, t))
+    def group_is(self, name): return getattr(self, "group", None) == name
+    def mirrored(self):
+        p = Part(self.name.replace(".l", ".r"), self.uv, self.mat)
+        p.v = [Vector((-a.x, a.y, a.z)) for a in self.v]; p.c = [Vector((-a.x, a.y, a.z)) for a in self.c]; p.f = [(q[::-1], t[::-1]) for q, t in self.f]
+        p.w = [{k.replace(".l", ".r"): x for k, x in w.items()} for w in self.w]
+        return p
+
+def mix(a, b, t):
+    t = min(max(t, 0), 1); return {a: 1 - t, b: t} if 0 < t < 1 else {a if t <= 0 else b: 1.0}
+# A frente do corpo e -Y. "front" e "back" vem do perfil da folha.
+def flat(z, x, rx, back, front, e, w): return ((x, -(front + back) / 2, z), (rx, 0, 0), (0, -(front - back) / 2, 0), e, w)
+def table(keys, n, weight, x=None):
+    return [flat(z, cx, rx, b, f, e, weight(z)) for z, cx, rx, b, f, e in spline(keys, n)]
+
+SEG = 16
+# ------------------------------------------------------------ cabeca
+H = {"head": 1.0}
+exec(compile(open(os.path.join(HERE, "rosto.py"), encoding="utf8").read(), "rosto.py", "exec"))
+
+def side_of(y, z): rx, cy, f, b, ef, eb = M.level(z); d, e = (f + cy, ef) if y < cy else (b - cy, eb); return rx * max(1 - abs((y - cy) / d) ** e, 0) ** (1 / e)
+def bump(v, at, wide): return math.exp(-((v - at) / wide) ** 2)
+BODIES = ()
+exec(compile(open(os.path.join(HERE, "partes.py"), encoding="utf8").read(), "partes.py", "exec"))
+
+# ------------------------------------------------------------ cena, esqueleto e animacoes
+bpy.ops.wm.read_factory_settings(use_empty=True); bpy.context.scene.render.fps = 60      # movimento gravado a 60 por segundo: um golpe dura 4 quadros, nao 1,5
+bpy.ops.import_scene.gltf(filepath=GLB)
+old = next(o for o in bpy.data.objects if o.type == "ARMATURE")
+EXTRA = {}
+for k in [k for k in U if k.endswith(".l")]: U[k[:-2] + ".r"] = (-U[k][0], *U[k][1:])
+bpy.context.view_layer.objects.active = old; bpy.ops.object.mode_set(mode="EDIT")
+rest = {b.name: (b.matrix.to_3x3().copy(), b.parent.name if b.parent else None, b.length) for b in old.data.edit_bones}
+old_hip = old.data.edit_bones["upperleg.l"].head.z
+bpy.ops.object.mode_set(mode="OBJECT")
+rig = bpy.data.objects.new("Esqueleto", bpy.data.armatures.new("Esqueleto")); bpy.context.scene.collection.objects.link(rig)
+bpy.context.view_layer.objects.active = rig; bpy.ops.object.mode_set(mode="EDIT")
+for name in rest:
+    if name not in U: continue
+    m, parent, length = rest[name]; b = rig.data.edit_bones.new(name)
+    b.head = (0, 0, 0); b.tail = (0, 0.1, 0)
+    b.matrix = Matrix.Translation(Vector(U[name]) * K) @ m.to_4x4(); b.length = 0.08
+    if parent: b.parent = rig.data.edit_bones[parent]
+for side in "lr":                                   # antebraco que gira aos poucos e tres ossos por dedo, que o KayKit nao tem
+    for name, parent in MORE:
+        b = rig.data.edit_bones.new(name + side); b.head = Vector(U[name + side]) * K; b.tail = b.head + Vector((0.03 if side == "l" else -0.03, 0, 0)); b.parent = rig.data.edit_bones[parent + side if parent.endswith(".") else parent]
+        if name == "clavicula.": rig.data.edit_bones["upperarm." + side].parent = b      # o braco pende da clavicula
+    for name, (like, parent) in HELP.items():
+        a = rig.data.edit_bones[like + side]; b = rig.data.edit_bones.new(name + side); b.head, b.tail, b.roll = a.head, a.tail, a.roll; b.parent = rig.data.edit_bones[parent + side if parent.endswith(".") else parent]
+for name, (like, parent) in HELPC.items(): a = rig.data.edit_bones[like]; b = rig.data.edit_bones.new(name); b.head, b.tail, b.roll = a.head, a.tail, a.roll; b.parent = rig.data.edit_bones[parent]
+for name, (parent, at) in EXTRA.items():
+    b = rig.data.edit_bones.new(name); b.head = Vector(at) * K; b.tail = b.head + Vector((0, 0, -0.06)); b.parent = rig.data.edit_bones[parent]
+bpy.ops.object.mode_set(mode="OBJECT")
+
+NAMES = {}      # o resto e nosso: movimentos.py
+scale = U["upperleg.l"][2] * K / old_hip
+def curves(action):
+    for layer in action.layers:
+        for strip in layer.strips:
+            for bag in strip.channelbags: yield bag
+for a in list(bpy.data.actions):
+    key = next((k for k in NAMES if a.name == k or a.name.startswith(k + "_Rig") or a.name == k + ".001"), None)
+    if key is None: bpy.data.actions.remove(a); continue
+    a.name = NAMES[key]; a.use_fake_user = True
+    for bag in curves(a):
+        for c in list(bag.fcurves):
+            bone = c.data_path.split('"')[1] if '"' in c.data_path else ""
+            if bone not in U or c.data_path.endswith("scale") or (c.data_path.endswith("location") and bone != "hips"): bag.fcurves.remove(c); continue
+            if c.data_path.endswith("location"):
+                for k in c.keyframe_points: k.co.y *= scale; k.handle_left.y *= scale; k.handle_right.y *= scale
+for o in [o for o in bpy.data.objects if o != rig]: bpy.data.objects.remove(o, do_unlink=True)
+for b in rig.pose.bones: b.rotation_mode = "QUATERNION"
+for side in ("l", "r", ""):
+    for name, (like, _) in (HELP if side else HELPC).items(): c = rig.pose.bones[name + side].constraints.new("COPY_ROTATION"); c.name = "metade"; c.target = rig; c.subtarget = like + side; c.owner_space = c.target_space = "LOCAL"; c.influence = .5
+
+# ------------------------------------------------------------ materiais
+def toon(name, limit, line=False, soft_edge=.10):
+    """O mesmo desenho do jogo (Pessoa.shader): tres tons de tinta com beirada de pincel, e a linha na cor escura do lugar."""
+    img = bpy.data.images.get(name.lower() + "_" + MM.WHICH + ".png") or bpy.data.images.load(os.path.join(HERE, name.lower() + "_" + MM.WHICH + ".png")); brush = bpy.data.images.get("pincel.png") or bpy.data.images.load(os.path.join(HERE, "pincel.png")); brush.colorspace_settings.name = "Non-Color"
+    for i in (img, brush):
+        if not i.packed_file: i.pack()
+    m = bpy.data.materials.new(name + (" linha" if line else "")); m.use_nodes = True; m.use_backface_culling = True; nt = m.node_tree; nt.nodes.clear(); N, L = nt.nodes, nt.links
+    def node(kind, **k):
+        n = N.new("ShaderNode" + kind)
+        for a, b in k.items(): setattr(n, a, b)
+        return n
+    def put(sock, v): L.new(v, sock) if hasattr(v, "node") else setattr(sock, "default_value", v)
+    def calc(op, a, b=0.0, c=0.0): n = node("Math", operation=op); [put(s, v) for s, v in zip(n.inputs, (a, b, c))]; return n.outputs[0]
+    def step(a, b, v): n = node("MapRange", interpolation_type="SMOOTHSTEP"); put(n.inputs[0], v); n.inputs[1].default_value, n.inputs[2].default_value = a, b; return n.outputs[0]
+    def blend(a, b, t, mode="MIX"): n = node("Mix", data_type="RGBA", blend_type=mode); put(n.inputs[0], t); put(n.inputs[6], a); put(n.inputs[7], b); return n.outputs[2]
+    t = node("TexImage"); t.image = img; paint = t.outputs[0]; out = node("OutputMaterial"); e = node("Emission"); L.new(e.outputs[0], out.inputs[0])
+    if line: L.new(blend(blend(paint, (.20, .15, .14, 1), 1.0, "MULTIPLY"), (.030, .013, .011, 1), .5), e.inputs[0]); return m
+    c = node("Attribute", attribute_name="Contorno"); rgb = node("SeparateColor"); L.new(c.outputs[0], rgb.inputs[0]); ao, warm, tone = rgb.outputs[1], rgb.outputs[2], calc("MULTIPLY", c.outputs[3], 1.25)
+    at = node("Attribute", attribute_name="Repouso"); p = node("SeparateXYZ"); L.new(at.outputs[1], p.inputs[0]); uv = node("CombineXYZ"); deep = calc("MULTIPLY", p.outputs[1], -1.0)
+    L.new(calc("MULTIPLY", calc("MULTIPLY_ADD", deep, .5, p.outputs[0]), 2.6), uv.inputs[0]); L.new(calc("MULTIPLY", calc("MULTIPLY_ADD", deep, .3, p.outputs[2]), 2.6), uv.inputs[1])
+    b = node("TexImage"); b.image = brush; L.new(uv.outputs[0], b.inputs[0]); br = node("SeparateColor"); L.new(b.outputs[0], br.inputs[0])
+    sun = node("CombineXYZ", name="Sol"); g = node("NewGeometry"); d = node("VectorMath", operation="DOT_PRODUCT"); L.new(g.outputs["Normal"], d.inputs[0]); L.new(sun.outputs[0], d.inputs[1])
+    side = calc("SUBTRACT", calc("MULTIPLY_ADD", calc("SUBTRACT", br.outputs[0], .5), soft_edge, d.outputs["Value"]), calc("MULTIPLY", calc("SUBTRACT", 1.0, ao), .75))
+    lit, half = step(limit + .16, limit + .30, side), step(limit - .10, limit - .02, side)
+    paint = blend(paint, blend(paint, (.98, .70, .62, 1), 1.0, "MULTIPLY"), warm)
+    shade = blend(blend((.47, .345, .33, 1), (.80, .655, .575, 1), half), (1, 1, 1, 1), lit); pen = calc("MULTIPLY", calc("SUBTRACT", .5, br.outputs[1]), calc("SUBTRACT", 1.0, lit))
+    v = calc("MULTIPLY", calc("MULTIPLY_ADD", calc("SUBTRACT", br.outputs[2], .5), .16, tone), calc("SUBTRACT", 1.0, calc("MULTIPLY", pen, .22))); v = calc("MULTIPLY", v, calc("MULTIPLY_ADD", ao, .35, .65)); gray = node("CombineColor"); [L.new(calc("MULTIPLY", v, 1.0), gray.inputs[i]) for i in range(3)]
+    L.new(blend(blend(paint, shade, 1.0, "MULTIPLY"), gray.outputs[0], 1.0, "MULTIPLY"), e.inputs[0]); return m
+MAT = {"Corpo": toon("Corpo", 0.0), "Rosto": toon("Rosto", -0.16, soft_edge=.07)}; INK = {k: toon(k, 0, True) for k in MAT}
+
+def bake_hollows(img, spots):
+    """Escurece o fundo das dobras e clareia as quinas na pintura, como quem passa tinta mais queimada no vinco."""
+    w, h = img.size; S_ = np.array(spots); px = np.clip((S_[:, 0] / 256 * w).astype(int), 0, w - 1); py = np.clip(((1 - S_[:, 1] / 256) * h).astype(int), 0, h - 1); a, b = np.zeros((h, w)), np.zeros((h, w)); np.add.at(a, (py, px), S_[:, 2]); np.add.at(b, (py, px), 1.0)
+    def blur(m, r):
+        for _ in range(3):
+            for ax in (0, 1): c = np.cumsum(np.pad(m, [(r + 1, r) if k == ax else (0, 0) for k in (0, 1)]), axis=ax); m = (np.take(c, range(2 * r + 1, c.shape[ax]), ax) - np.take(c, range(0, c.shape[ax] - 2 * r - 1), ax)) / (2 * r + 1)
+        return m
+    k = blur(a, 4) / np.maximum(blur(b, 4), 1e-3); deep = np.clip(k / 1.5, 0, 1)[..., None] ** 1.2; edge = np.clip(-k / 2.2, 0, 1)[..., None]
+    p = np.empty(w * h * 4, dtype=np.float32); img.pixels.foreach_get(p); p = p.reshape(h, w, 4); p[..., :3] = np.clip(p[..., :3] * (1 - deep * np.array([.30, .44, .48])) * (1 + edge * .05), 0, 1); img.pixels.foreach_set(p.ravel()); img.update(); img.pack()
+    img.filepath_raw = os.path.join(OUT, "corpo_pronto.png"); img.file_format = "PNG"; img.save()
+bake_hollows(bpy.data.images["corpo_" + MM.WHICH + ".png"], CAV)
+def build(name, group):
+    bm = bmesh.new(); uv = bm.loops.layers.uv.new("UV"); weights = []
+    for p in group:
+        vs = [bm.verts.new(place(p, v, None) * K) for v in p.v]; weights += p.w
+        for q, t in p.f:
+            f = bm.faces.new([vs[i] for i in q]); f.smooth = True
+            for l, c in zip(f.loops, t): l[uv].uv = c
+    # Cada peca e fechada em si: normais para fora por peca.
+    if not hasattr(group[0], "n"): bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    if group[0].group_is("Rosto"):                                # pecas abertas: sempre viradas para fora da cabeca
+        mid = place(group[0], Vector((0, 0, 850)), None) * K
+        for f in bm.faces:
+            f.normal_update()
+            if f.normal.dot(f.calc_center_median() - mid) < 0: f.normal_flip()
+    me = bpy.data.meshes.new(name); bm.to_mesh(me); bm.free()
+    ob = bpy.data.objects.new(name, me); bpy.context.scene.collection.objects.link(ob)
+    me.materials.append(MAT[group[0].mat]); me.materials.append(INK[group[0].mat])
+    for i, w in enumerate(weights):
+        for bone, x in w.items(): (ob.vertex_groups.get(bone) or ob.vertex_groups.new(name=bone)).add([i], x, "REPLACE")
+    if hasattr(group[0], "n"): me.normals_split_custom_set_from_vertices([n for p in group for n in p.n])
+    ob.shape_key_add(name="normal")
+    for kind in BODIES:
+        key = ob.shape_key_add(name=kind); key.value = 0; i = 0
+        for p in group:
+            for v, c in zip(p.v, p.c): key.data[i].co = place(p, v, c, kind) * K; i += 1
+    if group[0].group_is("Rosto"):
+        for mood in MOODS:
+            key = ob.shape_key_add(name=mood); key.value = 0; i = 0
+            for p in group:
+                for v in p.morph[mood]: key.data[i].co = place(p, v, None) * K; i += 1
+        # Luz de anime: a sombra segue o volume simples da cabeca, com so um pouco do relevo
+        real = [v.normal.copy() for v in me.vertices]; mid = place(group[0], Vector((0, 6, 858)), None) * K; soft = []
+        for v, n in zip(me.vertices, real):
+            d = v.co - mid; r = Vector((d.x / 1.0, d.y / 1.32, d.z / 1.9)).normalized(); soft.append((r * .8 + n * .2).normalized() if v.index < len(group[0].v) and group[0].ink[min(v.index, len(group[0].ink) - 1)] == 1 else r)
+        me.normals_split_custom_set_from_vertices(soft)
+    if group[0].group_is("Cabelo"):                               # as mechas recebem luz como uma massa so, com um pouco de cada uma
+        mid = place(group[0], Vector((0, 8, 880)), None) * K; me.normals_split_custom_set_from_vertices([(v.normal * .32 + (v.co - mid).normalized() * .68).normalized() for v in me.vertices])
+    ob.parent = rig; mod = ob.modifiers.new("Esqueleto", "ARMATURE"); mod.object = rig
+    s = ob.modifiers.new("Contorno", "SOLIDIFY"); s.thickness = 2.7 * K; s.offset = 1; s.use_flip_normals = True; s.use_rim = False; s.material_offset = 1
+    ink_of = [w for p in group for w in ((p.ink + [1.0] * (len(p.v) - len(p.ink)) if p.piece == "pele" else [0.0] * len(p.v)) if hasattr(p, "piece") else getattr(p, "thin", None) or [1.0] * len(p.v))]
+    if min(ink_of) < 1:                                          # grossura do contorno por ponto: nada nas pecas do rosto e na beirada dos olhos e da boca
+        vg = ob.vertex_groups.new(name="contorno"); s.vertex_group = "contorno"
+        for i, w in enumerate(ink_of): vg.add([i], w, "REPLACE")
+    paint = me.color_attributes.new("Contorno", "BYTE_COLOR", "POINT")
+    warm = [warm_of(p, v) for p in group for v in p.v]; tone = [t for p in group for t in (getattr(p, "tone", None) or [(1.0, 0)] * len(p.v))]
+    for i, w in enumerate(ink_of): paint.data[i].color = (w, 1, warm[i], tone[i][0] / 1.25)
+    rest = me.attributes.new("Repouso", "FLOAT_VECTOR", "POINT"); flat_ = [x for v in me.vertices for x in v.co]; rest.data.foreach_set("vector", flat_)
+    ob["pele"] = len(group[0].v) if group[0].group_is("Rosto") else len(me.vertices)
+    return ob
+def warm_of(p, v):
+    """Onde o sangue aparece na pele: orelha, cotovelo, dedos, joelho."""
+    n = p.name.split(".")[0]; x = abs(v.x)
+    if n == "Orelha": return .75
+    if n != "Pele": return 0.0
+    if v.z < mz(D["crotch"]): return .5 * bump(v.z, J["lowerleg"].z + 6, 24) * (1 if v.y < J["lowerleg"].y else .3) + .45 * bump(v.z, 14, 16) * soft((my(D["toe_from"]) + 16 - v.y) / 20)
+    if x > WX - 8: h = W0 + (x - WX) / HK; return .10 + .42 * bump(h, 431, 11) + .22 * bump(h, 459, 8) + .5 * bump(h, 486, 14)
+    return .45 * bump(x - SX, LU, 22)
+GROUP = {"Cabeca": "Rosto", "Orelha": "Pele", "Pele": "Pele"}
+def group_of(p): return getattr(p, "group", None) or GROUP.get(p.name.split(".")[0], "Roupa")
+obs = [build(g, [p for p in parts if group_of(p) == g]) for g in dict.fromkeys(map(group_of, parts))]
+# Sombra de contato: quanto cada ponto esta cercado (debaixo do queixo, axila, dobra, entre mechas). O cabelo nao suja o rosto, porque e trocavel.
+from mathutils.bvhtree import BVHTree
+DRESSED = ("Rosto", "Pele", "Roupa")
+def tree(names):
+    vs, fs = [], []
+    for n in names:
+        o = bpy.data.objects[n]; base = len(vs); vs += [v.co.copy() for v in o.data.vertices]; fs += [[base + i for i in p.vertices] for p in o.data.polygons if max(p.vertices) < o["pele"]]
+    return BVHTree.FromPolygons(vs, fs)
+TREES = tree(DRESSED)
+RAYS = [Vector((math.sqrt(1 - z * z) * math.cos(i * 2.39996), math.sqrt(1 - z * z) * math.sin(i * 2.39996), z)) for i in range(40) for z in [1 - (i + .5) / 40]]
+for o in obs:
+    bvh = TREES; far = .09; col = o.data.color_attributes["Contorno"]
+    for i, v in enumerate(o.data.vertices):
+        if i >= o["pele"]: continue
+        q = Vector((0, 0, 1)).rotation_difference(v.normal); hit = 0.0; from_ = v.co + v.normal * .004
+        for r in RAYS:
+            d = bvh.ray_cast(from_, q @ r, far)[3]
+            if d is not None: hit += r.z * (1 - d / far)
+        if o.name != "Roupa" and v.co.y > 0: z_ = v.co.z / K; hit *= 1 - soft((z_ - 796) / 14) * soft((872 - z_) / 14) * soft(v.co.y / K / 24)      # cabeca e nuca sao a mesma pele
+        c = col.data[i].color; c[1] = max(1 - hit / 20 * (1.5 if o.name == "Pele" else .55 if o.name == "Roupa" else 1.5 if v.normal.y > -.2 and v.normal.z < .2 else .35), 0); col.data[i].color = c
+tri = sum(len(p.vertices) - 2 for o in obs for p in o.data.polygons)
+print("TRIANGULOS", tri, {o.name: sum(len(p.vertices) - 2 for p in o.data.polygons) for o in obs}, "OSSOS", len(rig.data.bones), "ACOES", sorted(a.name for a in bpy.data.actions))
+from mathutils import Quaternion
+# ------------------------------------------------------------ dedos em cada animacao, e a pose parada nossa
+def world(bone, *turns):
+    """Giro de um osso dito nos eixos do corpo: X para o lado esquerdo dele, Y para tras, Z para cima."""
+    m = rig.data.bones[bone].matrix_local.to_3x3().to_quaternion(); e = Quaternion()
+    for axis, deg in turns: e = Quaternion({"X": (1, 0, 0), "Y": (0, 1, 0), "Z": (0, 0, 1)}[axis], math.radians(deg)) @ e
+    return m.inverted() @ e @ m
+def key(bone, frame, q=None, up=None):
+    b = rig.pose.bones[bone]
+    if q is not None: b.rotation_quaternion = q; b.keyframe_insert("rotation_quaternion", frame=frame)
+    if up is not None: b.location = (0, up * K, 0); b.keyframe_insert("location", frame=frame)
+rig.animation_data_create()
+def use(action):
+    rig.animation_data.action = action
+    if action.slots: rig.animation_data.action_slot = action.slots[0]
+exec(compile(open(os.path.join(HERE, "movimentos.py"), encoding="utf8").read(), "movimentos.py", "exec"))
+exec(compile(open(os.path.join(HERE, "golpes.py"), encoding="utf8").read(), "golpes.py", "exec"))
+exec(compile(open(os.path.join(HERE, "movimentos_aprendiz.py"), encoding="utf8").read(), "movimentos_aprendiz.py", "exec"))
+exec(compile(open(os.path.join(HERE, "movimentos_espadachim.py"), encoding="utf8").read(), "movimentos_espadachim.py", "exec"))
+exec(compile(open(os.path.join(HERE, "movimentos_armas.py"), encoding="utf8").read(), "movimentos_armas.py", "exec"))
+exec(compile(open(os.path.join(HERE, "movimentos_descanso.py"), encoding="utf8").read(), "movimentos_descanso.py", "exec"))
+exec(compile(open(os.path.join(HERE, "movimentos_mago.py"), encoding="utf8").read(), "movimentos_mago.py", "exec"))
+exec(compile(open(os.path.join(HERE, "movimentos_varinha.py"), encoding="utf8").read(), "movimentos_varinha.py", "exec"))
+exec(compile(open(os.path.join(HERE, "movimentos_adaga.py"), encoding="utf8").read(), "movimentos_adaga.py", "exec"))
+exec(compile(open(os.path.join(HERE, "movimentos_clerigo.py"), encoding="utf8").read(), "movimentos_clerigo.py", "exec"))
+exec(compile(open(os.path.join(HERE, "movimentos_arqueiro.py"), encoding="utf8").read(), "movimentos_arqueiro.py", "exec"))
+exec(compile(open(os.path.join(HERE, "maos.py"), encoding="utf8").read(), "maos.py", "exec"))
+exec(compile(open(os.path.join(HERE, "roupa_junto.py"), encoding="utf8").read(), "roupa_junto.py", "exec"))
+rig.animation_data.action = None
+for b in rig.pose.bones: b.rotation_quaternion = Quaternion(); b.location = (0, 0, 0)
+bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, f"molde_{MM.WHICH}.blend"))

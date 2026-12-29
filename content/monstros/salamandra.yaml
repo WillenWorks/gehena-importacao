@@ -1,0 +1,8 @@
+id: salamandra
+nome: Salamandra
+nivel: 12
+familia: fera
+comportamento: agressivo
+corpo: 0.5
+elemento: fogo
+fonte: invenção nossa, provisória, para testar elementos

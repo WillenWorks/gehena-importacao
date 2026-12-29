@@ -1,0 +1,75 @@
+# Números das classes. As fórmulas estão em shared/Gehena.Rules/Combat.cs.
+# Depois de mudar aqui, rode o simulador (tools/balanceamento/classes.py) e os testes.
+# nivel_maximo é do personagem (pontos de atributo); nivel_classe_maximo é da classe (pontos de habilidade), e 1 quer dizer que não há.
+# Alcance, e se o golpe comum é magia, vêm da arma: armas.yaml.
+# dano: quanto cada atributo pesa no golpe. recurso: o nome do MP da classe.
+- id: aprendiz
+  nome: Aprendiz
+  recurso: Fôlego
+  descricao: Aprende o básico e escolhe um caminho no nível 10.
+  nivel_maximo: 10
+  nivel_classe_maximo: 1
+  dano: { forca: 0.8, destreza: 0.2 }
+  vida_base: 105
+  vida_por_nivel: 13.5
+  defesa_por_nivel: 1.9
+  multiplicador_ataque: 0.95
+  intervalo_ataque: 1.2
+  recurso_base: 30
+  recurso_por_nivel: 3
+- id: espadachim
+  nome: Espadachim
+  recurso: Vigor
+  descricao: Luta de perto e aguenta mais golpes que os outros.
+  nivel_maximo: 60
+  nivel_classe_maximo: 30
+  dano: { forca: 0.8, destreza: 0.2 }
+  vida_base: 120
+  vida_por_nivel: 17
+  defesa_por_nivel: 2.4
+  multiplicador_ataque: 0.96
+  intervalo_ataque: 1.1
+  recurso_base: 40
+  recurso_por_nivel: 3
+- id: mago
+  nome: Mago
+  recurso: Mana
+  descricao: Magias de longe contra um alvo. Escolher o elemento certo faz diferença.
+  nivel_maximo: 60
+  nivel_classe_maximo: 30
+  dano: { intelecto: 0.8, fe: 0.2 }
+  vida_base: 95
+  vida_por_nivel: 13
+  defesa_por_nivel: 1.6
+  multiplicador_ataque: 0.62
+  intervalo_ataque: 1.5
+  recurso_base: 70
+  recurso_por_nivel: 6
+- id: clerigo
+  nome: Clérigo
+  recurso: Devoção
+  descricao: Cura e fortalece uma pessoa por vez, e sabe se defender.
+  nivel_maximo: 60
+  nivel_classe_maximo: 30
+  dano: { forca: 0.55, fe: 0.45 }
+  vida_base: 110
+  vida_por_nivel: 15
+  defesa_por_nivel: 2.0
+  multiplicador_ataque: 0.90
+  intervalo_ataque: 1.2
+  recurso_base: 60
+  recurso_por_nivel: 5
+- id: arqueiro
+  nome: Arqueiro
+  recurso: Estamina
+  descricao: Ataca de longe. Precisa acertar e manter distância.
+  nivel_maximo: 60
+  nivel_classe_maximo: 30
+  dano: { destreza: 0.8, forca: 0.2 }
+  vida_base: 105
+  vida_por_nivel: 13.5
+  defesa_por_nivel: 1.8
+  multiplicador_ataque: 0.86
+  intervalo_ataque: 1.15
+  recurso_base: 45
+  recurso_por_nivel: 3.5

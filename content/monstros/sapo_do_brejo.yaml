@@ -1,0 +1,8 @@
+id: sapo_do_brejo
+nome: Sapo do Brejo
+nivel: 12
+familia: fera
+comportamento: passivo
+corpo: 0.5
+elemento: agua
+fonte: invenção nossa, provisória, para testar elementos

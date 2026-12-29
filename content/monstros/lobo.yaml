@@ -1,0 +1,7 @@
+id: lobo
+nome: Lobo
+nivel: 5
+familia: fera
+comportamento: bando
+corpo: 0.5
+fonte: animal comum

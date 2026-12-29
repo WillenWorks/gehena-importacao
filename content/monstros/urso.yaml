@@ -1,0 +1,7 @@
+id: urso
+nome: Urso
+nivel: 9
+familia: fera
+comportamento: agressivo
+corpo: 0.85
+fonte: animal comum

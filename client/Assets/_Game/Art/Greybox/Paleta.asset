@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4efd66c1435b45046884278497310469, type: 3}
+  m_Name: Paleta
+  m_EditorClassIdentifier: Gehena.Client::Gehena.Client.World.GreyboxPalette
+  Floor: {fileID: 2100000, guid: 5518c44be606a61459a0640b8e141083, type: 2}
+  FloorAlt: {fileID: 2100000, guid: 9811f5ef6b3fa35409fb126962d60be4, type: 2}
+  Wall: {fileID: 2100000, guid: a063f16681cb99047af9dfc86e053e2b, type: 2}
+  Salt: {fileID: 2100000, guid: 359d6fdfe1de9324bb3410822bf23e76, type: 2}
+  Trunk: {fileID: 2100000, guid: 09043689df54bbf4c86f6ea84a656079, type: 2}
+  Leaves: {fileID: 2100000, guid: dbd03c0a5c6b26348b83e7c3ec29e65a, type: 2}
+  Pillar: {fileID: 2100000, guid: 505419588e5971c47afcad4030e7d094, type: 2}
+  Flame: {fileID: 2100000, guid: 23413397dcd31bf438239a053828efcc, type: 2}
+  Cloth: {fileID: 2100000, guid: fbbb7f7536a884c4780fbb3acb750628, type: 2}
+  OwnCloth: {fileID: 2100000, guid: d9d2ddbf6c0011d4c831b7b87794dd1e, type: 2}
+  Skin: {fileID: 2100000, guid: 09a105583619dd94194f25b16f0dfdc2, type: 2}
+  Marker: {fileID: 2100000, guid: 032e1c2ee9f421e4d997f1a3416d6c2f, type: 2}
+  Target: {fileID: 2100000, guid: 3cbaadaa7728d2240ae1ad5b48135e35, type: 2}
+  Elements:
+  - {fileID: 2100000, guid: d80a956671835324f932e69f4b0b119f, type: 2}
+  - {fileID: 2100000, guid: cd6e128cdee0f08488ab45980710965d, type: 2}
+  - {fileID: 2100000, guid: 9aa3c48b728747444b881937d5b57976, type: 2}
+  - {fileID: 2100000, guid: 08e9b0e2bd2df3d44ba97898a2e819cc, type: 2}
+  - {fileID: 2100000, guid: 3032e8ee9f010874796eeecdd24aeb82, type: 2}
+  - {fileID: 2100000, guid: e30e664e6c022634d9170a6091db1285, type: 2}
+  - {fileID: 2100000, guid: 7f6cf78ff795e1949a391a58655f0b2f, type: 2}
+  - {fileID: 2100000, guid: 3befdb8bfa8bb6147ad0f69d1b3a0a21, type: 2}
+  - {fileID: 2100000, guid: 31f613cc29ca8004187146de2d568b19, type: 2}
+  - {fileID: 2100000, guid: c2b7d8549e4b75343a1d6963fe6b0f27, type: 2}
+  Man: {fileID: 11400000, guid: 55c3a27e53832c9449f0a5d479e4285e, type: 2}
+  Woman: {fileID: 11400000, guid: 7ecaa6429e2cc6949bcfbf23406378f3, type: 2}
+  FurLight: {fileID: 2100000, guid: ce01461eade65174ab56fd97af949474, type: 2}
+  FurRed: {fileID: 2100000, guid: 3161d6b069a67bd43a11543db1405cdd, type: 2}
+  FurGrey: {fileID: 2100000, guid: 0828a1c43ae1470499236946beced2a4, type: 2}
+  FurDark: {fileID: 2100000, guid: 2aa737d7aab829e469e4d8c2a5ab745b, type: 2}
+  White: {fileID: 2100000, guid: 7f3c37e6ba9e43a488eb9d4431d51c7b, type: 2}
+  Metal: {fileID: 2100000, guid: aee5b6ac29e2ec8458e0a801131cf107, type: 2}
+  Light: {fileID: 2100000, guid: 8515f7df681b45a498a9d80840219dd3, type: 2}

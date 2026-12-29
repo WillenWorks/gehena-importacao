@@ -1,0 +1,178 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="Entrada.uss" />
+    <ui:VisualElement name="mundo" class="mundo" picking-mode="Ignore">
+        <ui:VisualElement name="combate" class="mundo" picking-mode="Ignore">
+            <ui:VisualElement name="flutuantes" class="mundo" picking-mode="Ignore" />
+            <ui:VisualElement name="proprio" class="quadro proprio">
+                <ui:Label name="proprio-nome" class="quadro-nome" />
+                <ui:VisualElement class="barra"><ui:VisualElement name="proprio-barra" class="cheio" /><ui:Label name="proprio-vida" class="barra-texto" /></ui:VisualElement>
+                <ui:VisualElement class="barra segunda"><ui:VisualElement name="proprio-mp-barra" class="cheio mp" /><ui:Label name="proprio-mp" class="barra-texto" /></ui:VisualElement>
+                <ui:VisualElement class="barra segunda xp"><ui:VisualElement name="proprio-xp-barra" class="cheio xp-cheio" /><ui:Label name="proprio-xp" class="barra-texto" /></ui:VisualElement>
+                <ui:VisualElement name="proprio-classe" class="barra segunda xp"><ui:VisualElement name="proprio-classe-barra" class="cheio classe-cheio" /><ui:Label name="proprio-classe-xp" class="barra-texto" /></ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="alvo" class="quadro alvo">
+                <ui:Label name="alvo-nome" class="quadro-nome" />
+                <ui:VisualElement class="barra fina"><ui:VisualElement name="alvo-barra" class="cheio" /></ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="grupo" class="quadro grupo">
+                <ui:VisualElement class="linha">
+                    <ui:Label name="grupo-titulo" class="quadro-nome" />
+                    <ui:VisualElement class="linha">
+                        <ui:Button name="grupo-opcoes" text="Opções" />
+                        <ui:Button name="grupo-sair" text="Sair" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="grupo-pessoas" />
+                <ui:Label name="grupo-divisao" class="grupo-divisao" />
+            </ui:VisualElement>
+            <ui:VisualElement name="reforcos" class="reforcos" picking-mode="Ignore" />
+            <ui:VisualElement name="conjuracao" class="conjuracao" picking-mode="Ignore">
+                <ui:VisualElement class="barra"><ui:VisualElement name="conjuracao-barra" class="cheio mp" /><ui:Label name="conjuracao-nome" class="barra-texto" /></ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Label name="recado" class="recado" picking-mode="Ignore" />
+            <ui:VisualElement name="rodape-acoes" class="rodape-acoes" picking-mode="Ignore">
+                <ui:Label name="dica" class="dica" picking-mode="Ignore" />
+                <ui:Label name="lembrete" class="lembrete" picking-mode="Ignore" />
+                <ui:Label name="flechas" class="flechas" picking-mode="Ignore" />
+                <ui:VisualElement name="acoes" class="acoes" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement name="ficha" class="caixa ficha" />
+            <ui:VisualElement name="habilidades" class="caixa habilidades" />
+            <ui:VisualElement name="bolsa" class="caixa bolsa" />
+            <ui:VisualElement name="mestre" class="caixa centro mestre" />
+            <ui:VisualElement name="opcoes-grupo" class="caixa opcoes-grupo">
+                <ui:Label text="Opções do grupo" class="subtitulo" />
+                <ui:Label text="Experiência dos monstros" class="texto-janela" />
+                <ui:Button name="dividir-igual" text="Dividir por igual, com bônus" />
+                <ui:Button name="dividir-dano" text="Cada um pelo próprio dano" />
+                <ui:Label text="Para passar a liderança ou retirar alguém, clique no nome da pessoa no painel do grupo." class="nota nota-opcoes" />
+                <ui:Button name="opcoes-fechar" text="Fechar" class="discreto" />
+            </ui:VisualElement>
+            <ui:VisualElement name="convite" class="caixa convite">
+                <ui:Label name="convite-texto" class="texto-janela" />
+                <ui:VisualElement class="linha">
+                    <ui:Button name="convite-aceitar" text="Aceitar" class="principal" />
+                    <ui:Button name="convite-recusar" text="Recusar" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="caido" class="caixa centro">
+                <ui:Label text="Você caiu" class="subtitulo" />
+                <ui:Label text="Você se levanta na entrada do pátio, com a vida cheia." class="nota" />
+                <ui:Button name="levantar" text="Levantar" class="principal" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="linhas" class="linhas" picking-mode="Ignore" />
+        <ui:Label name="canal" class="canal" picking-mode="Ignore" />
+        <ui:TextField name="conversa" class="conversa" />
+        <ui:VisualElement name="pessoa" class="caixa pessoa">
+            <ui:Label name="pessoa-nome" class="subtitulo" />
+            <ui:Button name="mensagem-privada" text="Mensagem privada" />
+            <ui:Button name="convidar" text="Convidar para o grupo" />
+            <ui:Button name="passar-lideranca" text="Passar a liderança" />
+            <ui:Button name="retirar" text="Retirar do grupo" />
+            <ui:Button name="silenciar" text="Silenciar" />
+            <ui:Button name="pessoa-fechar" text="Fechar" class="discreto" />
+        </ui:VisualElement>
+        <ui:VisualElement name="menu" class="caixa centro">
+            <ui:Button name="continuar" text="Continuar" class="principal" />
+            <ui:Button name="ver-silenciados" text="Pessoas silenciadas" />
+            <ui:Button name="trocar" text="Trocar de personagem" />
+            <ui:Button name="sair-jogo" text="Fechar o jogo" class="discreto" />
+        </ui:VisualElement>
+        <ui:VisualElement name="silenciados" class="caixa centro">
+            <ui:Label text="Pessoas silenciadas" class="subtitulo" />
+            <ui:ScrollView name="lista-silenciados" class="lista-silenciados" />
+            <ui:Button name="silenciados-voltar" text="Voltar" class="discreto" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="fundo" class="fundo" picking-mode="Ignore">
+        <ui:VisualElement name="tela-abertura" class="cheia abertura">
+            <ui:Label text="GEHENA" class="titulo-grande" picking-mode="Ignore" />
+            <ui:VisualElement class="risco-grande" picking-mode="Ignore" />
+            <ui:Label name="convida" text="Clique ou aperte qualquer tecla" class="convida" picking-mode="Ignore" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="tela-personagens" class="cheia" picking-mode="Ignore">
+            <ui:Label text="Escolha seu personagem" class="titulo-escolha" picking-mode="Ignore" />
+            <ui:VisualElement name="lista" class="cheia" picking-mode="Ignore" />
+            <ui:VisualElement class="pe" picking-mode="Ignore">
+                <ui:Label name="aviso-escolha" class="aviso" picking-mode="Ignore" />
+                <ui:VisualElement class="linha" picking-mode="Ignore">
+                    <ui:Button name="sair" text="Sair da conta" class="discreto" />
+                    <ui:Button name="jogar" text="Entrar no mundo" class="principal" />
+                    <ui:Button name="ir-apagar" text="Apagar" class="discreto" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="giro" class="giro">
+            <ui:VisualElement class="linha">
+                <ui:Button name="girar-esquerda" text="&lt;" class="seta" />
+                <ui:Label text="Arraste para girar" picking-mode="Ignore" />
+                <ui:Button name="girar-direita" text="&gt;" class="seta" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="painel" class="painel">
+            <ui:VisualElement name="marca">
+                <ui:Label text="GEHENA" class="titulo" />
+                <ui:VisualElement class="risco" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="tela-entrar" class="tela">
+                <ui:TextField name="entrar-email" label="E-mail" max-length="254" />
+                <ui:TextField name="entrar-senha" label="Senha" max-length="128" password="true" />
+                <ui:Button name="entrar" text="Entrar" class="principal" />
+                <ui:Button name="ir-conta" text="Criar conta" />
+                <ui:Button name="fechar" text="Fechar o jogo" class="discreto" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="tela-conta" class="tela">
+                <ui:TextField name="conta-email" label="E-mail" max-length="254" />
+                <ui:TextField name="conta-senha" label="Senha" max-length="128" password="true" />
+                <ui:Label text="Pelo menos 10 caracteres. Uma frase curta é boa e fácil de lembrar." class="nota" />
+                <ui:TextField name="conta-repetir" label="Repita a senha" max-length="128" password="true" />
+                <ui:TextField name="conta-nascimento" label="Nascimento (dia/mês/ano)" max-length="10" />
+                <ui:Label text="A data não é guardada, só a faixa de idade." class="nota" />
+                <ui:TextField name="conta-convite" label="Convite" max-length="20" />
+                <ui:Button name="criar-conta" text="Criar conta" class="principal" />
+                <ui:Button name="voltar-entrar" text="Já tenho conta" class="discreto" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="tela-criar" class="tela">
+                <ui:Label text="Novo personagem" class="subtitulo" />
+                <ui:VisualElement class="linha par">
+                    <ui:Button name="masculino" text="Masculino" />
+                    <ui:Button name="feminino" text="Feminino" />
+                </ui:VisualElement>
+                <ui:Label name="pele-nome" class="escolha" />
+                <ui:VisualElement name="pele" class="cores" />
+                <ui:Label name="olhos-nome" class="escolha" />
+                <ui:VisualElement name="olhos" class="cores" />
+                <ui:Label text="Cabelo" class="escolha" />
+                <ui:VisualElement class="linha passos">
+                    <ui:Button name="cabelo-antes" text="&lt;" class="seta" />
+                    <ui:Label name="cabelo-qual" />
+                    <ui:Button name="cabelo-depois" text="&gt;" class="seta" />
+                </ui:VisualElement>
+                <ui:Label name="cor-cabelo-nome" class="escolha" />
+                <ui:VisualElement name="cor-cabelo" class="cores" />
+                <ui:TextField name="nome" label="Nome" max-length="16" />
+                <ui:Label name="nome-aviso" class="nota" />
+                <ui:Button name="criar" text="Criar" class="principal" />
+                <ui:Button name="voltar-criar" text="Voltar" class="discreto" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="tela-apagar" class="tela">
+                <ui:Label name="apagar-titulo" class="subtitulo" />
+                <ui:Label text="Não dá para desfazer. Para confirmar, digite o nome do personagem." class="nota" />
+                <ui:TextField name="apagar-nome" label="Nome" max-length="16" />
+                <ui:Button name="apagar" text="Apagar para sempre" class="principal" />
+                <ui:Button name="voltar-apagar" text="Voltar" class="discreto" />
+            </ui:VisualElement>
+
+            <ui:Label name="aviso" class="aviso" />
+        </ui:VisualElement>
+        <ui:Label text="nome provisório" class="rodape" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,6 @@
+{
+  "name": "com.willenworks.gehena.shared",
+  "displayName": "Gehena: regras e protocolo",
+  "version": "0.1.0",
+  "description": "DLLs geradas de shared/ por 'gehena.ps1 preparar-client'. A pasta Runtime não vai para o Git."
+}

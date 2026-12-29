@@ -1,0 +1,39 @@
+Armas do Gehena
+- formas.py: medidas (cm). O cabo de toda arma de uma mao tem 1,2 cm de meia grossura, para a mesma pegada servir em todas.
+- pinta.py: pintura (armas_aprendiz.png). armas.py: malhas e como prender na mao. foto.py, filme.py: conferencia visual.
+- confere_arma.py: a arma atravessa o corpo? os dedos seguram o cabo? altura minima do chao.
+No corpo (../corpo_medio):
+- pega.py gera pega.json (dobra de cada dedo para cada inclinacao da arma); maos.py aplica quadro a quadro.
+- movimentos_aprendiz.py: guarda, talho (0,38 s), pancada (0,42 s), cutucada (0,34 s).
+- rapido.py refaz so os movimentos pedidos em poucos segundos; faz.sh refaz o corpo inteiro.
+- ../corpo_medio_v3_aprovado: copia de antes das armas.
+Espadachim
+- pinta_espadachim.py: espada curta (gladio), bainha e escudo, no mesmo quadro (agora 1024 x 1024). armas.shield / on_back: escudo no braco e nas costas.
+- ../corpo_medio/movimentos_espadachim.py: guarda, estocada (0,32 s), talho (0,39 s), investida (escudo 0,21 s, lamina 0,45 s), aparar, andar, correr. Sacar e guardar com escudo: movimentos_descanso.py.
+- confere_escudo.py: o escudo contra a lamina, o corpo e o chao. filme_escudo.py: video.
+- Outras armas: punhal (a faca dele), machado, montante (espada de duas maos) e vembrassa em formas.py, armas.py e pinta_espadachim.py; no jogo: Punhal, Machado, Montante, Vembrassa.
+- ../corpo_medio/movimentos_armas.py: tres golpes por arma. Contato: lamina_talho 0,35 reves 0,37 fundo 0,32; faca_estocada 0,27 corte 0,29 abre 0,40; machado_ceifa 0,46 gancho 0,46 fenda 0,44; escudo_talho 0,38 investida 0,47 fenda 0,44; montante_estocada 0,42 varre 0,50 talho 0,50.
+- golpes.py: second_hand (esquerda no mesmo cabo), in_front (lugar que serve para as duas maos), swivel (o cabo gira na mao). montante_sacar e guardar: movimentos_descanso.py (unsling).
+- confere_duas_maos.py: mao esquerda no cabo. confere_golpe.py: para onde a arma aponta e quando encosta. filme_armas.py: video.
+- O fio: golpes.edge_plan preve o caminho da lamina e diz para onde o fio olha; braco.solve vira a mao e o ombro (TURN_). A lamina fica sempre atras do antebraco no sentido do golpe (28 graus ou mais); pedir o contrario deixa a arma bater de lado.
+- confere_fio.py: graus entre o fio e o caminho da lamina, e quanto o braco abre. filme_corte.py: video com alvo de palha partido no plano da lamina.
+- Fontes lidas: science-and-fiction.org/swordfighting/cuts.html, swordfight.uk/straight-cuts, hurstwic.org (machado viking), The Iaido Journal dez. 2007 (kendo).
+Mago
+- pinta_mago.py: cajado (metade de baixo do quadro, agora 1024 x 2048). armas.staff_back: cajado nas costas; os mesmos numeros em Harness.cs (StaffBack, StaffWay).
+- ../corpo_medio/movimentos_mago.py: 12 movimentos. Contato: cajado_pancada 0,53 varrida 0,49 estocada 0,46; cajado_cravar bate no chao em 0,36. A haste corre na mao: Pose.slide, gravado no osso handslot.r.
+- filme_cajado.py: video com alvo e seta branca. Aceita refazer so alguns quadros.
+- ../corpo_medio/roupa_junto.py: a pele da barriga segue os pesos da camisa, senao fura o pano quando o tronco torce. O contrario enruga o pano.
+- Varinha do Mago: formas.py (WAND), armas.wand, pintura no fim de pinta_mago.py, coldre no cinto (SHEATH "varinha", preso como as outras bainhas). Pontos por centimetro: 16, porque e pequena.
+- ../corpo_medio/movimentos_varinha.py: 10 movimentos; sacar e guardar sao os comuns da cintura. Contato: varinha_estalo 0,37 risco 0,39 fundo 0,42; varinha_disparar 0,30. true_aim: a varinha so inclina no plano dos dedos, o punho faz o resto (senao os dedos entram no cabo).
+- filme_varinha.py: video 14, com alvo, seta pequena e vembrassa.
+- Adaga do Mago: formas.py (RITE), armas.rite, pintura no fim de pinta_mago.py. DOWNWARD: segurada com a ponta para baixo, o que aponta para o polegar e o botao. Bainha no quadril direito, presa pelo contato de adaga_sacar.
+- ../corpo_medio/movimentos_adaga.py: 12 movimentos. Contato 0,34 nos tres golpes; adaga_disparar 0,24, a magia sai da palma esquerda. Video 15: filme_adaga.py. No jogo desde 26/12/2026.
+- Cetro e martelo do Clerigo: formas.py (SCEPTER, HEAD), armas.scepter, armas.maul e armas.cradle (berco do martelo), pintura em pinta_clerigo.py (roda por ultimo dentro de pinta.py). Capuz do cetro e berco do martelo pendem do cinto por uma correia dupla (armas.straps).
+- ../corpo_medio/movimentos_clerigo.py: 26 movimentos (cetro_, martelo_, escudo_martelo_). Sacar e guardar sao os comuns da cintura; aparar, andar e correr com escudo sao os escudo_*. Contato: cetro 0,46 nos tres; martelo_marreta 0,51 roda 0,50 sobe 0,48; disparar 0,30. O golpe que sobe bate com a face de tras (swing, cut="costas").
+- filme_clerigo.py: video 16. No jogo desde 26/12/2026.
+Arqueiro
+- armas_arqueiro.py (roda no fim de armas.py): arco (mao esquerda; "arco_direita" quando ele bate com o arco), flecha, aljava, correia, arco nas costas. Pintura em pinta_arqueiro.py. Faca de mateiro: armas.hunter, "mateira" em formas.py.
+- O arco tem a forma extra "Puxado" (0 repouso, 1 = 54 cm). string_to_hand mede a distancia entre as maos e puxa a corda ate os dedos. A flecha fica no handslot.r, que nestes movimentos segue os dedos (Pose.put).
+- ../corpo_medio/movimentos_arqueiro.py: 22 movimentos. arco_atirar: ergue em 0,12, abre ate 0,36, mira, solta em 0,50 s, pega outra flecha em 0,74, encaixa em 1,11, acaba em 1,26. arcada_ (sem flechas): desce 0,38 volta 0,38 ponta 0,36. mateira_: talho 0,30 lasca 0,30 bote 0,32. Sacar e guardar: sacar_arco, guardar_arco; a faca usa os comuns da cintura.
+- ELBOWS: direcao do cotovelo em arco_atirar, achada por busca do caminho mais curto. BOW_SWING: giro do arco entre as costas e a mao, achado por busca para nao cortar a cabeca.
+- confere_arco.py: arco, corda, flecha e mao contra o corpo; folga da corda nos dedos; arco guardado e saindo das costas. filme_arqueiro.py: videos 17 e 18 (SO=\"Arco:\" faz so algumas cenas).

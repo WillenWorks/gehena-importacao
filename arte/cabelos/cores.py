@@ -1,0 +1,4 @@
+"""As cores da criacao de personagem, foscas e um pouco queimadas, como o resto da pintura. As mesmas vao para o jogo."""
+PELE = [("Porcelana", "F2D3BC"), ("Clara", "EBC3A2"), ("Rosada", "E3AE90"), ("Trigo", "D6A67C"), ("Oliva", "BE8F64"), ("Canela", "A06E4A"), ("Marrom", "7C5138"), ("Ébano", "57382A")]
+OLHOS = [("Castanho", "6E4A2E"), ("Mel", "8C683C"), ("Verde-oliva", "5F6442"), ("Verde-água", "4E6C64"), ("Azul", "4C6074"), ("Cinza", "747A7E"), ("Violeta", "62546C"), ("Quase preto", "33261F")]
+CABELO = [("Preto", "2E2A2B"), ("Castanho-escuro", "54463D"), ("Castanho", "70503A"), ("Castanho-claro", "946C49"), ("Ruivo-escuro", "6E4034"), ("Cobre", "965F42"), ("Loiro-escuro", "9C8260"), ("Loiro-palha", "C2AC86"), ("Cinza", "87837F"), ("Branco", "CDC7BB"), ("Vinho", "5B353B"), ("Azul-noite", "3B4452")]

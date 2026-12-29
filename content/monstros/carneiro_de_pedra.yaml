@@ -1,0 +1,8 @@
+id: carneiro_de_pedra
+nome: Carneiro de Pedra
+nivel: 13
+familia: fera
+comportamento: passivo
+corpo: 0.6
+elemento: terra
+fonte: invenção nossa, provisória, para testar elementos

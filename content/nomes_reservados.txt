@@ -1,0 +1,32 @@
+# Nomes que nenhum jogador pode usar. Um por linha; acento e maiúscula não importam.
+# Com * no fim ou no começo, vale para qualquer nome que comece, termine ou contenha:
+#   gm*  começa    *gm  termina    *admin*  contém
+
+# Para ninguém se passar pela equipe
+*admin*
+*moderador*
+*suporte*
+*gehena*
+*willenworks*
+gamemaster
+mestre
+sistema
+servidor
+staff
+equipe
+
+# Figuras sagradas
+deus
+jesus
+cristo
+jeova
+yahweh
+javé
+adonai
+elohim
+alá
+espiritosanto
+
+# Ofensas: lista curta de partida, para a curadoria completar
+*hitler*
+*nazi*

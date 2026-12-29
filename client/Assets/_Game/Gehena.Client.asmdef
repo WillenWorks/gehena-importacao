@@ -1,0 +1,6 @@
+{
+    "name": "Gehena.Client",
+    "rootNamespace": "Gehena.Client",
+    "references": ["Unity.InputSystem"],
+    "autoReferenced": true
+}

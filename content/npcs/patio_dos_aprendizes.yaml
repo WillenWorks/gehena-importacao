@@ -1,0 +1,7 @@
+# Pessoas do Pátio. papel: troca_de_classe. Nome e fala são provisórios.
+- id: mestre_do_patio
+  nome: Mestre do Pátio
+  x: 31.5
+  z: 24.5
+  papel: troca_de_classe
+  fala: "Todo aprendiz chega aqui sem saber o que é. No nível 10, você escolhe."

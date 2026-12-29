@@ -1,0 +1,9 @@
+# Para uma máquina que já tem um proxy (Nginx, Caddy, Apache) nas portas 80 e 443.
+# A API atende só em 127.0.0.1:7780, e o proxy encaminha o domínio para lá, mandando X-Forwarded-For.
+services:
+  api:
+    ports: ["127.0.0.1:7780:7780"]
+    networks: [dados, borda, rua]
+    environment:
+      # Quem chega pela própria máquina aparece com o endereço da ponte do Docker.
+      GEHENA_PROXY: 172.30.78.1/32,127.0.0.1/32

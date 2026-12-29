@@ -1,0 +1,57 @@
+Guia de Classes do Will:
+
+
+
+Espadachim: Classe base de curta distância. Pode usar: Espadas de uma mão, espada de duas mãos, machado de uma mão, martelo de uma mão, faca, lança de uma mão, lança de duas mãos, escudos leves. 
+Mago: Classe base de magias de curto e longo alcance. Pode usar: Facas, Adagas, Cajados de duas mãos, varinhas de uma mão, escudos leves.
+Clérigo: Classe base de suporte. Pode usar: Facas, Martelos de uma mão.
+Arqueiro: Classe base de longa distância. Pode usar: Facas, Adagas, Arcos padrão. 
+
+Skills
+
+Espadachim: Pode ter algumas skills ativas de dano que não dependem de armas, e skills passivas que melhoram o desempenho e habilitam novas skills das classes superiores.
+Mago: Skills passivas de controle de mana ou de aprimoramento/resistência. Maioria das skills é ofensiva de alvo único de elementos distintos (inicialmente Fogo, Água, Terra, Vento). Pode ter uma ou duas magias de área, mas mais técnicas do que poderosas (barreira, buff ou combo como vento + fogo).
+Clérigo: Skills ativas de cura, buff em resistência, buff em ataque e velocidade, aumentar velocidade de movimento, e skills passivas que habilitem novas skills futuramente, como perícias com martelo, combate ou devoção.
+Arqueiro: Skills passivas de aumento de alcance e de precisão, skills ativas de buffs temporários, e skills ativas de alvo único que usem o arco, como tiro duplo, tiro focado e chuva de flechas.
+
+
+Classes superiores (prévias)
+
+ - Espadachim - (podem usar as mesmas armas da classe base, mas terão caminhos especialistas)
+Cavaleiro - Classe que representa a evolução do espadachim em um guerreiro especialista em várias armas. Pode lutar usando espadas de uma mão e escudos pesados, espadas de duas mãos com maior velocidade, lanças de uma mão com escudo ou lanças de duas mãos com ou sem montaria. O foco é em dano alto, ataques velozes e valorização do estilo de luta (mais moderado no caso de espada e escudo, mais veloz e potente, porém frágil em espadas duas mãos, igualmente moderado, mas com a vantagem de atacar a uma distância maior com lança e escudo, e ataques potentes e maior resistência em troca da velocidade ao usar lanças de duas mãos). Classe mais balanceada do espadachim.
+
+Templário - Classe que representa a devoção e esforço do espadachim em defender os companheiros. Suas especialidades são espadas de uma mão, escudos leves e pesados, martelos de uma e duas mãos. O foco é em alta resistência, defesa e habilidades de proteção. Porém, pode usar sua devoção para potencializar ataques com grande força no caso de usar armas de duas mãos, ou então escudos e espada para ataque (arremessar escudo, pancada com escudo). Também pode usar algumas skills ativas de cura, buff e skills de dano sagrado. Classe com maior defesa do espadachim.
+
+Mercenário - Classe que representa o desprendimento das obrigações do espadachim. Especialista em armas mais leves como facas, adagas e espadas de uma mão. Podem usar escudos leves, mas não ganham habilidades para tal. Suas skills são mais buffs de concentração, dano alto, possibilidade de usar duas armas ao mesmo tempo para ataques velozes, uso de truques de arremesso ou venenos. Classe com maior velocidade do espadachim.
+
+Ferreiro - Classe que representa a vontade de aprender a arte da forja para dominar as armas. Suas especialidades são em machados de uma ou duas mãos, martelos de uma ou duas mãos, por ter grande força física. Suas skills geralmente de buffs para ataques, reduzir defesa ou velocidade do oponente, e skills de dano alto quando usados por armas de concussão ou corte. Classe com maior força do espadachim. (OBS: Classe que pode criar armas)
+
+ - Mago - 
+Bruxo - Classe que representa a evolução mágica do mago. Pode conjurar novos elementos como Raio, Gelo, entre outros, e ganha magias de área com alto dano. Suas skills envolvem magicas de tempo maior de conjuração, mas com alto valor de dano, ou combinações que minam e destroem os alvos (magia de água primeiro, depois de raio). Utiliza em geral cajados de uma ou duas mãos. Classe com maior dano em área do mago.
+
+Shaman - Classe que representa a compreensão da magia em espiritualismo do mago. Passa a trocar a magia elemental por espiritual, com feitiços de danos do tipo fantasma, até do tipo sagrado. Consegue invocar espíritos da natureza para fortalecer suas forças e dos aliados. Utiliza facas e adagas, e cajados de uma mão. Classe com mais buffs e vantagens para aliados.
+
+Feiticeiro - Classe que representa a manipulação completa da magia. Consegue conjurar magias mais complexas, de alvo único. Mantém o uso dos elementos primordiais, mas consegue usar algumas skills para causar efeitos adicionais. Utiliza cajados de uma mão ou de duas mãos e facas. Classe com maior dano mágico de alvo único.
+
+Necromante - Classe que representa o domínio do mago sobre a magia das trevas. Aprende uma variedade de magias novas de elemento sombrio, algumas de fogo, e grande número de debuffs. Pode usar algumas skills para invocar espíritos dos mortos para dar dano e debuffs no alvo. Utiliza varinhas e cajados. Classe mais equilibrada, mas com maior número de debuffs para oponentes. 
+
+ - Clérigo - 
+Sacerdote - Classe que representa a devoção do Clérigo. Possui skills de buffs que beneficiam mais os aliados, com efeitos mais potentes. Para causar dano, especialmente sagrado, tem algumas orações e exorcismos. 
+
+Druida - Classe que representa a comunhão do Clérigo com a natureza. Utiliza mais magias com buffs distintos, espíritos da natureza, fauna e flora, mas também skills ativas com uso dos martelos. 
+
+Monge - Classe que representa a resolução do Clérigo. Passa a usar mais skills de dano e buffs próprios, passando a usar tanto martelos quanto soqueiras. 
+
+Oráculo - Classe que representa a preparação do Clérigo. Suas skills são debuffs que atrapalham os oponentes, e que ajudam os aliados, com algumas skills de dano do tipo sagrado, mas também fantasma e trevas.
+
+- Arqueiro - 
+Caçador - Classe que representa a experiencia do arqueiro. Seu foco são em danos maiores e buffs contra tipos de criaturas. Pode "capturar" a essência dos monstros alvos e usa-los para melhorar suas habilidades. Classe que também captura monstros para o domador usar. 
+
+Atirador - Classe que representa a evolução o arqueiro. Seu foco é na velocidade, precisão e danos altos de alvo único. Tem buffs que melhoram ainda suas habilidades.
+
+Domador - Classe que representa o controle do arqueiro sobre as criaturas capturadas. Ao invés de caça-los, usa as criaturas para atacar. Pode melhorar o controle de mob, tornar os monstros mais dóceis, virar-se uns contra os outros.
+
+Armadilheiro - Classe que mostra a versatilidade do arqueiro. Aprende a usar armadilhas de vários tipos para dar debuffs, causar dano em área ou alvo único de acordo com o terreno e tipo de armadilha, e usar o arco de maneira mais preciso para fazer os alvos sofrerem. 
+
+
+Exemplo do conceito de multiclasse: O Cavaleiro pode aprender a skill de usar duas armas para lutar com duas espadas de uma mão, ou dois machados. O bruxo pode usar algum buff do necromante, e assim vai. 

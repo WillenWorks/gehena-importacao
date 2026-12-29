@@ -1,0 +1,11 @@
+# Onde nascem os monstros do Pátio. x cresce para o leste, z para o norte, em metros.
+# volta_em: segundos até outro nascer no lugar do que caiu.
+- { monstro: coelho, x: 12.5, z: 11.5, raio: 7, quantos: 8, volta_em: 12 }
+- { monstro: raposa, x: 48.5, z: 21.5, raio: 8, quantos: 5, volta_em: 15 }
+- { monstro: javali, x: 8.5, z: 20.5, raio: 5, quantos: 5, volta_em: 15 }
+- { monstro: lobo, x: 53.5, z: 33.5, raio: 3, quantos: 3, volta_em: 20 }
+- { monstro: urso, x: 32.5, z: 4.5, raio: 5, quantos: 4, volta_em: 20 }
+# Salão ao norte: para experimentar os elementos depois de escolher a classe.
+- { monstro: salamandra, x: 26.5, z: 37.5, raio: 3, quantos: 3, volta_em: 20 }
+- { monstro: sapo_do_brejo, x: 33.5, z: 37.5, raio: 3, quantos: 3, volta_em: 20 }
+- { monstro: carneiro_de_pedra, x: 29.5, z: 33.5, raio: 3, quantos: 3, volta_em: 20 }

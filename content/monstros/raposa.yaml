@@ -1,0 +1,7 @@
+id: raposa
+nome: Raposa
+nivel: 3
+familia: fera
+comportamento: agressivo
+corpo: 0.4
+fonte: animal comum

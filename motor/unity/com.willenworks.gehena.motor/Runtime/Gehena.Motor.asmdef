@@ -1,0 +1,7 @@
+{
+    "name": "Gehena.Motor",
+    "rootNamespace": "Gehena.Motor",
+    "references": [],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}

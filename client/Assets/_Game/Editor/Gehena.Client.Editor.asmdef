@@ -1,0 +1,7 @@
+{
+    "name": "Gehena.Client.Editor",
+    "rootNamespace": "Gehena.Client.Editor",
+    "references": ["Gehena.Client", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

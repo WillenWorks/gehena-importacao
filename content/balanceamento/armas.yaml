@@ -1,0 +1,39 @@
+# Armas, o que vai no braço esquerdo e flechas, com o conjunto que cada classe recebe.
+# Depois de mudar aqui, rode o simulador (tools/balanceamento/classes.py --armas) e os testes.
+# lugar: arma, braco ou flecha. aceita: o que pode ir no braço esquerdo junto com a arma; vazio é arma de duas mãos ou sem movimento próprio.
+# alcance: metros do centro de quem bate até a borda do corpo do alvo. magico: o golpe comum é magia e não erra.
+# dano e velocidade multiplicam os da classe. precisao e dano_sofrido somam: 0.05 é 5% a mais.
+# velocidade_por_classe: só para o braço esquerdo, quando pesa diferente para cada um.
+# Regras do criador do jogo: seta de luz até 3 m; martelo, espada e adaga 1 m; vembrassa só pesa para Mago e Clérigo;
+# escudo pesa muito pouco para o Clérigo; adaga e martelo são golpes físicos. Os números são proposta.
+itens:
+# Aprendiz
+- { id: faca, nome: Faca Simples, lugar: arma, classes: [aprendiz], aceita: [vembrassa], alcance: 1, dano: 0.95, precisao: 0.05 }
+- { id: espada, nome: Espada de Treino, lugar: arma, classes: [aprendiz], aceita: [vembrassa], alcance: 1 }
+# Espadachim
+- { id: gladio, nome: Espada Curta, lugar: arma, classes: [espadachim], aceita: [escudo, vembrassa], alcance: 1 }
+- { id: punhal, nome: Punhal, lugar: arma, classes: [espadachim], aceita: [vembrassa], alcance: 1, dano: 0.95, precisao: 0.05 }
+- { id: machado, nome: Machado, lugar: arma, classes: [espadachim], aceita: [escudo], alcance: 1, dano: 1.16, velocidade: 0.87 }
+- { id: montante, nome: Espada de Duas Mãos, lugar: arma, classes: [espadachim], alcance: 1, dano: 1.27, velocidade: 0.8 }
+# Mago
+- { id: cajado, nome: Cajado, lugar: arma, classes: [mago], alcance: 3, magico: true, dano: 1.27, velocidade: 0.85 }
+- { id: varinha, nome: Varinha, lugar: arma, classes: [mago], aceita: [vembrassa], alcance: 3, magico: true }
+- { id: adaga, nome: Adaga Cerimonial, lugar: arma, classes: [mago], aceita: [vembrassa], alcance: 1, dano: 1.5 }
+# Clérigo
+- { id: cetro, nome: Cetro, lugar: arma, classes: [clerigo], aceita: [vembrassa], alcance: 3, magico: true, dano: 0.86 }
+- { id: martelo, nome: Martelo, lugar: arma, classes: [clerigo], aceita: [escudo, vembrassa], alcance: 1, dano: 0.95, velocidade: 0.95 }
+# Arqueiro
+- { id: arco, nome: Arco, lugar: arma, classes: [arqueiro], alcance: 8, usa_flechas: true, sem_flechas: { alcance: 1, dano: 0.6 } }
+- { id: mateira, nome: Faca de Mateiro, lugar: arma, classes: [arqueiro], aceita: [vembrassa], alcance: 1, dano: 0.95, precisao: 0.05 }
+- { id: flecha, nome: Flecha, lugar: flecha, classes: [arqueiro] }
+# Braço esquerdo
+- { id: escudo, nome: Escudo, lugar: braco, classes: [espadachim, clerigo], dano_sofrido: -0.12, velocidade_por_classe: { espadachim: 0.94, clerigo: 0.97 } }
+- { id: vembrassa, nome: Vembrassa, lugar: braco, classes: [aprendiz, espadachim, mago, clerigo, arqueiro], dano_sofrido: -0.04, velocidade_por_classe: { mago: 0.95, clerigo: 0.95 } }
+
+# Até existirem lojas e achados, cada um recebe tudo o que a classe sabe usar.
+iniciais:
+  aprendiz: { veste: [faca], bolsa: [espada, vembrassa] }
+  espadachim: { veste: [gladio, escudo], bolsa: [punhal, machado, montante, vembrassa] }
+  mago: { veste: [cajado], bolsa: [varinha, adaga, vembrassa] }
+  clerigo: { veste: [cetro], bolsa: [martelo, escudo, vembrassa] }
+  arqueiro: { veste: [arco], bolsa: [mateira, vembrassa], flechas: 300 }

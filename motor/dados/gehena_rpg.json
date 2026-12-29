@@ -1,0 +1,6164 @@
+{
+ "versao": "0.1.0",
+ "aviso": "Ideias das classes: Will (WillenWorks). Nomes de habilidades, números e fórmulas: sugestões testadas em simulador, não definitivas.",
+ "regras": {
+  "atributo_inicial": 5,
+  "pontos_por_nivel": 5,
+  "nivel_maximo": 99,
+  "nivel_primeira_classe": 10,
+  "nivel_segunda_classe": 40,
+  "classe_maximo": [
+   30,
+   40
+  ]
+ },
+ "atributos": [
+  "forca",
+  "agilidade",
+  "destreza",
+  "vitalidade",
+  "intelecto",
+  "graca"
+ ],
+ "armas": [
+  {
+   "id": "faca",
+   "nome": "Faca",
+   "fator": 1.0,
+   "intervalo": 1.2,
+   "principal": "forca",
+   "apoio": "destreza",
+   "alcance": 1,
+   "magica": false
+  },
+  {
+   "id": "adaga",
+   "nome": "Adaga",
+   "fator": 1.05,
+   "intervalo": 1.05,
+   "principal": "forca",
+   "apoio": "agilidade",
+   "alcance": 1,
+   "magica": false
+  },
+  {
+   "id": "espada_1m",
+   "nome": "Espada de uma mão",
+   "fator": 1.15,
+   "intervalo": 1.2,
+   "principal": "forca",
+   "apoio": "agilidade",
+   "alcance": 1,
+   "magica": false
+  },
+  {
+   "id": "espada_2m",
+   "nome": "Espada de duas mãos",
+   "fator": 1.45,
+   "intervalo": 1.5,
+   "principal": "forca",
+   "apoio": "agilidade",
+   "alcance": 1,
+   "magica": false
+  },
+  {
+   "id": "machado_1m",
+   "nome": "Machado de uma mão",
+   "fator": 1.17,
+   "intervalo": 1.35,
+   "principal": "forca",
+   "apoio": "vitalidade",
+   "alcance": 1,
+   "magica": false
+  },
+  {
+   "id": "machado_2m",
+   "nome": "Machado de duas mãos",
+   "fator": 1.75,
+   "intervalo": 1.75,
+   "principal": "forca",
+   "apoio": "vitalidade",
+   "alcance": 1,
+   "magica": false
+  },
+  {
+   "id": "martelo_1m",
+   "nome": "Martelo de uma mão",
+   "fator": 1.15,
+   "intervalo": 1.35,
+   "principal": "forca",
+   "apoio": "graca",
+   "alcance": 1,
+   "magica": false
+  },
+  {
+   "id": "martelo_2m",
+   "nome": "Martelo de duas mãos",
+   "fator": 1.7,
+   "intervalo": 1.7,
+   "principal": "forca",
+   "apoio": "graca",
+   "alcance": 1,
+   "magica": false
+  },
+  {
+   "id": "lanca_1m",
+   "nome": "Lança de uma mão",
+   "fator": 1.12,
+   "intervalo": 1.25,
+   "principal": "forca",
+   "apoio": "vitalidade",
+   "alcance": 2,
+   "magica": false
+  },
+  {
+   "id": "lanca_2m",
+   "nome": "Lança de duas mãos",
+   "fator": 1.65,
+   "intervalo": 1.75,
+   "principal": "forca",
+   "apoio": "vitalidade",
+   "alcance": 2.5,
+   "magica": false
+  },
+  {
+   "id": "soqueiras",
+   "nome": "Soqueiras",
+   "fator": 1.0,
+   "intervalo": 0.95,
+   "principal": "forca",
+   "apoio": "agilidade",
+   "alcance": 1,
+   "magica": false
+  },
+  {
+   "id": "cajado_2m",
+   "nome": "Cajado de duas mãos",
+   "fator": 1.65,
+   "intervalo": 1.6,
+   "principal": "intelecto",
+   "apoio": "graca",
+   "alcance": 9,
+   "magica": true
+  },
+  {
+   "id": "cajado_1m",
+   "nome": "Cajado de uma mão",
+   "fator": 1.4,
+   "intervalo": 1.4,
+   "principal": "intelecto",
+   "apoio": "graca",
+   "alcance": 9,
+   "magica": true
+  },
+  {
+   "id": "varinha",
+   "nome": "Varinha",
+   "fator": 1.15,
+   "intervalo": 1.2,
+   "principal": "intelecto",
+   "apoio": "agilidade",
+   "alcance": 9,
+   "magica": true
+  },
+  {
+   "id": "cetro",
+   "nome": "Cetro",
+   "fator": 1.3,
+   "intervalo": 1.4,
+   "principal": "graca",
+   "apoio": "intelecto",
+   "alcance": 8,
+   "magica": true
+  },
+  {
+   "id": "arco",
+   "nome": "Arco",
+   "fator": 1.15,
+   "intervalo": 1.3,
+   "principal": "destreza",
+   "apoio": "agilidade",
+   "alcance": 10,
+   "magica": false
+  }
+ ],
+ "armaduras": [
+  {
+   "id": "pesada",
+   "defesa": 7,
+   "resistencia": 2
+  },
+  {
+   "id": "media",
+   "defesa": 4,
+   "resistencia": 3
+  },
+  {
+   "id": "leve",
+   "defesa": 2.5,
+   "resistencia": 4
+  }
+ ],
+ "escudos": [
+  {
+   "id": "leve",
+   "fixo": 5,
+   "por_grau": 1,
+   "peso_no_intervalo": 1.03
+  },
+  {
+   "id": "pesado",
+   "fixo": 10,
+   "por_grau": 2,
+   "peso_no_intervalo": 1.06
+  }
+ ],
+ "classes": [
+  {
+   "id": "aprendiz",
+   "nome": "Aprendiz",
+   "etapa": 0,
+   "base": "",
+   "conceito": "Como todos começam.",
+   "vida": 10,
+   "armas": [
+    "faca"
+   ],
+   "bonus": [],
+   "assinatura": "",
+   "habilidades": [],
+   "caminhos": [],
+   "kit": []
+  },
+  {
+   "id": "espadachim",
+   "nome": "Espadachim",
+   "etapa": 1,
+   "base": "aprendiz",
+   "conceito": "Classe base de curta distância. Ativas de dano que não dependem da arma e passivas que abrem as habilidades das classes superiores.",
+   "vida": 14,
+   "armas": [
+    "espada_1m",
+    "espada_2m",
+    "machado_1m",
+    "martelo_1m",
+    "faca",
+    "lanca_1m",
+    "lanca_2m"
+   ],
+   "bonus": [
+    "forca",
+    "vitalidade",
+    "forca",
+    "agilidade",
+    "vitalidade",
+    "forca",
+    "destreza",
+    "vitalidade",
+    "forca",
+    "agilidade",
+    "vitalidade",
+    "forca",
+    "destreza",
+    "vitalidade",
+    "forca"
+   ],
+   "assinatura": "",
+   "habilidades": [
+    "golpe_pesado",
+    "investida",
+    "corte_amplo",
+    "provocar",
+    "firmeza",
+    "pericia_com_armas",
+    "folego_de_batalha"
+   ],
+   "caminhos": [],
+   "kit": []
+  },
+  {
+   "id": "mago",
+   "nome": "Mago",
+   "etapa": 1,
+   "base": "aprendiz",
+   "conceito": "Classe base de magias de curto e longo alcance. Passivas de mana e resistência; quase tudo em um alvo só, em Fogo, Água, Terra e Vento; uma ou duas de área, mais técnicas do que poderosas.",
+   "vida": 8.5,
+   "armas": [
+    "faca",
+    "adaga",
+    "cajado_2m",
+    "varinha"
+   ],
+   "bonus": [
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "intelecto",
+    "graca",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "vitalidade",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "graca",
+    "intelecto",
+    "destreza"
+   ],
+   "assinatura": "",
+   "habilidades": [
+    "chama",
+    "jato_de_agua",
+    "estaca_de_pedra",
+    "sopro",
+    "muro_de_terra",
+    "estudo_dos_elementos",
+    "mente_calma"
+   ],
+   "caminhos": [],
+   "kit": []
+  },
+  {
+   "id": "clerigo",
+   "nome": "Clérigo",
+   "etapa": 1,
+   "base": "aprendiz",
+   "conceito": "Classe base de suporte. Cura, reforço de resistência, de ataque e de velocidade, e passivas que abrem o futuro: perícia com martelo, combate ou devoção.",
+   "vida": 12,
+   "armas": [
+    "faca",
+    "martelo_1m",
+    "cetro"
+   ],
+   "bonus": [
+    "graca",
+    "vitalidade",
+    "intelecto",
+    "graca",
+    "vitalidade",
+    "graca",
+    "intelecto",
+    "graca",
+    "vitalidade",
+    "graca",
+    "intelecto",
+    "graca",
+    "vitalidade",
+    "intelecto",
+    "graca"
+   ],
+   "assinatura": "",
+   "habilidades": [
+    "cura",
+    "luz_ferina",
+    "bencao",
+    "passo_ligeiro",
+    "escudo_de_fe",
+    "pericia_com_martelo",
+    "devocao"
+   ],
+   "caminhos": [],
+   "kit": []
+  },
+  {
+   "id": "arqueiro",
+   "nome": "Arqueiro",
+   "etapa": 1,
+   "base": "aprendiz",
+   "conceito": "Classe base de longa distância. Passivas de alcance e precisão, reforços temporários e tiros de alvo único com o arco.",
+   "vida": 10.5,
+   "armas": [
+    "faca",
+    "adaga",
+    "arco"
+   ],
+   "bonus": [
+    "destreza",
+    "agilidade",
+    "destreza",
+    "vitalidade",
+    "agilidade",
+    "destreza",
+    "agilidade",
+    "destreza",
+    "destreza",
+    "agilidade",
+    "destreza",
+    "vitalidade",
+    "agilidade",
+    "destreza",
+    "forca"
+   ],
+   "assinatura": "",
+   "habilidades": [
+    "tiro_focado",
+    "tiro_duplo",
+    "chuva_de_flechas",
+    "concentracao",
+    "recuo",
+    "olho_treinado",
+    "braco_longo"
+   ],
+   "caminhos": [],
+   "kit": []
+  },
+  {
+   "id": "cavaleiro",
+   "nome": "Cavaleiro",
+   "etapa": 2,
+   "base": "espadachim",
+   "conceito": "Evolução do espadachim num guerreiro especialista em várias armas. Dano alto, ataques velozes e valorização do estilo de luta. A mais balanceada do Espadachim.",
+   "vida": 14,
+   "armas": [
+    "espada_1m",
+    "espada_2m",
+    "machado_1m",
+    "martelo_1m",
+    "faca",
+    "lanca_1m",
+    "lanca_2m"
+   ],
+   "bonus": [
+    "forca",
+    "agilidade",
+    "vitalidade",
+    "forca",
+    "agilidade",
+    "forca",
+    "agilidade",
+    "vitalidade",
+    "forca",
+    "agilidade",
+    "forca",
+    "agilidade",
+    "vitalidade",
+    "forca",
+    "agilidade",
+    "forca",
+    "agilidade",
+    "vitalidade",
+    "forca",
+    "agilidade"
+   ],
+   "assinatura": "impeto",
+   "habilidades": [
+    "ordem_de_ataque",
+    "mestre_de_armas",
+    "romper",
+    "estandarte",
+    "montaria"
+   ],
+   "caminhos": [
+    {
+     "arma": "Espada e escudo pesado",
+     "estilo": "moderado: responde a quem ataca",
+     "habilidades": [
+      "contragolpe",
+      "meia_lua"
+     ]
+    },
+    {
+     "arma": "Espada de duas mãos",
+     "estilo": "veloz e potente, mas frágil",
+     "habilidades": [
+      "cadencia",
+      "redemoinho",
+      "golpe_final"
+     ]
+    },
+    {
+     "arma": "Lança e escudo",
+     "estilo": "moderado, com mais distância",
+     "habilidades": [
+      "muralha_de_lancas",
+      "fileira"
+     ]
+    },
+    {
+     "arma": "Lança de duas mãos",
+     "estilo": "potente e resistente, mais lenta; a pé ou montado",
+     "habilidades": [
+      "justa",
+      "atropelar"
+     ]
+    }
+   ],
+   "kit": [
+    "impeto",
+    "ordem_de_ataque",
+    "mestre_de_armas",
+    "romper",
+    "cadencia",
+    "redemoinho",
+    "golpe_final",
+    "estandarte"
+   ]
+  },
+  {
+   "id": "templario",
+   "nome": "Templário",
+   "etapa": 2,
+   "base": "espadachim",
+   "conceito": "A devoção do espadachim em defender os companheiros. Alta resistência e proteção, com cura, reforço e dano sagrado. Pode virar a devoção em ataque com armas de duas mãos ou com o próprio escudo. A maior defesa do Espadachim.",
+   "vida": 14,
+   "armas": [
+    "espada_1m",
+    "espada_2m",
+    "machado_1m",
+    "martelo_1m",
+    "faca",
+    "lanca_1m",
+    "lanca_2m",
+    "martelo_2m"
+   ],
+   "bonus": [
+    "vitalidade",
+    "forca",
+    "graca",
+    "vitalidade",
+    "vitalidade",
+    "vitalidade",
+    "forca",
+    "graca",
+    "vitalidade",
+    "vitalidade",
+    "vitalidade",
+    "forca",
+    "graca",
+    "vitalidade",
+    "vitalidade",
+    "vitalidade",
+    "forca",
+    "graca",
+    "vitalidade",
+    "vitalidade"
+   ],
+   "assinatura": "pavio",
+   "habilidades": [
+    "luz_da_lampada",
+    "vigilia",
+    "juramento",
+    "mao_que_levanta",
+    "arma_consagrada"
+   ],
+   "caminhos": [
+    {
+     "arma": "Espada e escudo",
+     "estilo": "defesa e ataque com o escudo",
+     "habilidades": [
+      "postura_de_escudo",
+      "pancada_de_escudo",
+      "lancar_escudo"
+     ]
+    },
+    {
+     "arma": "Martelo e escudo",
+     "estilo": "abre a guarda do inimigo",
+     "habilidades": [
+      "quebra_elmo"
+     ]
+    },
+    {
+     "arma": "Martelo de duas mãos",
+     "estilo": "a devoção virada em ataque",
+     "habilidades": [
+      "martelo_da_promessa",
+      "roda_de_ferro"
+     ]
+    }
+   ],
+   "kit": [
+    "pavio",
+    "luz_da_lampada",
+    "vigilia",
+    "juramento",
+    "mao_que_levanta",
+    "postura_de_escudo",
+    "pancada_de_escudo",
+    "quebra_elmo"
+   ]
+  },
+  {
+   "id": "mercenario",
+   "nome": "Mercenário",
+   "etapa": 2,
+   "base": "espadachim",
+   "conceito": "O desprendimento das obrigações do espadachim. Armas leves, reforço de concentração, dano alto, duas armas ao mesmo tempo, truques de arremesso e venenos. Usa escudo leve, mas sem habilidades para ele. A maior velocidade do Espadachim.",
+   "vida": 14,
+   "armas": [
+    "espada_1m",
+    "espada_2m",
+    "machado_1m",
+    "martelo_1m",
+    "faca",
+    "lanca_1m",
+    "lanca_2m",
+    "adaga"
+   ],
+   "bonus": [
+    "agilidade",
+    "destreza",
+    "agilidade",
+    "forca",
+    "agilidade",
+    "agilidade",
+    "destreza",
+    "agilidade",
+    "forca",
+    "agilidade",
+    "agilidade",
+    "destreza",
+    "agilidade",
+    "forca",
+    "agilidade",
+    "agilidade",
+    "destreza",
+    "agilidade",
+    "forca",
+    "agilidade"
+   ],
+   "assinatura": "contrato",
+   "habilidades": [
+    "duas_armas",
+    "sangue_frio",
+    "lamina_envenenada",
+    "faca_de_arremesso",
+    "poeira_nos_olhos",
+    "passo_de_lado"
+   ],
+   "caminhos": [
+    {
+     "arma": "Duas lâminas",
+     "estilo": "ataque sem parar",
+     "habilidades": [
+      "cem_cortes",
+      "cruzada"
+     ]
+    },
+    {
+     "arma": "Uma lâmina e a mão livre",
+     "estilo": "truques e venenos",
+     "habilidades": [
+      "ponto_cego",
+      "punhado_de_facas"
+     ]
+    }
+   ],
+   "kit": [
+    "contrato",
+    "duas_armas",
+    "sangue_frio",
+    "lamina_envenenada",
+    "poeira_nos_olhos",
+    "cem_cortes",
+    "cruzada",
+    "passo_de_lado"
+   ]
+  },
+  {
+   "id": "ferreiro",
+   "nome": "Ferreiro",
+   "etapa": 2,
+   "base": "espadachim",
+   "conceito": "A vontade de aprender a arte da forja para dominar as armas. Reforços de ataque, redução de defesa ou velocidade do inimigo e dano alto com machados e martelos. A maior força do Espadachim. Pode criar armas.",
+   "vida": 14,
+   "armas": [
+    "espada_1m",
+    "espada_2m",
+    "machado_1m",
+    "martelo_1m",
+    "faca",
+    "lanca_1m",
+    "lanca_2m",
+    "machado_2m",
+    "martelo_2m"
+   ],
+   "bonus": [
+    "forca",
+    "vitalidade",
+    "forca",
+    "forca",
+    "destreza",
+    "forca",
+    "vitalidade",
+    "forca",
+    "forca",
+    "destreza",
+    "forca",
+    "vitalidade",
+    "forca",
+    "forca",
+    "destreza",
+    "forca",
+    "vitalidade",
+    "forca",
+    "forca",
+    "destreza"
+   ],
+   "assinatura": "tempera",
+   "habilidades": [
+    "bigorna_de_campo",
+    "amassar_armadura",
+    "couraca_remendada",
+    "brasa_viva",
+    "forjar",
+    "obra_prima"
+   ],
+   "caminhos": [
+    {
+     "arma": "Machados",
+     "estilo": "corte pesado",
+     "habilidades": [
+      "rachar",
+      "derrubada"
+     ]
+    },
+    {
+     "arma": "Martelos",
+     "estilo": "concussão: atrasa e atordoa",
+     "habilidades": [
+      "malhar",
+      "tremor"
+     ]
+    }
+   ],
+   "kit": [
+    "tempera",
+    "bigorna_de_campo",
+    "amassar_armadura",
+    "brasa_viva",
+    "rachar",
+    "derrubada",
+    "forjar",
+    "obra_prima"
+   ]
+  },
+  {
+   "id": "bruxo",
+   "nome": "Bruxo",
+   "etapa": 2,
+   "base": "mago",
+   "conceito": "A evolução mágica do mago. Novos elementos, como Raio e Gelo, e magias de área com alto dano. Conjuração mais longa e combinações que minam e destroem: água primeiro, raio depois. O maior dano em área do Mago.",
+   "vida": 8.5,
+   "armas": [
+    "faca",
+    "adaga",
+    "cajado_2m",
+    "varinha",
+    "cajado_1m"
+   ],
+   "bonus": [
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "vitalidade",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "graca",
+    "destreza",
+    "intelecto",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "vitalidade",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "graca",
+    "destreza",
+    "intelecto"
+   ],
+   "assinatura": "carga",
+   "habilidades": [
+    "diluvio",
+    "tempestade",
+    "nevasca",
+    "chao_em_brasas",
+    "anel_de_gelo",
+    "queda_do_ceu"
+   ],
+   "caminhos": [
+    {
+     "arma": "Cajado de duas mãos",
+     "estilo": "mais força",
+     "habilidades": [
+      "fincar"
+     ]
+    },
+    {
+     "arma": "Cajado de uma mão",
+     "estilo": "mais ritmo; deixa a outra mão para um escudo leve",
+     "habilidades": [
+      "replica"
+     ]
+    }
+   ],
+   "kit": [
+    "carga",
+    "diluvio",
+    "tempestade",
+    "nevasca",
+    "chao_em_brasas",
+    "anel_de_gelo",
+    "queda_do_ceu",
+    "fincar"
+   ]
+  },
+  {
+   "id": "shaman",
+   "nome": "Shaman",
+   "etapa": 2,
+   "base": "mago",
+   "conceito": "A compreensão da magia como espiritualismo. Troca a magia elemental pela espiritual, com dano fantasma e até sagrado, e invoca espíritos da natureza para fortalecer a si e aos aliados. Mais reforços e vantagens para os aliados.",
+   "vida": 8.5,
+   "armas": [
+    "faca",
+    "adaga",
+    "cajado_2m",
+    "varinha",
+    "cajado_1m"
+   ],
+   "bonus": [
+    "graca",
+    "intelecto",
+    "graca",
+    "vitalidade",
+    "intelecto",
+    "graca",
+    "intelecto",
+    "graca",
+    "vitalidade",
+    "intelecto",
+    "graca",
+    "intelecto",
+    "graca",
+    "vitalidade",
+    "intelecto",
+    "graca",
+    "intelecto",
+    "graca",
+    "vitalidade",
+    "intelecto"
+   ],
+   "assinatura": "companhia",
+   "habilidades": [
+    "espirito_do_lobo",
+    "espirito_do_urso",
+    "espirito_do_falcao",
+    "espirito_do_rio",
+    "toque_fantasma",
+    "voz_dos_antigos",
+    "chamado"
+   ],
+   "caminhos": [
+    {
+     "arma": "Cajado de uma mão",
+     "estilo": "espíritos mais longos",
+     "habilidades": [
+      "totem"
+     ]
+    },
+    {
+     "arma": "Faca ou adaga",
+     "estilo": "de perto, com o espírito em si mesmo",
+     "habilidades": [
+      "corte_da_alma"
+     ]
+    }
+   ],
+   "kit": [
+    "companhia",
+    "espirito_do_lobo",
+    "espirito_do_urso",
+    "espirito_do_falcao",
+    "espirito_do_rio",
+    "toque_fantasma",
+    "voz_dos_antigos",
+    "chamado"
+   ]
+  },
+  {
+   "id": "feiticeiro",
+   "nome": "Feiticeiro",
+   "etapa": 2,
+   "base": "mago",
+   "conceito": "A manipulação completa da magia. Magias mais complexas, de alvo único, com os elementos primordiais e efeitos adicionais. O maior dano mágico em um alvo.",
+   "vida": 8.5,
+   "armas": [
+    "faca",
+    "adaga",
+    "cajado_2m",
+    "varinha",
+    "cajado_1m"
+   ],
+   "bonus": [
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "intelecto",
+    "destreza"
+   ],
+   "assinatura": "afinidade",
+   "habilidades": [
+    "labareda",
+    "espinho_de_pedra",
+    "lamina_de_ar",
+    "afogar",
+    "confluencia",
+    "foco_absoluto"
+   ],
+   "caminhos": [
+    {
+     "arma": "Cajados",
+     "estilo": "mais força por magia",
+     "habilidades": [
+      "dobrar"
+     ]
+    },
+    {
+     "arma": "Faca",
+     "estilo": "risco e troca",
+     "habilidades": [
+      "gravar"
+     ]
+    }
+   ],
+   "kit": [
+    "afinidade",
+    "labareda",
+    "espinho_de_pedra",
+    "lamina_de_ar",
+    "afogar",
+    "confluencia",
+    "foco_absoluto",
+    "dobrar"
+   ]
+  },
+  {
+   "id": "necromante",
+   "nome": "Necromante",
+   "etapa": 2,
+   "base": "mago",
+   "conceito": "O domínio sobre a magia das trevas. Magias sombrias, algumas de fogo, muitos enfraquecimentos e espíritos dos mortos que ferem e atrapalham o alvo. A mais equilibrada do Mago, e a que mais enfraquece os oponentes.",
+   "vida": 8.5,
+   "armas": [
+    "faca",
+    "adaga",
+    "cajado_2m",
+    "varinha",
+    "cajado_1m"
+   ],
+   "bonus": [
+    "intelecto",
+    "vitalidade",
+    "graca",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "vitalidade",
+    "graca",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "vitalidade",
+    "graca",
+    "intelecto",
+    "destreza",
+    "intelecto",
+    "vitalidade",
+    "graca",
+    "intelecto",
+    "destreza"
+   ],
+   "assinatura": "vela_dos_mortos",
+   "habilidades": [
+    "praga",
+    "definhar",
+    "maldicao",
+    "mao_da_cova",
+    "chamar_espirito",
+    "fogo_fatuo",
+    "colheita",
+    "pacto_sombrio"
+   ],
+   "caminhos": [
+    {
+     "arma": "Varinha",
+     "estilo": "espalha males mais depressa",
+     "habilidades": [
+      "eco"
+     ]
+    },
+    {
+     "arma": "Cajados",
+     "estilo": "espíritos mais fortes",
+     "habilidades": [
+      "procissao"
+     ]
+    }
+   ],
+   "kit": [
+    "vela_dos_mortos",
+    "praga",
+    "definhar",
+    "maldicao",
+    "mao_da_cova",
+    "chamar_espirito",
+    "fogo_fatuo",
+    "colheita"
+   ]
+  },
+  {
+   "id": "sacerdote",
+   "nome": "Sacerdote",
+   "etapa": 2,
+   "base": "clerigo",
+   "conceito": "A devoção do Clérigo. Reforços que beneficiam mais os aliados, com efeitos mais potentes. Para causar dano, orações e exorcismos sagrados.",
+   "vida": 12,
+   "armas": [
+    "faca",
+    "martelo_1m",
+    "cetro"
+   ],
+   "bonus": [
+    "graca",
+    "vitalidade",
+    "graca",
+    "intelecto",
+    "graca",
+    "intelecto",
+    "vitalidade",
+    "graca",
+    "destreza",
+    "intelecto",
+    "graca",
+    "vitalidade",
+    "graca",
+    "intelecto",
+    "graca",
+    "intelecto",
+    "vitalidade",
+    "graca",
+    "destreza",
+    "intelecto"
+   ],
+   "assinatura": "uncao",
+   "habilidades": [
+    "cura_em_grupo",
+    "socorro",
+    "santuario",
+    "ressuscitar",
+    "cantico",
+    "intercessao",
+    "exorcismo"
+   ],
+   "caminhos": [
+    {
+     "arma": "Martelo",
+     "estilo": "oração de perto",
+     "habilidades": [
+      "martelo_de_luz"
+     ]
+    },
+    {
+     "arma": "Cetro (sugestão)",
+     "estilo": "cura mais forte",
+     "habilidades": [
+      "halo"
+     ]
+    }
+   ],
+   "kit": [
+    "uncao",
+    "cura_em_grupo",
+    "socorro",
+    "santuario",
+    "ressuscitar",
+    "cantico",
+    "intercessao",
+    "exorcismo"
+   ]
+  },
+  {
+   "id": "druida",
+   "nome": "Druida",
+   "etapa": 2,
+   "base": "clerigo",
+   "conceito": "A comunhão do Clérigo com a natureza. Reforços diferentes, espíritos da natureza, fauna e flora, e também habilidades ativas com martelos.",
+   "vida": 12,
+   "armas": [
+    "faca",
+    "martelo_1m",
+    "cetro"
+   ],
+   "bonus": [
+    "graca",
+    "vitalidade",
+    "forca",
+    "intelecto",
+    "graca",
+    "graca",
+    "vitalidade",
+    "forca",
+    "intelecto",
+    "graca",
+    "graca",
+    "vitalidade",
+    "forca",
+    "intelecto",
+    "graca",
+    "graca",
+    "vitalidade",
+    "forca",
+    "intelecto",
+    "graca"
+   ],
+   "assinatura": "semente",
+   "habilidades": [
+    "bosque",
+    "pele_de_casca",
+    "raizes",
+    "enxame",
+    "passo_do_cervo",
+    "flor_de_cura"
+   ],
+   "caminhos": [
+    {
+     "arma": "Martelo",
+     "estilo": "a força da mata",
+     "habilidades": [
+      "tronco",
+      "abalar_a_terra"
+     ]
+    },
+    {
+     "arma": "Cetro (sugestão)",
+     "estilo": "plantas de mais longe",
+     "habilidades": [
+      "trepadeira"
+     ]
+    }
+   ],
+   "kit": [
+    "semente",
+    "bosque",
+    "pele_de_casca",
+    "raizes",
+    "enxame",
+    "passo_do_cervo",
+    "tronco",
+    "abalar_a_terra"
+   ]
+  },
+  {
+   "id": "monge",
+   "nome": "Monge",
+   "etapa": 2,
+   "base": "clerigo",
+   "conceito": "A resolução do Clérigo. Mais habilidades de dano e reforços próprios, com martelos e soqueiras.",
+   "vida": 12,
+   "armas": [
+    "faca",
+    "martelo_1m",
+    "cetro",
+    "soqueiras"
+   ],
+   "bonus": [
+    "agilidade",
+    "forca",
+    "agilidade",
+    "vitalidade",
+    "forca",
+    "agilidade",
+    "forca",
+    "agilidade",
+    "vitalidade",
+    "forca",
+    "agilidade",
+    "forca",
+    "agilidade",
+    "vitalidade",
+    "forca",
+    "agilidade",
+    "forca",
+    "agilidade",
+    "vitalidade",
+    "forca"
+   ],
+   "assinatura": "resolucao",
+   "habilidades": [
+    "punho_aceso",
+    "corpo_de_rocha",
+    "palma_aberta",
+    "mil_passos",
+    "toque_do_silencio",
+    "folego_curto"
+   ],
+   "caminhos": [
+    {
+     "arma": "Soqueiras",
+     "estilo": "sequência rápida",
+     "habilidades": [
+      "sequencia_de_tres",
+      "varrida"
+     ]
+    },
+    {
+     "arma": "Martelo",
+     "estilo": "golpes que ecoam",
+     "habilidades": [
+      "sino",
+      "queda_do_martelo"
+     ]
+    }
+   ],
+   "kit": [
+    "resolucao",
+    "punho_aceso",
+    "corpo_de_rocha",
+    "palma_aberta",
+    "mil_passos",
+    "folego_curto",
+    "sequencia_de_tres",
+    "varrida"
+   ]
+  },
+  {
+   "id": "oraculo",
+   "nome": "Oráculo",
+   "etapa": 2,
+   "base": "clerigo",
+   "conceito": "A preparação do Clérigo. Enfraquecimentos que atrapalham os oponentes e ajudam os aliados, com dano sagrado, fantasma e de trevas.",
+   "vida": 12,
+   "armas": [
+    "faca",
+    "martelo_1m",
+    "cetro"
+   ],
+   "bonus": [
+    "intelecto",
+    "graca",
+    "destreza",
+    "intelecto",
+    "graca",
+    "intelecto",
+    "graca",
+    "destreza",
+    "intelecto",
+    "graca",
+    "intelecto",
+    "graca",
+    "destreza",
+    "intelecto",
+    "graca",
+    "intelecto",
+    "graca",
+    "destreza",
+    "intelecto",
+    "graca"
+   ],
+   "assinatura": "pressagio",
+   "habilidades": [
+    "mau_pressagio",
+    "veu_rasgado",
+    "fardo",
+    "visao",
+    "sussurro",
+    "sentenca",
+    "luz_revelada"
+   ],
+   "caminhos": [
+    {
+     "arma": "Martelo",
+     "estilo": "a sentença de perto",
+     "habilidades": [
+      "veredito"
+     ]
+    },
+    {
+     "arma": "Cetro (sugestão)",
+     "estilo": "males de mais longe",
+     "habilidades": [
+      "olho_aberto"
+     ]
+    }
+   ],
+   "kit": [
+    "pressagio",
+    "mau_pressagio",
+    "veu_rasgado",
+    "fardo",
+    "visao",
+    "sussurro",
+    "sentenca",
+    "luz_revelada"
+   ]
+  },
+  {
+   "id": "cacador",
+   "nome": "Caçador",
+   "etapa": 2,
+   "base": "arqueiro",
+   "conceito": "A experiência do arqueiro. Danos maiores e reforços contra tipos de criatura. \"Captura\" a essência dos monstros para melhorar as próprias habilidades. Também captura monstros para o Domador usar.",
+   "vida": 10.5,
+   "armas": [
+    "faca",
+    "adaga",
+    "arco"
+   ],
+   "bonus": [
+    "destreza",
+    "agilidade",
+    "destreza",
+    "vitalidade",
+    "forca",
+    "destreza",
+    "agilidade",
+    "destreza",
+    "vitalidade",
+    "forca",
+    "destreza",
+    "agilidade",
+    "destreza",
+    "vitalidade",
+    "forca",
+    "destreza",
+    "agilidade",
+    "destreza",
+    "vitalidade",
+    "forca"
+   ],
+   "assinatura": "essencia",
+   "habilidades": [
+    "trofeus",
+    "flecha_farpada",
+    "ponta_preparada",
+    "laco_no_chao",
+    "tiro_de_abate",
+    "capturar"
+   ],
+   "caminhos": [
+    {
+     "arma": "Arco",
+     "estilo": "de longe",
+     "habilidades": [
+      "tiro_perfurante"
+     ]
+    },
+    {
+     "arma": "Faca",
+     "estilo": "de perto, para terminar",
+     "habilidades": [
+      "esfolar"
+     ]
+    }
+   ],
+   "kit": [
+    "essencia",
+    "trofeus",
+    "flecha_farpada",
+    "ponta_preparada",
+    "laco_no_chao",
+    "tiro_de_abate",
+    "capturar",
+    "tiro_perfurante"
+   ]
+  },
+  {
+   "id": "atirador",
+   "nome": "Atirador",
+   "etapa": 2,
+   "base": "arqueiro",
+   "conceito": "A evolução do arqueiro. Velocidade, precisão e dano alto em um alvo, com reforços que melhoram ainda mais as habilidades.",
+   "vida": 10.5,
+   "armas": [
+    "faca",
+    "adaga",
+    "arco"
+   ],
+   "bonus": [
+    "destreza",
+    "agilidade",
+    "destreza",
+    "vitalidade",
+    "agilidade",
+    "destreza",
+    "agilidade",
+    "destreza",
+    "graca",
+    "agilidade",
+    "destreza",
+    "agilidade",
+    "destreza",
+    "vitalidade",
+    "agilidade",
+    "destreza",
+    "agilidade",
+    "destreza",
+    "graca",
+    "agilidade"
+   ],
+   "assinatura": "mira_cravada",
+   "habilidades": [
+    "rajada",
+    "mao_leve",
+    "respirar_fundo",
+    "tiro_de_misericordia",
+    "tiro_certeiro",
+    "ponto_fraco"
+   ],
+   "caminhos": [
+    {
+     "arma": "Arco",
+     "estilo": "a única arma com caminho próprio",
+     "habilidades": [
+      "flecha_longa"
+     ]
+    }
+   ],
+   "kit": [
+    "mira_cravada",
+    "rajada",
+    "mao_leve",
+    "respirar_fundo",
+    "tiro_de_misericordia",
+    "tiro_certeiro",
+    "ponto_fraco",
+    "flecha_longa"
+   ]
+  },
+  {
+   "id": "domador",
+   "nome": "Domador",
+   "etapa": 2,
+   "base": "arqueiro",
+   "conceito": "O controle do arqueiro sobre as criaturas capturadas. Em vez de caçá-las, usa as criaturas para atacar. Melhora o controle de bando, deixa monstros mais dóceis e os vira uns contra os outros.",
+   "vida": 10.5,
+   "armas": [
+    "faca",
+    "adaga",
+    "arco"
+   ],
+   "bonus": [
+    "destreza",
+    "graca",
+    "vitalidade",
+    "destreza",
+    "intelecto",
+    "destreza",
+    "graca",
+    "vitalidade",
+    "destreza",
+    "intelecto",
+    "destreza",
+    "graca",
+    "vitalidade",
+    "destreza",
+    "intelecto",
+    "destreza",
+    "graca",
+    "vitalidade",
+    "destreza",
+    "intelecto"
+   ],
+   "assinatura": "vinculo",
+   "habilidades": [
+    "atacar",
+    "guarda",
+    "acalmar",
+    "virar",
+    "alvoroco",
+    "racao"
+   ],
+   "caminhos": [
+    {
+     "arma": "Arco",
+     "estilo": "atira junto com a criatura",
+     "habilidades": [
+      "flecha_de_sinal"
+     ]
+    },
+    {
+     "arma": "Faca",
+     "estilo": "luta ao lado dela",
+     "habilidades": [
+      "dois_contra_um"
+     ]
+    }
+   ],
+   "kit": [
+    "vinculo",
+    "atacar",
+    "guarda",
+    "acalmar",
+    "virar",
+    "alvoroco",
+    "racao",
+    "flecha_de_sinal"
+   ]
+  },
+  {
+   "id": "armadilheiro",
+   "nome": "Armadilheiro",
+   "etapa": 2,
+   "base": "arqueiro",
+   "conceito": "A versatilidade do arqueiro. Armadilhas de vários tipos, para enfraquecer, ferir em área ou em um alvo só, de acordo com o terreno, e o arco usado com precisão para fazer os alvos sofrerem.",
+   "vida": 10.5,
+   "armas": [
+    "faca",
+    "adaga",
+    "arco"
+   ],
+   "bonus": [
+    "destreza",
+    "intelecto",
+    "destreza",
+    "agilidade",
+    "vitalidade",
+    "destreza",
+    "intelecto",
+    "destreza",
+    "agilidade",
+    "vitalidade",
+    "destreza",
+    "intelecto",
+    "destreza",
+    "agilidade",
+    "vitalidade",
+    "destreza",
+    "intelecto",
+    "destreza",
+    "agilidade",
+    "vitalidade"
+   ],
+   "assinatura": "terreno",
+   "habilidades": [
+    "mina",
+    "estrepes",
+    "rede",
+    "poco",
+    "fumaca",
+    "campo_minado"
+   ],
+   "caminhos": [
+    {
+     "arma": "Arco",
+     "estilo": "precisão para fazer sofrer",
+     "habilidades": [
+      "tiro_nos_tendoes",
+      "tiro_de_gatilho"
+     ]
+    }
+   ],
+   "kit": [
+    "terreno",
+    "mina",
+    "estrepes",
+    "rede",
+    "poco",
+    "fumaca",
+    "campo_minado",
+    "tiro_nos_tendoes"
+   ]
+  }
+ ],
+ "habilidades": [
+  {
+   "id": "golpe_pesado",
+   "nome": "Golpe Pesado",
+   "texto": "Pancada forte em um alvo.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     8.0,
+     12.0
+    ],
+    "recarga": [
+     5.0,
+     5.0
+    ],
+    "poder": [
+     1.9,
+     2.8
+    ]
+   }
+  },
+  {
+   "id": "investida",
+   "nome": "Investida",
+   "texto": "Fecha a distância e atordoa.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     8.0,
+     10.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "poder": [
+     1.2,
+     1.6
+    ],
+    "atordoa": [
+     0.5,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "corte_amplo",
+   "nome": "Corte Amplo",
+   "texto": "Acerta até 5 inimigos à frente.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     10.0,
+     14.0
+    ],
+    "recarga": [
+     5.0,
+     5.0
+    ],
+    "poder": [
+     1.2,
+     1.8
+    ],
+    "alvos": [
+     5.0,
+     5.0
+    ]
+   }
+  },
+  {
+   "id": "provocar",
+   "nome": "Provocar",
+   "texto": "Chama até 3 monstros para si.",
+   "tipo": "provocar",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     5.0,
+     5.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "alvos": [
+     3.0,
+     3.0
+    ],
+    "duracao": [
+     5.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "firmeza",
+   "nome": "Firmeza",
+   "texto": "Sofre menos dano por 8 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     12.0
+    ],
+    "recarga": [
+     25.0,
+     25.0
+    ],
+    "duracao": [
+     8.0,
+     8.0
+    ],
+    "dano_sofrido": [
+     -0.15,
+     -0.35
+    ]
+   }
+  },
+  {
+   "id": "pericia_com_armas",
+   "nome": "Perícia com Armas",
+   "texto": "Mais dano com qualquer arma da classe.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "reforca_dano": [
+     0.03,
+     0.15
+    ]
+   }
+  },
+  {
+   "id": "folego_de_batalha",
+   "nome": "Fôlego de Batalha",
+   "texto": "Cada inimigo morto devolve vida.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "vida_por_morte": [
+     0.03,
+     0.07
+    ]
+   }
+  },
+  {
+   "id": "chama",
+   "nome": "Chama",
+   "texto": "Fogo em um alvo. Deixa Em brasa.",
+   "tipo": "golpe",
+   "elemento": "fogo",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     17.0
+    ],
+    "recarga": [
+     1.0,
+     1.0
+    ],
+    "conjuracao": [
+     1.8,
+     1.8
+    ],
+    "poder": [
+     2.0,
+     3.0
+    ]
+   }
+  },
+  {
+   "id": "jato_de_agua",
+   "nome": "Jato de Água",
+   "texto": "Água em um alvo: atrasa e deixa Molhado.",
+   "tipo": "golpe",
+   "elemento": "agua",
+   "magica": false,
+   "valores": {
+    "energia": [
+     8.0,
+     12.0
+    ],
+    "recarga": [
+     1.0,
+     1.0
+    ],
+    "conjuracao": [
+     1.4,
+     1.4
+    ],
+    "poder": [
+     1.5,
+     2.1
+    ],
+    "lentidao": [
+     0.2,
+     0.4
+    ],
+    "lentidao_dura": [
+     4.0,
+     4.0
+    ]
+   }
+  },
+  {
+   "id": "estaca_de_pedra",
+   "nome": "Estaca de Pedra",
+   "texto": "Terra em um alvo: fere e atordoa.",
+   "tipo": "golpe",
+   "elemento": "terra",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     7.0,
+     7.0
+    ],
+    "conjuracao": [
+     1.5,
+     1.5
+    ],
+    "poder": [
+     1.7,
+     2.4
+    ],
+    "atordoa": [
+     0.6,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "sopro",
+   "nome": "Sopro",
+   "texto": "Vento em até 4 alvos. Se um deles está Em brasa, o fogo passa para os outros.",
+   "tipo": "golpe",
+   "elemento": "vento",
+   "magica": false,
+   "valores": {
+    "energia": [
+     11.0,
+     15.0
+    ],
+    "recarga": [
+     3.0,
+     3.0
+    ],
+    "conjuracao": [
+     1.1,
+     1.1
+    ],
+    "poder": [
+     1.2,
+     1.8
+    ],
+    "alvos": [
+     4.0,
+     4.0
+    ]
+   }
+  },
+  {
+   "id": "muro_de_terra",
+   "nome": "Muro de Terra",
+   "texto": "Barreira: absorve dano por 10 s e barra a passagem.",
+   "tipo": "escudo",
+   "elemento": "terra",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     20.0,
+     20.0
+    ],
+    "absorve": [
+     0.8,
+     2.0
+    ],
+    "duracao": [
+     10.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "id": "estudo_dos_elementos",
+   "nome": "Estudo dos Elementos",
+   "texto": "Mais dano mágico.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "reforca_dano": [
+     0.02,
+     0.1
+    ]
+   }
+  },
+  {
+   "id": "mente_calma",
+   "nome": "Mente Calma",
+   "texto": "Energia volta mais depressa.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "energia_por_segundo": [
+     0.1,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "cura",
+   "nome": "Cura",
+   "texto": "Cura uma pessoa.",
+   "tipo": "cura",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     18.0
+    ],
+    "recarga": [
+     3.0,
+     3.0
+    ],
+    "conjuracao": [
+     1.0,
+     1.0
+    ],
+    "cura": [
+     1.6,
+     2.8
+    ]
+   }
+  },
+  {
+   "id": "luz_ferina",
+   "nome": "Luz Ferina",
+   "texto": "Seta de luz em um alvo.",
+   "tipo": "golpe",
+   "elemento": "sagrado",
+   "magica": true,
+   "valores": {
+    "energia": [
+     9.0,
+     13.0
+    ],
+    "recarga": [
+     1.5,
+     1.5
+    ],
+    "conjuracao": [
+     1.3,
+     1.3
+    ],
+    "poder": [
+     1.6,
+     2.4
+    ]
+   }
+  },
+  {
+   "id": "bencao",
+   "nome": "Bênção",
+   "texto": "Mais dano para o grupo por 5 min.",
+   "tipo": "reforco_do_grupo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     20.0,
+     20.0
+    ],
+    "recarga": [
+     2.0,
+     2.0
+    ],
+    "duracao": [
+     300.0,
+     300.0
+    ],
+    "reforca_dano": [
+     0.04,
+     0.1
+    ]
+   }
+  },
+  {
+   "id": "passo_ligeiro",
+   "nome": "Passo Ligeiro",
+   "texto": "Mais velocidade para o grupo por 3 min.",
+   "tipo": "reforco_do_grupo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     16.0,
+     16.0
+    ],
+    "recarga": [
+     2.0,
+     2.0
+    ],
+    "duracao": [
+     180.0,
+     180.0
+    ],
+    "velocidade": [
+     0.03,
+     0.08
+    ]
+   }
+  },
+  {
+   "id": "escudo_de_fe",
+   "nome": "Escudo de Fé",
+   "texto": "Absorve dano em um aliado.",
+   "tipo": "escudo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     20.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "absorve": [
+     1.2,
+     2.4
+    ],
+    "duracao": [
+     12.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "pericia_com_martelo",
+   "nome": "Perícia com Martelo",
+   "texto": "Mais dano com martelos.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "reforca_dano": [
+     0.03,
+     0.15
+    ]
+   }
+  },
+  {
+   "id": "devocao",
+   "nome": "Devoção",
+   "texto": "Cura mais forte e energia mais rápida.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "reforca_cura": [
+     0.04,
+     0.2
+    ],
+    "energia_por_segundo": [
+     0.05,
+     0.25
+    ]
+   }
+  },
+  {
+   "id": "tiro_focado",
+   "nome": "Tiro Focado",
+   "texto": "Flecha pesada em um alvo.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     7.0,
+     10.0
+    ],
+    "recarga": [
+     5.0,
+     5.0
+    ],
+    "poder": [
+     1.7,
+     2.3
+    ]
+   }
+  },
+  {
+   "id": "tiro_duplo",
+   "nome": "Tiro Duplo",
+   "texto": "Duas flechas seguidas.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     6.0,
+     9.0
+    ],
+    "recarga": [
+     4.0,
+     4.0
+    ],
+    "poder": [
+     1.4,
+     1.8
+    ]
+   }
+  },
+  {
+   "id": "chuva_de_flechas",
+   "nome": "Chuva de Flechas",
+   "texto": "Acerta até 6 em área.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "poder": [
+     1.0,
+     1.6
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "concentracao",
+   "nome": "Concentração",
+   "texto": "Mais dano por 30 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     12.0
+    ],
+    "recarga": [
+     30.0,
+     30.0
+    ],
+    "duracao": [
+     30.0,
+     30.0
+    ],
+    "reforca_dano": [
+     0.04,
+     0.12
+    ]
+   }
+  },
+  {
+   "id": "recuo",
+   "nome": "Recuo",
+   "texto": "Salta 4 m para trás.",
+   "tipo": "recuo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     8.0,
+     8.0
+    ],
+    "recarga": [
+     12.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "olho_treinado",
+   "nome": "Olho Treinado",
+   "texto": "Mais precisão e mais chance de crítico.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "critico": [
+     0.01,
+     0.05
+    ],
+    "reforca_dano": [
+     0.02,
+     0.08
+    ]
+   }
+  },
+  {
+   "id": "braco_longo",
+   "nome": "Braço Longo",
+   "texto": "Mais alcance com o arco: de 1 a 3 células.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "impeto",
+   "nome": "Ímpeto",
+   "texto": "Cada acerto junta 1 ponto, até 10. O golpe de arma gasta tudo e sai mais forte.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "dano_por_impeto": [
+     0.01,
+     0.03
+    ]
+   }
+  },
+  {
+   "id": "ordem_de_ataque",
+   "nome": "Ordem de Ataque",
+   "texto": "O grupo inteiro bate mais por 15 s.",
+   "tipo": "reforco_do_grupo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     16.0,
+     16.0
+    ],
+    "recarga": [
+     40.0,
+     40.0
+    ],
+    "duracao": [
+     15.0,
+     15.0
+    ],
+    "reforca_dano": [
+     0.05,
+     0.15
+    ]
+   }
+  },
+  {
+   "id": "mestre_de_armas",
+   "nome": "Mestre de Armas",
+   "texto": "Trocar de arma na luta não gasta o Ímpeto. Bate mais com todas elas.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "reforca_dano": [
+     0.01,
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "romper",
+   "nome": "Romper",
+   "texto": "Quebra a guarda do inimigo e interrompe o golpe que ele prepara.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "estandarte",
+   "nome": "Estandarte",
+   "texto": "Ninguém do grupo é empurrado perto dele por 10 s.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "montaria",
+   "nome": "Montaria",
+   "texto": "Luta montado com lança: mais alcance e velocidade, sem esquiva.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "contragolpe",
+   "nome": "Contragolpe",
+   "texto": "Responde ao golpe que o escudo aparou.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     8.0,
+     11.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.9,
+     2.8
+    ]
+   }
+  },
+  {
+   "id": "meia_lua",
+   "nome": "Meia-Lua",
+   "texto": "Acerta até 6 à frente.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     6.0,
+     6.0
+    ],
+    "poder": [
+     1.4,
+     2.2
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "cadencia",
+   "nome": "Cadência",
+   "texto": "Golpes mais rápidos por 30 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     14.0
+    ],
+    "recarga": [
+     30.0,
+     30.0
+    ],
+    "duracao": [
+     30.0,
+     30.0
+    ],
+    "velocidade": [
+     0.1,
+     0.3
+    ]
+   }
+  },
+  {
+   "id": "redemoinho",
+   "nome": "Redemoinho",
+   "texto": "Gira e acerta até 8 em volta.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.5,
+     2.3
+    ],
+    "alvos": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "golpe_final",
+   "nome": "Golpe Final",
+   "texto": "Cresce 50% em alvo com menos de 30% da vida.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     20.0
+    ],
+    "recarga": [
+     11.0,
+     11.0
+    ],
+    "poder": [
+     2.6,
+     3.8
+    ],
+    "ganho_alvo_ferido": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "muralha_de_lancas",
+   "nome": "Muralha de Lanças",
+   "texto": "Segura e fere até 5 que chegam.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "poder": [
+     1.3,
+     1.9
+    ],
+    "alvos": [
+     5.0,
+     5.0
+    ]
+   }
+  },
+  {
+   "id": "fileira",
+   "nome": "Fileira",
+   "texto": "Atravessa 4 em linha.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     7.0,
+     7.0
+    ],
+    "poder": [
+     1.4,
+     2.1
+    ],
+    "alvos": [
+     4.0,
+     4.0
+    ]
+   }
+  },
+  {
+   "id": "justa",
+   "nome": "Justa",
+   "texto": "Avança e fura; montado, vem de mais longe.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "poder": [
+     2.5,
+     3.8
+    ]
+   }
+  },
+  {
+   "id": "atropelar",
+   "nome": "Atropelar",
+   "texto": "Abre caminho pelo bando.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "poder": [
+     1.3,
+     2.0
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "pavio",
+   "nome": "Pavio",
+   "texto": "Uma lâmpada enche quando ele sofre dano no lugar dos outros. Cheia, cura quem está perto (com escudo) ou queima os inimigos (sem escudo).",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "luz_da_lampada",
+   "nome": "Luz da Lâmpada",
+   "texto": "Chama até 8 monstros para si.",
+   "tipo": "provocar",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     12.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "alvos": [
+     8.0,
+     8.0
+    ],
+    "duracao": [
+     6.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "id": "vigilia",
+   "nome": "Vigília",
+   "texto": "O grupo sofre menos dano por 10 s.",
+   "tipo": "reforco_do_grupo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     20.0,
+     20.0
+    ],
+    "recarga": [
+     30.0,
+     30.0
+    ],
+    "duracao": [
+     10.0,
+     10.0
+    ],
+    "dano_sofrido": [
+     -0.05,
+     -0.15
+    ]
+   }
+  },
+  {
+   "id": "juramento",
+   "nome": "Juramento",
+   "texto": "Toma para si parte do dano de um aliado.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "mao_que_levanta",
+   "nome": "Mão que Levanta",
+   "texto": "Cura pequena em um aliado ou em si.",
+   "tipo": "cura",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "cura": [
+     1.0,
+     1.8
+    ]
+   }
+  },
+  {
+   "id": "arma_consagrada",
+   "nome": "Arma Consagrada",
+   "texto": "A arma causa dano sagrado por 30 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "sagrado",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     14.0
+    ],
+    "recarga": [
+     30.0,
+     30.0
+    ],
+    "duracao": [
+     30.0,
+     30.0
+    ],
+    "reforca_dano": [
+     0.04,
+     0.12
+    ]
+   }
+  },
+  {
+   "id": "postura_de_escudo",
+   "nome": "Postura de Escudo",
+   "texto": "Sofre menos dano enquanto usa escudo.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "dano_sofrido": [
+     -0.08,
+     -0.3
+    ]
+   }
+  },
+  {
+   "id": "pancada_de_escudo",
+   "nome": "Pancada de Escudo",
+   "texto": "Atordoa quem está perto.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     8.0,
+     10.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.0,
+     1.5
+    ],
+    "atordoa": [
+     1.0,
+     2.0
+    ]
+   }
+  },
+  {
+   "id": "lancar_escudo",
+   "nome": "Lançar Escudo",
+   "texto": "O escudo voa, acerta até 3 e volta.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     15.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.3,
+     2.0
+    ],
+    "alvos": [
+     3.0,
+     3.0
+    ]
+   }
+  },
+  {
+   "id": "quebra_elmo",
+   "nome": "Quebra-Elmo",
+   "texto": "Deixa Exposto por 8 s.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     15.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "poder": [
+     1.6,
+     2.4
+    ],
+    "exposto": [
+     0.05,
+     0.15
+    ],
+    "exposto_dura": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "martelo_da_promessa",
+   "nome": "Martelo da Promessa",
+   "texto": "Dano sagrado grande em um alvo.",
+   "tipo": "golpe",
+   "elemento": "sagrado",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "poder": [
+     2.4,
+     3.6
+    ]
+   }
+  },
+  {
+   "id": "roda_de_ferro",
+   "nome": "Roda de Ferro",
+   "texto": "Gira e acerta até 8.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     6.0,
+     6.0
+    ],
+    "poder": [
+     1.3,
+     2.0
+    ],
+    "alvos": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "contrato",
+   "nome": "Contrato",
+   "texto": "Escolhe um alvo. Cada acerto nele deixa o próximo golpe mais rápido, até 10 vezes.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "velocidade_por_acerto_seguido": [
+     0.01,
+     0.025
+    ]
+   }
+  },
+  {
+   "id": "duas_armas",
+   "nome": "Duas Armas",
+   "texto": "Usa uma arma em cada mão. A segunda também bate.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "segunda_arma": [
+     0.15,
+     0.4
+    ]
+   }
+  },
+  {
+   "id": "sangue_frio",
+   "nome": "Sangue-Frio",
+   "texto": "Concentra: mais dano e mais crítico por 20 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     14.0
+    ],
+    "recarga": [
+     40.0,
+     40.0
+    ],
+    "duracao": [
+     20.0,
+     20.0
+    ],
+    "reforca_dano": [
+     0.05,
+     0.15
+    ]
+   }
+  },
+  {
+   "id": "lamina_envenenada",
+   "nome": "Lâmina Envenenada",
+   "texto": "Fere e envenena por 8 s.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     10.0,
+     13.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.0,
+     1.4
+    ],
+    "corrosao": [
+     0.12,
+     0.24
+    ],
+    "corrosao_dura": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "faca_de_arremesso",
+   "nome": "Faca de Arremesso",
+   "texto": "Ataque a distância, sem parar de andar.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     8.0,
+     10.0
+    ],
+    "recarga": [
+     6.0,
+     6.0
+    ],
+    "poder": [
+     1.3,
+     1.9
+    ]
+   }
+  },
+  {
+   "id": "poeira_nos_olhos",
+   "nome": "Poeira nos Olhos",
+   "texto": "O alvo erra mais por 6 s.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     8.0,
+     8.0
+    ],
+    "recarga": [
+     14.0,
+     14.0
+    ],
+    "poder": [
+     0.5,
+     0.8
+    ],
+    "enfraquece": [
+     0.1,
+     0.25
+    ],
+    "enfraquece_dura": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "passo_de_lado",
+   "nome": "Passo de Lado",
+   "texto": "Esquiva mais por 6 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     10.0,
+     10.0
+    ],
+    "recarga": [
+     20.0,
+     20.0
+    ],
+    "duracao": [
+     6.0,
+     6.0
+    ],
+    "esquiva": [
+     0.1,
+     0.3
+    ]
+   }
+  },
+  {
+   "id": "cem_cortes",
+   "nome": "Cem Cortes",
+   "texto": "Sequência muito rápida em um alvo.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     13.0,
+     17.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "poder": [
+     2.8,
+     4.2
+    ]
+   }
+  },
+  {
+   "id": "cruzada",
+   "nome": "Cruzada",
+   "texto": "Cruza os dois fios em até 3 alvos.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     11.0,
+     14.0
+    ],
+    "recarga": [
+     7.0,
+     7.0
+    ],
+    "poder": [
+     1.3,
+     2.0
+    ],
+    "alvos": [
+     3.0,
+     3.0
+    ]
+   }
+  },
+  {
+   "id": "ponto_cego",
+   "nome": "Ponto Cego",
+   "texto": "Muito mais forte pelas costas.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "poder": [
+     2.2,
+     3.4
+    ]
+   }
+  },
+  {
+   "id": "punhado_de_facas",
+   "nome": "Punhado de Facas",
+   "texto": "Facas em leque, até 4 alvos.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "poder": [
+     1.2,
+     1.8
+    ],
+    "alvos": [
+     4.0,
+     4.0
+    ]
+   }
+  },
+  {
+   "id": "tempera",
+   "nome": "Têmpera",
+   "texto": "Aquece a arma na forja de campo; cada golpe usa um pouco do calor e bate mais.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "reforca_dano": [
+     0.03,
+     0.08
+    ]
+   }
+  },
+  {
+   "id": "bigorna_de_campo",
+   "nome": "Bigorna de Campo",
+   "texto": "Afia as armas do grupo por 60 s.",
+   "tipo": "reforco_do_grupo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     20.0,
+     20.0
+    ],
+    "recarga": [
+     60.0,
+     60.0
+    ],
+    "conjuracao": [
+     1.5,
+     1.5
+    ],
+    "duracao": [
+     60.0,
+     60.0
+    ],
+    "reforca_dano": [
+     0.03,
+     0.08
+    ]
+   }
+  },
+  {
+   "id": "amassar_armadura",
+   "nome": "Amassar Armadura",
+   "texto": "Reduz a defesa: alvo Exposto por 8 s.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     15.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "poder": [
+     1.4,
+     2.1
+    ],
+    "exposto": [
+     0.05,
+     0.15
+    ],
+    "exposto_dura": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "couraca_remendada",
+   "nome": "Couraça Remendada",
+   "texto": "Escudo que absorve dano em um aliado.",
+   "tipo": "escudo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     16.0,
+     16.0
+    ],
+    "absorve": [
+     1.0,
+     2.0
+    ],
+    "duracao": [
+     12.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "brasa_viva",
+   "nome": "Brasa Viva",
+   "texto": "Joga brasa: queima por 6 s em até 4.",
+   "tipo": "golpe",
+   "elemento": "fogo",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     15.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "poder": [
+     0.6,
+     0.9
+    ],
+    "alvos": [
+     4.0,
+     4.0
+    ],
+    "corrosao": [
+     0.08,
+     0.16
+    ],
+    "corrosao_dura": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "forjar",
+   "nome": "Forjar",
+   "texto": "Cria armas. A receita, o minério e a mão dele decidem a qualidade.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "obra_prima",
+   "nome": "Obra-Prima",
+   "texto": "Uma arma criada por ele leva seu nome e um efeito escolhido.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "rachar",
+   "nome": "Rachar",
+   "texto": "Muito forte em um alvo.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     19.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "poder": [
+     2.4,
+     3.6
+    ]
+   }
+  },
+  {
+   "id": "derrubada",
+   "nome": "Derrubada",
+   "texto": "Varre até 5 à frente.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     13.0,
+     17.0
+    ],
+    "recarga": [
+     7.0,
+     7.0
+    ],
+    "poder": [
+     1.3,
+     1.9
+    ],
+    "alvos": [
+     5.0,
+     5.0
+    ]
+   }
+  },
+  {
+   "id": "malhar",
+   "nome": "Malhar",
+   "texto": "Forte em um alvo; atrasa.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     13.0,
+     17.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     2.3,
+     3.4
+    ],
+    "lentidao": [
+     0.15,
+     0.35
+    ],
+    "lentidao_dura": [
+     5.0,
+     5.0
+    ]
+   }
+  },
+  {
+   "id": "tremor",
+   "nome": "Tremor",
+   "texto": "Bate no chão: atrasa até 8.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.2,
+     1.9
+    ],
+    "alvos": [
+     8.0,
+     8.0
+    ],
+    "lentidao": [
+     0.2,
+     0.4
+    ],
+    "lentidao_dura": [
+     5.0,
+     5.0
+    ]
+   }
+  },
+  {
+   "id": "carga",
+   "nome": "Carga",
+   "texto": "Cada Chama junta 1 carga, até 5. A próxima magia grande gasta todas.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "dano_por_carga": [
+     0.05,
+     0.09
+    ]
+   }
+  },
+  {
+   "id": "diluvio",
+   "nome": "Dilúvio",
+   "texto": "Água em até 8 alvos: ficam Molhados e sofrem mais por 10 s.",
+   "tipo": "golpe",
+   "elemento": "agua",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     14.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "conjuracao": [
+     0.8,
+     0.8
+    ],
+    "poder": [
+     0.6,
+     1.0
+    ],
+    "alvos": [
+     8.0,
+     8.0
+    ],
+    "exposto": [
+     0.05,
+     0.15
+    ],
+    "exposto_dura": [
+     10.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "id": "tempestade",
+   "nome": "Tempestade",
+   "texto": "Raios em até 8 alvos. Mais forte em Molhados.",
+   "tipo": "golpe",
+   "elemento": "raio",
+   "magica": false,
+   "valores": {
+    "energia": [
+     24.0,
+     32.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "conjuracao": [
+     3.0,
+     3.0
+    ],
+    "poder": [
+     1.7,
+     2.6
+    ],
+    "alvos": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "nevasca",
+   "nome": "Nevasca",
+   "texto": "Gelo em até 8: fere e atrasa.",
+   "tipo": "golpe",
+   "elemento": "gelo",
+   "magica": false,
+   "valores": {
+    "energia": [
+     26.0,
+     34.0
+    ],
+    "recarga": [
+     14.0,
+     14.0
+    ],
+    "conjuracao": [
+     3.2,
+     3.2
+    ],
+    "poder": [
+     1.5,
+     2.3
+    ],
+    "alvos": [
+     8.0,
+     8.0
+    ],
+    "lentidao": [
+     0.3,
+     0.5
+    ],
+    "lentidao_dura": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "chao_em_brasas",
+   "nome": "Chão em Brasas",
+   "texto": "O chão queima por 6 s, em até 8 alvos.",
+   "tipo": "area_no_chao",
+   "elemento": "fogo",
+   "magica": false,
+   "valores": {
+    "energia": [
+     18.0,
+     24.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "conjuracao": [
+     1.8,
+     1.8
+    ],
+    "poder": [
+     0.35,
+     0.55
+    ],
+    "alvos": [
+     8.0,
+     8.0
+    ],
+    "duracao": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "anel_de_gelo",
+   "nome": "Anel de Gelo",
+   "texto": "Prende quem encostou.",
+   "tipo": "golpe",
+   "elemento": "gelo",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     20.0,
+     20.0
+    ],
+    "conjuracao": [
+     0.3,
+     0.3
+    ],
+    "poder": [
+     0.8,
+     1.2
+    ],
+    "alvos": [
+     8.0,
+     8.0
+    ],
+    "prende": [
+     1.5,
+     3.0
+    ]
+   }
+  },
+  {
+   "id": "queda_do_ceu",
+   "nome": "Queda do Céu",
+   "texto": "A maior magia do Bruxo; atordoa a área.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     40.0,
+     52.0
+    ],
+    "recarga": [
+     35.0,
+     35.0
+    ],
+    "conjuracao": [
+     4.5,
+     4.5
+    ],
+    "poder": [
+     3.2,
+     4.8
+    ],
+    "alvos": [
+     8.0,
+     8.0
+    ],
+    "atordoa": [
+     1.0,
+     2.0
+    ]
+   }
+  },
+  {
+   "id": "fincar",
+   "nome": "Fincar",
+   "texto": "Crava o cajado: parado, as magias de área ficam maiores.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "replica",
+   "nome": "Réplica",
+   "texto": "Repete a última magia, mais fraca, sem conjurar.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "companhia",
+   "nome": "Companhia",
+   "texto": "Cada espírito escolhe uma pessoa e anda com ela. Um espírito por pessoa, até quatro ao mesmo tempo.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "espirito_do_lobo",
+   "nome": "Espírito do Lobo",
+   "texto": "O grupo bate mais por 30 s.",
+   "tipo": "reforco_do_grupo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     18.0,
+     18.0
+    ],
+    "recarga": [
+     30.0,
+     30.0
+    ],
+    "duracao": [
+     30.0,
+     30.0
+    ],
+    "reforca_dano": [
+     0.05,
+     0.12
+    ]
+   }
+  },
+  {
+   "id": "espirito_do_urso",
+   "nome": "Espírito do Urso",
+   "texto": "O grupo sofre menos por 30 s.",
+   "tipo": "reforco_do_grupo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     18.0,
+     18.0
+    ],
+    "recarga": [
+     30.0,
+     30.0
+    ],
+    "duracao": [
+     30.0,
+     30.0
+    ],
+    "dano_sofrido": [
+     -0.04,
+     -0.12
+    ]
+   }
+  },
+  {
+   "id": "espirito_do_falcao",
+   "nome": "Espírito do Falcão",
+   "texto": "O grupo fica mais rápido por 30 s.",
+   "tipo": "reforco_do_grupo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     18.0,
+     18.0
+    ],
+    "recarga": [
+     30.0,
+     30.0
+    ],
+    "duracao": [
+     30.0,
+     30.0
+    ],
+    "velocidade": [
+     0.04,
+     0.1
+    ]
+   }
+  },
+  {
+   "id": "espirito_do_rio",
+   "nome": "Espírito do Rio",
+   "texto": "Cura aos poucos quem o recebe, por 10 s.",
+   "tipo": "cura_no_chao",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     24.0,
+     32.0
+    ],
+    "recarga": [
+     16.0,
+     16.0
+    ],
+    "conjuracao": [
+     1.5,
+     1.5
+    ],
+    "cura": [
+     0.3,
+     0.55
+    ],
+    "duracao": [
+     10.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "id": "toque_fantasma",
+   "nome": "Toque Fantasma",
+   "texto": "Dano fantasma em um alvo; passa por parte da defesa.",
+   "tipo": "golpe",
+   "elemento": "fantasma",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     1.0,
+     1.0
+    ],
+    "conjuracao": [
+     1.5,
+     1.5
+    ],
+    "poder": [
+     1.8,
+     2.7
+    ]
+   }
+  },
+  {
+   "id": "voz_dos_antigos",
+   "nome": "Voz dos Antigos",
+   "texto": "Dano sagrado em até 6.",
+   "tipo": "golpe",
+   "elemento": "sagrado",
+   "magica": false,
+   "valores": {
+    "energia": [
+     18.0,
+     24.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "conjuracao": [
+     1.8,
+     1.8
+    ],
+    "poder": [
+     1.3,
+     2.0
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "chamado",
+   "nome": "Chamado",
+   "texto": "O próximo espírito vale para o grupo inteiro.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "totem",
+   "nome": "Totem",
+   "texto": "O espírito fica preso no cajado: o alcance dele cresce.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "corte_da_alma",
+   "nome": "Corte da Alma",
+   "texto": "Golpe fantasma de perto.",
+   "tipo": "golpe",
+   "elemento": "fantasma",
+   "magica": false,
+   "valores": {
+    "energia": [
+     11.0,
+     15.0
+    ],
+    "recarga": [
+     6.0,
+     6.0
+    ],
+    "poder": [
+     2.0,
+     3.1
+    ]
+   }
+  },
+  {
+   "id": "afinidade",
+   "nome": "Afinidade",
+   "texto": "Cada magia seguida no mesmo alvo soma dano, até 10 vezes. Trocar de elemento solta um efeito a mais.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "dano_por_acerto_seguido": [
+     0.006,
+     0.014
+    ]
+   }
+  },
+  {
+   "id": "labareda",
+   "nome": "Labareda",
+   "texto": "Fogo: fere e queima por 6 s.",
+   "tipo": "golpe",
+   "elemento": "fogo",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     6.0,
+     6.0
+    ],
+    "conjuracao": [
+     1.4,
+     1.4
+    ],
+    "poder": [
+     1.6,
+     2.3
+    ],
+    "corrosao": [
+     0.1,
+     0.18
+    ],
+    "corrosao_dura": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "espinho_de_pedra",
+   "nome": "Espinho de Pedra",
+   "texto": "Terra: deixa Exposto por 10 s.",
+   "tipo": "golpe",
+   "elemento": "terra",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     15.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "conjuracao": [
+     1.0,
+     1.0
+    ],
+    "poder": [
+     1.2,
+     1.8
+    ],
+    "exposto": [
+     0.05,
+     0.15
+    ],
+    "exposto_dura": [
+     10.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "id": "lamina_de_ar",
+   "nome": "Lâmina de Ar",
+   "texto": "Vento: sai na hora, sem conjurar.",
+   "tipo": "golpe",
+   "elemento": "vento",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     15.0
+    ],
+    "recarga": [
+     6.0,
+     6.0
+    ],
+    "poder": [
+     1.6,
+     2.4
+    ]
+   }
+  },
+  {
+   "id": "afogar",
+   "nome": "Afogar",
+   "texto": "Água: atrasa e interrompe.",
+   "tipo": "golpe",
+   "elemento": "agua",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     15.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "conjuracao": [
+     1.2,
+     1.2
+    ],
+    "poder": [
+     1.6,
+     2.3
+    ],
+    "lentidao": [
+     0.25,
+     0.45
+    ],
+    "lentidao_dura": [
+     5.0,
+     5.0
+    ]
+   }
+  },
+  {
+   "id": "confluencia",
+   "nome": "Confluência",
+   "texto": "Os quatro elementos num golpe só.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     26.0,
+     34.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "conjuracao": [
+     2.6,
+     2.6
+    ],
+    "poder": [
+     3.6,
+     5.4
+    ]
+   }
+  },
+  {
+   "id": "foco_absoluto",
+   "nome": "Foco Absoluto",
+   "texto": "Mais dano por 15 s; não pode se mover.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     20.0,
+     20.0
+    ],
+    "recarga": [
+     45.0,
+     45.0
+    ],
+    "duracao": [
+     15.0,
+     15.0
+    ],
+    "reforca_dano": [
+     0.06,
+     0.15
+    ]
+   }
+  },
+  {
+   "id": "dobrar",
+   "nome": "Dobrar",
+   "texto": "A próxima magia sai duas vezes, a segunda pela metade.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "gravar",
+   "nome": "Gravar",
+   "texto": "Risca o alvo: a próxima magia nele sai sem conjurar.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "vela_dos_mortos",
+   "nome": "Vela dos Mortos",
+   "texto": "Cada mal que o alvo carrega aumenta o dano dele, até 5 males.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "dano_por_mal": [
+     0.01,
+     0.03
+    ]
+   }
+  },
+  {
+   "id": "praga",
+   "nome": "Praga",
+   "texto": "Sombra: corrói por 10 s e passa para até 4.",
+   "tipo": "golpe",
+   "elemento": "trevas",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "conjuracao": [
+     1.0,
+     1.0
+    ],
+    "poder": [
+     0.5,
+     0.8
+    ],
+    "alvos": [
+     4.0,
+     4.0
+    ],
+    "corrosao": [
+     0.12,
+     0.2
+    ],
+    "corrosao_dura": [
+     10.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "id": "definhar",
+   "nome": "Definhar",
+   "texto": "O alvo bate mais fraco por 10 s.",
+   "tipo": "golpe",
+   "elemento": "trevas",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     14.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "conjuracao": [
+     0.8,
+     0.8
+    ],
+    "poder": [
+     0.6,
+     0.9
+    ],
+    "alvos": [
+     3.0,
+     3.0
+    ],
+    "enfraquece": [
+     0.06,
+     0.18
+    ],
+    "enfraquece_dura": [
+     10.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "id": "maldicao",
+   "nome": "Maldição",
+   "texto": "Deixa Exposto por 10 s.",
+   "tipo": "golpe",
+   "elemento": "trevas",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     14.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "conjuracao": [
+     0.8,
+     0.8
+    ],
+    "poder": [
+     0.6,
+     1.0
+    ],
+    "alvos": [
+     3.0,
+     3.0
+    ],
+    "exposto": [
+     0.05,
+     0.15
+    ],
+    "exposto_dura": [
+     10.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "id": "mao_da_cova",
+   "nome": "Mão da Cova",
+   "texto": "Prende até 4 no chão.",
+   "tipo": "golpe",
+   "elemento": "trevas",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     18.0,
+     18.0
+    ],
+    "conjuracao": [
+     1.2,
+     1.2
+    ],
+    "poder": [
+     0.8,
+     1.2
+    ],
+    "alvos": [
+     4.0,
+     4.0
+    ],
+    "prende": [
+     1.5,
+     3.0
+    ]
+   }
+  },
+  {
+   "id": "chamar_espirito",
+   "nome": "Chamar Espírito",
+   "texto": "Um morto gruda no alvo: fere por 12 s e o atrasa.",
+   "tipo": "espirito",
+   "elemento": "trevas",
+   "magica": false,
+   "valores": {
+    "energia": [
+     18.0,
+     24.0
+    ],
+    "recarga": [
+     14.0,
+     14.0
+    ],
+    "conjuracao": [
+     1.2,
+     1.2
+    ],
+    "poder": [
+     0.25,
+     0.45
+    ],
+    "alvos": [
+     1.0,
+     1.0
+    ],
+    "duracao": [
+     12.0,
+     12.0
+    ],
+    "intervalo": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "fogo_fatuo",
+   "nome": "Fogo-Fátuo",
+   "texto": "Fogo sombrio em um alvo.",
+   "tipo": "golpe",
+   "elemento": "fogo",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     1.5,
+     1.5
+    ],
+    "conjuracao": [
+     1.6,
+     1.6
+    ],
+    "poder": [
+     2.4,
+     3.6
+    ]
+   }
+  },
+  {
+   "id": "colheita",
+   "nome": "Colheita",
+   "texto": "Tira a vida do alvo e devolve parte a ele.",
+   "tipo": "golpe",
+   "elemento": "trevas",
+   "magica": false,
+   "valores": {
+    "energia": [
+     16.0,
+     22.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "conjuracao": [
+     1.4,
+     1.4
+    ],
+    "poder": [
+     1.8,
+     2.7
+    ],
+    "devolve_vida": [
+     0.15,
+     0.35
+    ]
+   }
+  },
+  {
+   "id": "pacto_sombrio",
+   "nome": "Pacto Sombrio",
+   "texto": "Troca 5% da vida por mais dano durante 20 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     8.0,
+     8.0
+    ],
+    "recarga": [
+     40.0,
+     40.0
+    ],
+    "duracao": [
+     20.0,
+     20.0
+    ],
+    "reforca_dano": [
+     0.06,
+     0.15
+    ]
+   }
+  },
+  {
+   "id": "eco",
+   "nome": "Eco",
+   "texto": "O último mal lançado vale também no alvo vizinho.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "procissao",
+   "nome": "Procissão",
+   "texto": "Chama três espíritos de uma vez, por pouco tempo.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "uncao",
+   "nome": "Unção",
+   "texto": "Parte de cada Cura passa também ao aliado mais ferido.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "cura_que_passa": [
+     0.1,
+     0.3
+    ]
+   }
+  },
+  {
+   "id": "cura_em_grupo",
+   "nome": "Cura em Grupo",
+   "texto": "Cura todos de uma vez.",
+   "tipo": "cura_em_grupo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     24.0,
+     32.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "conjuracao": [
+     1.8,
+     1.8
+    ],
+    "cura": [
+     1.2,
+     1.9
+    ]
+   }
+  },
+  {
+   "id": "socorro",
+   "nome": "Socorro",
+   "texto": "Cura grande e imediata.",
+   "tipo": "cura",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     20.0,
+     28.0
+    ],
+    "recarga": [
+     18.0,
+     18.0
+    ],
+    "cura": [
+     2.4,
+     3.8
+    ]
+   }
+  },
+  {
+   "id": "santuario",
+   "nome": "Santuário",
+   "texto": "Área que cura por 8 s.",
+   "tipo": "cura_no_chao",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     28.0,
+     36.0
+    ],
+    "recarga": [
+     20.0,
+     20.0
+    ],
+    "conjuracao": [
+     1.8,
+     1.8
+    ],
+    "cura": [
+     0.35,
+     0.6
+    ],
+    "duracao": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "ressuscitar",
+   "nome": "Ressuscitar",
+   "texto": "Levanta um caído com 20% a 60% da vida.",
+   "tipo": "levantar",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     40.0,
+     40.0
+    ],
+    "recarga": [
+     60.0,
+     30.0
+    ],
+    "conjuracao": [
+     4.0,
+     2.0
+    ],
+    "parte_da_vida": [
+     0.2,
+     0.6
+    ]
+   }
+  },
+  {
+   "id": "cantico",
+   "nome": "Cântico",
+   "texto": "O grupo recupera energia mais depressa por 30 s.",
+   "tipo": "reforco_do_grupo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     24.0,
+     24.0
+    ],
+    "recarga": [
+     60.0,
+     60.0
+    ],
+    "duracao": [
+     30.0,
+     30.0
+    ],
+    "energia_por_segundo": [
+     0.2,
+     0.6
+    ]
+   }
+  },
+  {
+   "id": "intercessao",
+   "nome": "Intercessão",
+   "texto": "Quem ia cair não sofre dano por alguns segundos.",
+   "tipo": "salvar",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     30.0,
+     30.0
+    ],
+    "recarga": [
+     90.0,
+     60.0
+    ],
+    "duracao": [
+     4.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "exorcismo",
+   "nome": "Exorcismo",
+   "texto": "Oração que fere até 6; dobra contra mortos e demônios.",
+   "tipo": "golpe",
+   "elemento": "sagrado",
+   "magica": true,
+   "valores": {
+    "energia": [
+     18.0,
+     24.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "conjuracao": [
+     1.2,
+     1.2
+    ],
+    "poder": [
+     1.5,
+     2.2
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "martelo_de_luz",
+   "nome": "Martelo de Luz",
+   "texto": "Golpe sagrado em um alvo.",
+   "tipo": "golpe",
+   "elemento": "sagrado",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     6.0,
+     6.0
+    ],
+    "poder": [
+     2.0,
+     3.0
+    ]
+   }
+  },
+  {
+   "id": "halo",
+   "nome": "Halo",
+   "texto": "A próxima cura vale mais.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "semente",
+   "nome": "Semente",
+   "texto": "Cada habilidade planta uma semente no chão; três sementes juntas florescem e curam quem está perto.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "reforca_cura": [
+     0.03,
+     0.15
+    ]
+   }
+  },
+  {
+   "id": "bosque",
+   "nome": "Bosque",
+   "texto": "Área viva que cura por 10 s.",
+   "tipo": "cura_no_chao",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     26.0,
+     34.0
+    ],
+    "recarga": [
+     20.0,
+     20.0
+    ],
+    "conjuracao": [
+     1.8,
+     1.8
+    ],
+    "cura": [
+     0.3,
+     0.5
+    ],
+    "duracao": [
+     10.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "id": "pele_de_casca",
+   "nome": "Pele de Casca",
+   "texto": "O grupo sofre menos dano por 15 s.",
+   "tipo": "reforco_do_grupo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     18.0,
+     18.0
+    ],
+    "recarga": [
+     30.0,
+     30.0
+    ],
+    "duracao": [
+     15.0,
+     15.0
+    ],
+    "dano_sofrido": [
+     -0.04,
+     -0.1
+    ]
+   }
+  },
+  {
+   "id": "raizes",
+   "nome": "Raízes",
+   "texto": "Prende até 5.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": true,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     16.0,
+     16.0
+    ],
+    "conjuracao": [
+     0.8,
+     0.8
+    ],
+    "poder": [
+     0.6,
+     0.9
+    ],
+    "alvos": [
+     5.0,
+     5.0
+    ],
+    "prende": [
+     1.5,
+     3.0
+    ]
+   }
+  },
+  {
+   "id": "enxame",
+   "nome": "Enxame",
+   "texto": "Insetos ferem até 5 por 8 s.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": true,
+   "valores": {
+    "energia": [
+     16.0,
+     20.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "conjuracao": [
+     1.0,
+     1.0
+    ],
+    "poder": [
+     0.5,
+     0.8
+    ],
+    "alvos": [
+     5.0,
+     5.0
+    ],
+    "corrosao": [
+     0.1,
+     0.18
+    ],
+    "corrosao_dura": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "passo_do_cervo",
+   "nome": "Passo do Cervo",
+   "texto": "O grupo anda e bate mais rápido por 20 s.",
+   "tipo": "reforco_do_grupo",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     16.0,
+     16.0
+    ],
+    "recarga": [
+     40.0,
+     40.0
+    ],
+    "duracao": [
+     20.0,
+     20.0
+    ],
+    "velocidade": [
+     0.04,
+     0.1
+    ]
+   }
+  },
+  {
+   "id": "flor_de_cura",
+   "nome": "Flor de Cura",
+   "texto": "Uma planta que qualquer aliado colhe para se curar.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "tronco",
+   "nome": "Tronco",
+   "texto": "Golpe pesado em um alvo; atordoa.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     13.0,
+     17.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     2.6,
+     3.9
+    ],
+    "atordoa": [
+     0.5,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "abalar_a_terra",
+   "nome": "Abalar a Terra",
+   "texto": "Bate no chão: fere e atrasa até 6.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.4,
+     2.1
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ],
+    "lentidao": [
+     0.2,
+     0.4
+    ],
+    "lentidao_dura": [
+     5.0,
+     5.0
+    ]
+   }
+  },
+  {
+   "id": "trepadeira",
+   "nome": "Trepadeira",
+   "texto": "Puxa um inimigo ou um aliado.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "resolucao",
+   "nome": "Resolução",
+   "texto": "Cada golpe seguido, sem parar, soma dano, até 10 vezes.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "dano_por_acerto_seguido": [
+     0.01,
+     0.022
+    ]
+   }
+  },
+  {
+   "id": "punho_aceso",
+   "nome": "Punho Aceso",
+   "texto": "Mais dano por 20 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     14.0
+    ],
+    "recarga": [
+     35.0,
+     35.0
+    ],
+    "duracao": [
+     20.0,
+     20.0
+    ],
+    "reforca_dano": [
+     0.06,
+     0.16
+    ]
+   }
+  },
+  {
+   "id": "corpo_de_rocha",
+   "nome": "Corpo de Rocha",
+   "texto": "Sofre menos dano por 8 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     12.0
+    ],
+    "recarga": [
+     25.0,
+     25.0
+    ],
+    "duracao": [
+     8.0,
+     8.0
+    ],
+    "dano_sofrido": [
+     -0.15,
+     -0.35
+    ]
+   }
+  },
+  {
+   "id": "palma_aberta",
+   "nome": "Palma Aberta",
+   "texto": "Cura a si mesmo com um gesto.",
+   "tipo": "cura_propria",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     20.0,
+     20.0
+    ],
+    "parte_da_vida": [
+     0.12,
+     0.25
+    ]
+   }
+  },
+  {
+   "id": "mil_passos",
+   "nome": "Mil Passos",
+   "texto": "Chega ao alvo num salto.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     9.0,
+     11.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "poder": [
+     1.2,
+     1.7
+    ]
+   }
+  },
+  {
+   "id": "toque_do_silencio",
+   "nome": "Toque do Silêncio",
+   "texto": "Interrompe o que o inimigo prepara.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     9.0,
+     11.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "poder": [
+     1.0,
+     1.5
+    ],
+    "atordoa": [
+     0.5,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "folego_curto",
+   "nome": "Fôlego Curto",
+   "texto": "Golpes mais rápidos por 20 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     14.0
+    ],
+    "recarga": [
+     35.0,
+     35.0
+    ],
+    "duracao": [
+     20.0,
+     20.0
+    ],
+    "velocidade": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  {
+   "id": "sequencia_de_tres",
+   "nome": "Sequência de Três",
+   "texto": "Três golpes em um alvo.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     6.0,
+     6.0
+    ],
+    "poder": [
+     2.6,
+     3.9
+    ]
+   }
+  },
+  {
+   "id": "varrida",
+   "nome": "Varrida",
+   "texto": "Rasteira: até 6 em volta.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     15.0
+    ],
+    "recarga": [
+     7.0,
+     7.0
+    ],
+    "poder": [
+     1.3,
+     2.0
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "sino",
+   "nome": "Sino",
+   "texto": "Pancada que atordoa até 5.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     13.0,
+     16.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "poder": [
+     1.3,
+     2.0
+    ],
+    "alvos": [
+     5.0,
+     5.0
+    ],
+    "atordoa": [
+     0.5,
+     1.0
+    ]
+   }
+  },
+  {
+   "id": "queda_do_martelo",
+   "nome": "Queda do Martelo",
+   "texto": "Muito forte em um alvo.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     18.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "poder": [
+     2.5,
+     3.7
+    ]
+   }
+  },
+  {
+   "id": "pressagio",
+   "nome": "Presságio",
+   "texto": "Quem é ferido por ele fica marcado: sofre mais do grupo inteiro por 6 s.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "marca_dano": [
+     0.02,
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "mau_pressagio",
+   "nome": "Mau Presságio",
+   "texto": "Até 5 inimigos batem mais fraco por 12 s.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": true,
+   "valores": {
+    "energia": [
+     16.0,
+     20.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "conjuracao": [
+     1.0,
+     1.0
+    ],
+    "poder": [
+     0.4,
+     0.6
+    ],
+    "alvos": [
+     5.0,
+     5.0
+    ],
+    "enfraquece": [
+     0.08,
+     0.22
+    ],
+    "enfraquece_dura": [
+     12.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "id": "veu_rasgado",
+   "nome": "Véu Rasgado",
+   "texto": "Deixa Exposto por 10 s.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": true,
+   "valores": {
+    "energia": [
+     12.0,
+     14.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "conjuracao": [
+     0.8,
+     0.8
+    ],
+    "poder": [
+     0.6,
+     1.0
+    ],
+    "alvos": [
+     3.0,
+     3.0
+    ],
+    "exposto": [
+     0.05,
+     0.15
+    ],
+    "exposto_dura": [
+     10.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "id": "fardo",
+   "nome": "Fardo",
+   "texto": "Peso nas pernas: atrasa até 6.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": true,
+   "valores": {
+    "energia": [
+     14.0,
+     17.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "conjuracao": [
+     0.8,
+     0.8
+    ],
+    "poder": [
+     0.6,
+     0.9
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ],
+    "lentidao": [
+     0.25,
+     0.5
+    ],
+    "lentidao_dura": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "visao",
+   "nome": "Visão",
+   "texto": "O grupo vê antes onde o chefe vai bater.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "sussurro",
+   "nome": "Sussurro",
+   "texto": "Dano fantasma em um alvo.",
+   "tipo": "golpe",
+   "elemento": "fantasma",
+   "magica": true,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     2.0,
+     2.0
+    ],
+    "conjuracao": [
+     1.5,
+     1.5
+    ],
+    "poder": [
+     1.7,
+     2.5
+    ]
+   }
+  },
+  {
+   "id": "sentenca",
+   "nome": "Sentença",
+   "texto": "Trevas em um alvo; cresce 50% em alvo com menos de 30% da vida.",
+   "tipo": "golpe",
+   "elemento": "trevas",
+   "magica": true,
+   "valores": {
+    "energia": [
+     18.0,
+     24.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "conjuracao": [
+     1.8,
+     1.8
+    ],
+    "poder": [
+     2.6,
+     3.9
+    ],
+    "ganho_alvo_ferido": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "luz_revelada",
+   "nome": "Luz Revelada",
+   "texto": "Dano sagrado em até 6; mostra o que está escondido.",
+   "tipo": "golpe",
+   "elemento": "sagrado",
+   "magica": true,
+   "valores": {
+    "energia": [
+     18.0,
+     24.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "conjuracao": [
+     1.4,
+     1.4
+    ],
+    "poder": [
+     1.2,
+     1.8
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "veredito",
+   "nome": "Veredito",
+   "texto": "Golpe que renova todos os males do alvo.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "olho_aberto",
+   "nome": "Olho Aberto",
+   "texto": "Males duram mais.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "essencia",
+   "nome": "Essência",
+   "texto": "Guarda a essência do que abate. Com a essência certa, bate mais naquele tipo de criatura.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "dano_com_essencia": [
+     0.05,
+     0.15
+    ]
+   }
+  },
+  {
+   "id": "trofeus",
+   "nome": "Troféus",
+   "texto": "Mais dano para cada tipo de criatura já estudado.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "reforca_dano": [
+     0.01,
+     0.05
+    ]
+   }
+  },
+  {
+   "id": "flecha_farpada",
+   "nome": "Flecha Farpada",
+   "texto": "Fere e sangra por 8 s.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     11.0,
+     14.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.4,
+     2.1
+    ],
+    "corrosao": [
+     0.12,
+     0.22
+    ],
+    "corrosao_dura": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "ponta_preparada",
+   "nome": "Ponta Preparada",
+   "texto": "Veneno, fogo ou prata na flecha por 30 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     14.0
+    ],
+    "recarga": [
+     30.0,
+     30.0
+    ],
+    "duracao": [
+     30.0,
+     30.0
+    ],
+    "reforca_dano": [
+     0.05,
+     0.15
+    ]
+   }
+  },
+  {
+   "id": "laco_no_chao",
+   "nome": "Laço no Chão",
+   "texto": "Prende o alvo.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     10.0,
+     12.0
+    ],
+    "recarga": [
+     12.0,
+     9.0
+    ],
+    "poder": [
+     0.6,
+     0.8
+    ],
+    "prende": [
+     2.0,
+     4.0
+    ]
+   }
+  },
+  {
+   "id": "tiro_de_abate",
+   "nome": "Tiro de Abate",
+   "texto": "Cresce 50% em alvo com menos de 30% da vida.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     18.0,
+     25.0
+    ],
+    "recarga": [
+     15.0,
+     15.0
+    ],
+    "conjuracao": [
+     1.3,
+     1.3
+    ],
+    "poder": [
+     2.8,
+     4.2
+    ],
+    "ganho_alvo_ferido": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "capturar",
+   "nome": "Capturar",
+   "texto": "Prende um monstro fraco e ferido numa gaiola, para vender ou dar ao Domador.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "tiro_perfurante",
+   "nome": "Tiro Perfurante",
+   "texto": "Atravessa até 4 alvos.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     13.0,
+     18.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.4,
+     2.1
+    ],
+    "alvos": [
+     4.0,
+     4.0
+    ]
+   }
+  },
+  {
+   "id": "esfolar",
+   "nome": "Esfolar",
+   "texto": "Golpe de perto que tira mais essência.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     10.0,
+     13.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     2.0,
+     3.0
+    ]
+   }
+  },
+  {
+   "id": "mira_cravada",
+   "nome": "Mira Cravada",
+   "texto": "Cada acerto no mesmo alvo soma dano, até 10 vezes.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "dano_por_acerto_seguido": [
+     0.008,
+     0.018
+    ]
+   }
+  },
+  {
+   "id": "rajada",
+   "nome": "Rajada",
+   "texto": "Sequência de flechas em um alvo.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     18.0,
+     24.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "conjuracao": [
+     1.8,
+     1.8
+    ],
+    "poder": [
+     3.0,
+     4.5
+    ]
+   }
+  },
+  {
+   "id": "mao_leve",
+   "nome": "Mão Leve",
+   "texto": "Atira mais rápido por 20 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     14.0
+    ],
+    "recarga": [
+     35.0,
+     35.0
+    ],
+    "duracao": [
+     20.0,
+     20.0
+    ],
+    "velocidade": [
+     0.08,
+     0.22
+    ]
+   }
+  },
+  {
+   "id": "respirar_fundo",
+   "nome": "Respirar Fundo",
+   "texto": "Mais dano por 30 s.",
+   "tipo": "reforco_proprio",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     14.0
+    ],
+    "recarga": [
+     30.0,
+     30.0
+    ],
+    "duracao": [
+     30.0,
+     30.0
+    ],
+    "reforca_dano": [
+     0.05,
+     0.15
+    ]
+   }
+  },
+  {
+   "id": "tiro_de_misericordia",
+   "nome": "Tiro de Misericórdia",
+   "texto": "Cresce 50% em alvo com menos de 30% da vida.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     20.0,
+     28.0
+    ],
+    "recarga": [
+     18.0,
+     18.0
+    ],
+    "conjuracao": [
+     1.5,
+     1.5
+    ],
+    "poder": [
+     3.0,
+     4.6
+    ],
+    "ganho_alvo_ferido": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "tiro_certeiro",
+   "nome": "Tiro Certeiro",
+   "texto": "Nunca erra e interrompe.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.8,
+     2.7
+    ],
+    "atordoa": [
+     0.3,
+     0.6
+    ]
+   }
+  },
+  {
+   "id": "ponto_fraco",
+   "nome": "Ponto Fraco",
+   "texto": "Mostra ao grupo onde o alvo sofre mais.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "flecha_longa",
+   "nome": "Flecha Longa",
+   "texto": "Atravessa até 4 em linha.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     13.0,
+     18.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.7,
+     2.5
+    ],
+    "alvos": [
+     4.0,
+     4.0
+    ]
+   }
+  },
+  {
+   "id": "vinculo",
+   "nome": "Vínculo",
+   "texto": "Luta ao lado de uma criatura capturada, que cresce com ele.",
+   "tipo": "criatura",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "poder": [
+     0.45,
+     0.85
+    ],
+    "intervalo": [
+     1.5,
+     1.5
+    ]
+   }
+  },
+  {
+   "id": "atacar",
+   "nome": "Atacar!",
+   "texto": "A criatura dá um golpe forte.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     16.0
+    ],
+    "recarga": [
+     7.0,
+     7.0
+    ],
+    "poder": [
+     2.0,
+     3.0
+    ]
+   }
+  },
+  {
+   "id": "guarda",
+   "nome": "Guarda",
+   "texto": "A criatura chama até 4 monstros para ela.",
+   "tipo": "criatura_guarda",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     12.0
+    ],
+    "recarga": [
+     18.0,
+     18.0
+    ],
+    "alvos": [
+     4.0,
+     4.0
+    ],
+    "duracao": [
+     5.0,
+     9.0
+    ]
+   }
+  },
+  {
+   "id": "acalmar",
+   "nome": "Acalmar",
+   "texto": "Deixa até 3 monstros dóceis por alguns segundos.",
+   "tipo": "acalmar",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     16.0,
+     20.0
+    ],
+    "recarga": [
+     20.0,
+     20.0
+    ],
+    "alvos": [
+     3.0,
+     3.0
+    ],
+    "duracao": [
+     3.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "virar",
+   "nome": "Virar",
+   "texto": "Um monstro comum luta do seu lado por alguns segundos.",
+   "tipo": "virar",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     20.0,
+     26.0
+    ],
+    "recarga": [
+     24.0,
+     24.0
+    ],
+    "conjuracao": [
+     1.0,
+     1.0
+    ],
+    "duracao": [
+     5.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "id": "alvoroco",
+   "nome": "Alvoroço",
+   "texto": "Os monstros em volta se atacam: até 6.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     18.0,
+     24.0
+    ],
+    "recarga": [
+     10.0,
+     10.0
+    ],
+    "conjuracao": [
+     1.0,
+     1.0
+    ],
+    "poder": [
+     1.2,
+     1.9
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "racao",
+   "nome": "Ração",
+   "texto": "Cura a criatura e a deixa mais forte por um tempo.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "flecha_de_sinal",
+   "nome": "Flecha de Sinal",
+   "texto": "A criatura ataca quem a flecha marcou.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     10.0,
+     13.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.6,
+     2.4
+    ],
+    "exposto": [
+     0.03,
+     0.08
+    ],
+    "exposto_dura": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "dois_contra_um",
+   "nome": "Dois Contra Um",
+   "texto": "Bate mais quando os dois cercam o alvo.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  },
+  {
+   "id": "terreno",
+   "nome": "Terreno",
+   "texto": "Até três armadilhas armadas. Cada tipo diferente no mesmo lugar deixa as outras mais fortes.",
+   "tipo": "passiva",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     0.0,
+     0.0
+    ],
+    "reforca_dano": [
+     0.03,
+     0.12
+    ]
+   }
+  },
+  {
+   "id": "mina",
+   "nome": "Mina",
+   "texto": "Explode em até 6.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     16.0,
+     20.0
+    ],
+    "recarga": [
+     9.0,
+     9.0
+    ],
+    "poder": [
+     1.8,
+     2.8
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "id": "estrepes",
+   "nome": "Estrepes",
+   "texto": "Ferem e atrasam até 6 por 8 s.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     17.0
+    ],
+    "recarga": [
+     12.0,
+     12.0
+    ],
+    "poder": [
+     0.5,
+     0.8
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ],
+    "corrosao": [
+     0.08,
+     0.15
+    ],
+    "corrosao_dura": [
+     8.0,
+     8.0
+    ],
+    "lentidao": [
+     0.2,
+     0.4
+    ],
+    "lentidao_dura": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "rede",
+   "nome": "Rede",
+   "texto": "Prende até 6.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     14.0,
+     16.0
+    ],
+    "recarga": [
+     20.0,
+     20.0
+    ],
+    "poder": [
+     0.4,
+     0.6
+    ],
+    "alvos": [
+     6.0,
+     6.0
+    ],
+    "prende": [
+     2.0,
+     3.0
+    ]
+   }
+  },
+  {
+   "id": "poco",
+   "nome": "Poço",
+   "texto": "Um alvo cai: dano alto e preso.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     16.0,
+     21.0
+    ],
+    "recarga": [
+     14.0,
+     14.0
+    ],
+    "poder": [
+     2.6,
+     4.0
+    ],
+    "prende": [
+     1.0,
+     2.0
+    ]
+   }
+  },
+  {
+   "id": "fumaca",
+   "nome": "Fumaça",
+   "texto": "Até 5 batem mais fraco por 8 s.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     12.0,
+     15.0
+    ],
+    "recarga": [
+     16.0,
+     16.0
+    ],
+    "poder": [
+     0.3,
+     0.5
+    ],
+    "alvos": [
+     5.0,
+     5.0
+    ],
+    "enfraquece": [
+     0.08,
+     0.2
+    ],
+    "enfraquece_dura": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "campo_minado",
+   "nome": "Campo Minado",
+   "texto": "Três minas de uma vez, até 8 alvos.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     28.0,
+     36.0
+    ],
+    "recarga": [
+     30.0,
+     30.0
+    ],
+    "poder": [
+     2.4,
+     3.6
+    ],
+    "alvos": [
+     8.0,
+     8.0
+    ]
+   }
+  },
+  {
+   "id": "tiro_nos_tendoes",
+   "nome": "Tiro nos Tendões",
+   "texto": "Fere, atrasa e sangra.",
+   "tipo": "golpe",
+   "elemento": "",
+   "magica": false,
+   "valores": {
+    "energia": [
+     11.0,
+     14.0
+    ],
+    "recarga": [
+     8.0,
+     8.0
+    ],
+    "poder": [
+     1.5,
+     2.2
+    ],
+    "corrosao": [
+     0.08,
+     0.15
+    ],
+    "corrosao_dura": [
+     6.0,
+     6.0
+    ],
+    "lentidao": [
+     0.2,
+     0.4
+    ],
+    "lentidao_dura": [
+     5.0,
+     5.0
+    ]
+   }
+  },
+  {
+   "id": "tiro_de_gatilho",
+   "nome": "Tiro de Gatilho",
+   "texto": "A flecha dispara uma armadilha de longe.",
+   "tipo": "a_definir",
+   "elemento": "",
+   "magica": false,
+   "valores": {}
+  }
+ ]
+}

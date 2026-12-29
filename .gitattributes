@@ -1,0 +1,25 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+
+# Arte e som são binários
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.exr binary
+*.hdr binary
+*.fbx binary
+*.glb binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.ttf binary
+*.otf binary
+*.dll binary
+*.mp4 binary
+*.pdf binary
+*.blend binary
+*.vroid binary
+*.vrm binary
+*.npz binary
